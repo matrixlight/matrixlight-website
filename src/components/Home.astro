@@ -12,13 +12,15 @@ const ko = lang === 'ko';
 ---
 <Base lang={lang} altPath={other}>
   <section class="hero" id="top">
-    <img src="/images/hero-press.jpg" alt={s.heroAlt} width="2400" height="1127" fetchpriority="high">
     <div class="w">
-      <h1>{s.heroTitle}</h1>
-      <p>{s.heroText}</p>
-      <div class="cta"><a class="btn fill" href="#ml-x">{s.heroCta1}</a><a class="btn" href="#products">{s.heroCta2}</a></div>
+      <div class="htx">
+        <p class="eyebrow"><span class="dot"></span>{s.mlxNew} · ML-X</p>
+        <h1>{s.heroTitle}</h1>
+        <p>{s.heroText}</p>
+        <div class="cta"><a class="btn fill" href="#ml-x">{s.heroCta1}</a><a class="btn" href="#products">{s.heroCta2}</a></div>
+      </div>
+      <img src="/images/hero-mlx.jpg" alt="ML-X" width="1800" height="1500" fetchpriority="high">
     </div>
-    <span class="cap">{s.heroCap}</span>
   </section>
 
   <section class="sec"><div class="w stmt">
