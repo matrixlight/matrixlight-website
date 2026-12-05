@@ -91,10 +91,10 @@ nav.menu a:hover{color:var(--orT)}
 @media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.grid{grid-template-columns:1fr}}
 .card{display:flex;flex-direction:column;gap:14px;text-align:left;padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer}
-.card .im{position:relative;background:var(--tile);overflow:hidden}
+.card .im{position:relative;background:#141414;overflow:hidden}
 .card .im img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s}
 .card:hover .im img{transform:scale(1.03)}
-.bdg{position:absolute;top:14px;left:14px;font-size:12px;font-weight:600;padding:3px 9px;background:#141414;color:#fff;border-radius:2px}
+.bdg{position:absolute;top:14px;left:14px;font-size:12px;font-weight:600;padding:3px 9px;background:#f2f2ef;color:#141414;border-radius:2px}
 .bdg.NEW{background:var(--or);color:#141414}
 .card .nm{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
 .card .nm b{font-size:21px;font-weight:600;letter-spacing:-.01em}
@@ -159,7 +159,7 @@ footer a{text-decoration:none}
 @media(max-width:800px){footer .w{grid-template-columns:1fr 1fr}}
 /* product page */
 .pp{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
-.pp .pic{background:var(--tile);position:sticky;top:86px}
+.pp .pic{background:#141414;position:sticky;top:86px}
 .pp .pic img{width:100%}
 .crumb{font-size:14px;color:var(--mut);margin-bottom:18px}
 .crumb a{text-decoration:none}

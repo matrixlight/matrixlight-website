@@ -4,7 +4,7 @@
     "model": "ML-X",
     "category": "top",
     "badge": "NEW",
-    "image": "ml-x.jpg",
+    "image": "products/ml-x.jpg",
     "name": { "ko": "ML-X LED 라이트", "en": "ML-X LED Light" },
     "tagline": { "ko": "AI 자율반응 조명", "en": "AI self-adjusting light" },
     "summary": {
@@ -43,7 +43,7 @@
     "model": "ML-9",
     "category": "top",
     "badge": "NEW",
-    "image": "ml-9.jpg",
+    "image": "products/ml-9.jpg",
     "name": { "ko": "ML-9 LED 라이트", "en": "ML-9 LED Light" },
     "tagline": { "ko": "메모리 버튼 3개, 듀얼 인디케이터", "en": "Three memory buttons, dual indicators" },
     "summary": {
@@ -79,7 +79,7 @@
     "model": "ML-115R",
     "category": "top",
     "badge": "HOT",
-    "image": "ml-115r.jpg",
+    "image": "products/ml-115r.jpg",
     "name": { "ko": "ML-115R LED 링라이트", "en": "ML-115R LED Ring Light" },
     "tagline": { "ko": "VR 360°·근접 촬영 링라이트", "en": "Ring light for VR 360° and close-up" },
     "summary": {
@@ -113,7 +113,7 @@
     "model": "ML-80",
     "category": "top",
     "badge": "",
-    "image": "ml-80.jpg",
+    "image": "products/ml-80.jpg",
     "name": { "ko": "ML-80 LED 라이트", "en": "ML-80 LED Light" },
     "tagline": { "ko": "185g 경량 기본형", "en": "185 g, the essential" },
     "summary": {
@@ -147,7 +147,7 @@
     "model": "ML-SL5",
     "category": "spot",
     "badge": "BEST",
-    "image": "ml-sl5.jpg",
+    "image": "products/ml-sl5.jpg",
     "name": { "ko": "ML-SL5 LED 스팟 라이트", "en": "ML-SL5 LED Spot Light" },
     "tagline": { "ko": "IP68 방수 헤드 고연색 스팟", "en": "IP68 waterproof high-CRI spot" },
     "summary": {
@@ -180,7 +180,7 @@
     "model": "ML-SG4K",
     "category": "spot",
     "badge": "SALE",
-    "image": "ml-sg4k.jpg",
+    "image": "products/ml-sg4k.jpg",
     "name": { "ko": "ML-SG4K LED 선건", "en": "ML-SG4K LED Sun Gun" },
     "tagline": { "ko": "4,750 lm 전천후 선건", "en": "4,750 lm all-weather sun gun" },
     "summary": {
@@ -215,7 +215,7 @@
     "model": "ML-AL1 · 2 · 4",
     "category": "studio",
     "badge": "HOT",
-    "image": "ml-al124.jpg",
+    "image": "products/ml-al124.jpg",
     "name": { "ko": "ALL LIGHT 1 · 2 · 4", "en": "ALL LIGHT 1 · 2 · 4" },
     "tagline": { "ko": "RGB 풀컬러 스튜디오 패널", "en": "Full-colour RGB studio panels" },
     "summary": {
@@ -251,7 +251,7 @@
     "model": "ML-AL5",
     "category": "studio",
     "badge": "BEST",
-    "image": "ml-al5.jpg",
+    "image": "products/ml-al5.jpg",
     "name": { "ko": "ALL LIGHT 5", "en": "ALL LIGHT 5" },
     "tagline": { "ko": "CRI 97 고연색 스튜디오 조명", "en": "CRI 97 studio light" },
     "summary": {
@@ -284,7 +284,7 @@
     "model": "ML-MPS1",
     "category": "power",
     "badge": "NEW",
-    "image": "ml-mps1.jpg",
+    "image": "products/ml-mps1.jpg",
     "name": { "ko": "ML-MPS1 멀티 파워 서플라이", "en": "ML-MPS1 Multi Power Supply" },
     "tagline": { "ko": "스타링크 생중계용 BP 배터리 전원", "en": "BP battery power for Starlink" },
     "summary": {
