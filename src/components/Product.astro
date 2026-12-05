@@ -34,8 +34,8 @@ const altPath = ko ? `/en/products/${p.id}/` : `/products/${p.id}/`;
       </div>
 
       <div class="acts">
-        {p.docs.map(([k, f]) => <a class="btn" href={assetBase + f} target="_blank" rel="noopener">{k === 'manual' ? s.manual : s.brochure} PDF</a>)}
         <a class="btn fill" href={`${b}#store`}>{s.quoteCta}</a>
+        {p.docs.map(([k, f]) => <a class="btn" href={assetBase + f} target="_blank" rel="noopener">{k === 'manual' ? s.manual : s.brochure} PDF</a>)}
       </div>
     </div>
   </div></section>
