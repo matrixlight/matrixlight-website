@@ -5,37 +5,231 @@
     "category": "top",
     "badge": "NEW",
     "image": "products/ml-x.jpg",
-    "name": { "ko": "ML-X LED 라이트", "en": "ML-X LED Light" },
-    "tagline": { "ko": "AI 자율반응 조명", "en": "AI self-adjusting light" },
+    "name": {
+      "ko": "ML-X LED 라이트",
+      "en": "ML-X LED Light"
+    },
+    "tagline": {
+      "ko": "AI 자율반응 조명",
+      "en": "AI self-adjusting light"
+    },
     "summary": {
       "ko": "AI 버튼을 누르면 멀티스펙트럼 센서가 주변 빛을 읽고 밝기와 색온도를 자동으로 맞춥니다. 후면 1.4인치 컬러 LCD에 설정값과 AI 보정값이 표시됩니다.",
       "en": "Press AI and a multi-spectrum sensor reads the ambient light, then sets brightness and colour temperature for you. A 1.4-inch colour LCD on the back shows the settings and the AI's correction values."
     },
-    "keys": [["2,200 lm", "터보", "turbo"], ["CRI 97+", "", ""], ["IP67", "", ""]],
+    "keys": [
+      [
+        "2,200 lm",
+        "터보",
+        "turbo"
+      ],
+      [
+        "CRI ≤ 96",
+        "",
+        ""
+      ],
+      [
+        "IP67",
+        "",
+        ""
+      ]
+    ],
     "specs": [
-      ["형식", "Type", "정전류 파워 LED", "Constant-current power LED"],
-      ["자동 보정", "Auto correction", "멀티스펙트럼 주변광 센서 알고리즘", "Multi-spectrum ambient light sensor algorithm"],
-      ["유효 조사거리", "Effective range", "0.6–6 m", "0.6–6 m"],
-      ["빔각", "Beam angle", "수평 120° / 수직 110°", "120° H / 110° V"],
-      ["색온도", "Colour temperature", "2800–6500K, 100K 단위", "2800–6500K in 100K steps"],
-      ["연색성", "Colour rendering", "CRI > 97", "CRI > 97"],
-      ["밝기", "Dimming", "0–100%, 1% 단위", "0–100% in 1% steps"],
-      ["광속", "Luminous flux", "1,100 lm / 터보 2,200 lm", "1,100 lm / turbo 2,200 lm"],
-      ["1m 조도", "Illuminance at 1 m", "340 lux / 터보 730 lux", "340 lux / turbo 730 lux"],
-      ["방수", "Waterproof", "IP67", "IP67"],
-      ["입력 전압", "Input voltage", "DC 12–16V", "12–16V DC"],
-      ["소비 전력", "Power", "최대 18W / 터보 36W", "18W max / turbo 36W"],
-      ["배터리", "Battery", "12V 5,200mAh 리튬이온", "12V 5,200mAh Li-ion"],
-      ["연속 사용", "Runtime", "약 2시간 30분 / 터보 약 1시간 15분", "About 2 h 30 min / turbo about 1 h 15 min"]
+      [
+        "형식",
+        "Type",
+        "정전류 파워 LED",
+        "Constant-current power LED"
+      ],
+      [
+        "자동 보정",
+        "Auto correction",
+        "멀티스펙트럼 주변광 센서 알고리즘",
+        "Multi-spectrum ambient light sensor algorithm"
+      ],
+      [
+        "유효 조사거리",
+        "Effective range",
+        "0.6–6 m",
+        "0.6–6 m"
+      ],
+      [
+        "빔각",
+        "Beam angle",
+        "수평 120° / 수직 110°",
+        "120° H / 110° V"
+      ],
+      [
+        "색온도",
+        "Colour temperature",
+        "2800–6500K, 100K 단위",
+        "2800–6500K in 100K steps"
+      ],
+      [
+        "연색성",
+        "Colour rendering",
+        "CRI ≤ 96",
+        "CRI ≤ 96"
+      ],
+      [
+        "밝기",
+        "Dimming",
+        "0–100%, 1% 단위",
+        "0–100% in 1% steps"
+      ],
+      [
+        "광속",
+        "Luminous flux",
+        "1,100 lm / 터보 2,200 lm",
+        "1,100 lm / turbo 2,200 lm"
+      ],
+      [
+        "1m 조도",
+        "Illuminance at 1 m",
+        "340 lux / 터보 730 lux",
+        "340 lux / turbo 730 lux"
+      ],
+      [
+        "방수",
+        "Waterproof",
+        "IP67",
+        "IP67"
+      ],
+      [
+        "입력 전압",
+        "Input voltage",
+        "DC 12–16V",
+        "12–16V DC"
+      ],
+      [
+        "소비 전력",
+        "Power",
+        "최대 18W / 터보 36W",
+        "18W max / turbo 36W"
+      ],
+      [
+        "배터리",
+        "Battery",
+        "12V 5,200mAh 리튬이온",
+        "12V 5,200mAh Li-ion"
+      ],
+      [
+        "연속 사용",
+        "Runtime",
+        "약 2시간 30분 / 터보 약 1시간 15분",
+        "About 2 h 30 min / turbo about 1 h 15 min"
+      ]
     ],
     "kits": [
-      ["DSLR 키트", "DSLR kit", "LED 모듈, ML-PC2 케이블, ML-LB3 볼헤드 브래킷, ML-BA12 배터리, ML-CHG2 충전기, ML-SL10/AT1 슬라이드", "LED module, ML-PC2 cable, ML-LB3 ball-head bracket, ML-BA12 battery, ML-CHG2 charger, ML-SL10/AT1 slide"],
-      ["ENG 카메라 키트", "ENG camera kit", "LED 모듈, ML-PT3 D-Tap 케이블, ML-LB3 볼헤드 브래킷, ML-MSC1 슈 컨버터", "LED module, ML-PT3 D-Tap cable, ML-LB3 ball-head bracket, ML-MSC1 shoe converter"],
-      ["핸드헬드 키트", "Handheld kit", "LED 모듈, ML-PC2 케이블, ML-LB3 브래킷, ML-CHG2 충전기, ML-BA12 배터리, ML-SL30/AT1 슬라이드", "LED module, ML-PC2 cable, ML-LB3 bracket, ML-CHG2 charger, ML-BA12 battery, ML-SL30/AT1 slide"]
+      [
+        "DSLR 키트",
+        "DSLR kit",
+        "LED 모듈, ML-PC2 케이블, ML-LB3 볼헤드 브래킷, ML-BA12 배터리, ML-CHG2 충전기, ML-SL10/AT1 슬라이드",
+        "LED module, ML-PC2 cable, ML-LB3 ball-head bracket, ML-BA12 battery, ML-CHG2 charger, ML-SL10/AT1 slide"
+      ],
+      [
+        "ENG 카메라 키트",
+        "ENG camera kit",
+        "LED 모듈, ML-PT3 D-Tap 케이블, ML-LB3 볼헤드 브래킷, ML-MSC1 슈 컨버터",
+        "LED module, ML-PT3 D-Tap cable, ML-LB3 ball-head bracket, ML-MSC1 shoe converter"
+      ],
+      [
+        "핸드헬드 키트",
+        "Handheld kit",
+        "LED 모듈, ML-PC2 케이블, ML-LB3 브래킷, ML-CHG2 충전기, ML-BA12 배터리, ML-SL30/AT1 슬라이드",
+        "LED module, ML-PC2 cable, ML-LB3 bracket, ML-CHG2 charger, ML-BA12 battery, ML-SL30/AT1 slide"
+      ]
     ],
     "docs": [
-      ["manual", "matrixlight-ml-x-%ed%95%9c%ea%b8%80%eb%a7%a4%eb%89%b4%ec%96%bc.pdf"],
-      ["brochure", "matrixlight-ml-x-%ec%a0%9c%ed%92%88%ea%b0%80%ec%9d%b4%eb%93%9c.pdf"]
+      [
+        "manual",
+        "matrixlight-ml-x-%ed%95%9c%ea%b8%80%eb%a7%a4%eb%89%b4%ec%96%bc.pdf"
+      ],
+      [
+        "brochure",
+        "matrixlight-ml-x-%ec%a0%9c%ed%92%88%ea%b0%80%ec%9d%b4%eb%93%9c.pdf"
+      ]
+    ],
+    "bg": "#f5f5f7",
+    "steps": {
+      "ko": "AI 보정은 이렇게 작동합니다",
+      "en": "How AI correction works",
+      "items": [
+        {
+          "img": "mlx-ai.jpg",
+          "tone": "light",
+          "ko": [
+            "AI 버튼을 누릅니다",
+            "후면의 AI 버튼 한 번이면 됩니다. 자주 쓰는 설정은 M1~M3 메모리 버튼에 저장합니다."
+          ],
+          "en": [
+            "Press AI",
+            "One press of the AI button on the back. Keep favourite settings on memory buttons M1 to M3."
+          ]
+        },
+        {
+          "img": "mlx-sensor.jpg",
+          "tone": "light",
+          "ko": [
+            "센서가 주변 빛을 읽습니다",
+            "상단의 멀티스펙트럼 센서가 적색·녹색·청색·적외선을 따로 측정합니다."
+          ],
+          "en": [
+            "The sensor reads the room",
+            "A multi-spectrum sensor on top measures red, green, blue and infrared separately."
+          ]
+        },
+        {
+          "img": "mlx-lcd.jpg",
+          "tone": "light",
+          "ko": [
+            "밝기와 색온도를 맞춥니다",
+            "보정 결과는 1.4인치 컬러 LCD에 바로 표시됩니다. AI 보정 범위는 3단계입니다."
+          ],
+          "en": [
+            "Brightness and colour, set",
+            "The result shows on the 1.4-inch colour LCD. Choose from three AI correction ranges."
+          ]
+        }
+      ]
+    },
+    "features": [
+      {
+        "img": "mlx-glow.jpg",
+        "tone": "dark",
+        "ko": [
+          "터보 2,200 lm",
+          "다른 조명이 없는 현장에서도 충분합니다. 1m 거리에서 터보 730 lux."
+        ],
+        "en": [
+          "2,200 lm in turbo",
+          "Enough light when there is no other light. 730 lux at 1 m in turbo."
+        ]
+      },
+      {
+        "img": "mlx-ip67.jpg",
+        "tone": "light",
+        "ko": [
+          "IP67 방수",
+          "비와 먼지, 가장 험한 취재 현장을 위해 만들었습니다. 전원 커넥터까지 방수입니다."
+        ],
+        "en": [
+          "IP67 waterproof",
+          "Built for rain, dust and the worst days on the job, power connector included."
+        ]
+      },
+      {
+        "img": "mlx-rear.jpg",
+        "tone": "light",
+        "ko": [
+          "한눈에 보이는 후면 패널",
+          "LUX·CCT 버튼과 컬러 LCD, 메모리 M1~M3를 한 면에 모았습니다."
+        ],
+        "en": [
+          "Everything on one panel",
+          "LUX and CCT keys, colour LCD and memories M1 to M3, all on the back."
+        ]
+      }
     ]
   },
   {
@@ -44,34 +238,159 @@
     "category": "top",
     "badge": "NEW",
     "image": "products/ml-9.jpg",
-    "name": { "ko": "ML-9 LED 라이트", "en": "ML-9 LED Light" },
-    "tagline": { "ko": "메모리 버튼 3개, 듀얼 인디케이터", "en": "Three memory buttons, dual indicators" },
+    "name": {
+      "ko": "ML-9 LED 라이트",
+      "en": "ML-9 LED Light"
+    },
+    "tagline": {
+      "ko": "메모리 버튼 3개, 듀얼 인디케이터",
+      "en": "Three memory buttons, dual indicators"
+    },
     "summary": {
       "ko": "자주 쓰는 밝기와 색온도를 메모리 버튼 3개에 저장해 급박한 현장에서 바로 불러옵니다. 다른 조명이 없을 때는 터보 모드로 2,200 lm까지 냅니다.",
       "en": "Store your go-to brightness and colour temperature on three memory buttons and recall them instantly on urgent shoots. Turbo mode delivers up to 2,200 lm when there is no other light."
     },
-    "keys": [["2,200 lm", "터보", "turbo"], ["3200–5800K", "", ""], ["66 lm/W", "", ""]],
+    "keys": [
+      [
+        "2,200 lm",
+        "터보",
+        "turbo"
+      ],
+      [
+        "3200–5800K",
+        "",
+        ""
+      ],
+      [
+        "66 lm/W",
+        "",
+        ""
+      ]
+    ],
     "specs": [
-      ["형식", "Type", "정전류 파워 LED", "Constant-current power LED"],
-      ["유효 조사거리", "Effective range", "0.6–6 m", "0.6–6 m"],
-      ["빔각", "Beam angle", "수평 110° / 수직 90°", "110° H / 90° V"],
-      ["색온도", "Colour temperature", "3200–5800K, 240K 단위", "3200–5800K in 240K steps"],
-      ["밝기", "Dimming", "10–100%, 230 lm 단위", "10–100% in 230 lm steps"],
-      ["광속", "Luminous flux", "1,100 lm / 터보 2,200 lm", "1,100 lm / turbo 2,200 lm"],
-      ["입력 전압", "Input voltage", "DC 12V", "12V DC"],
-      ["소비 전력", "Power", "최대 18W / 터보 36W", "18W max / turbo 36W"],
-      ["효율", "Efficacy", "66 lm/W", "66 lm/W"],
-      ["배터리", "Battery", "12V 5,200mAh 리튬이온", "12V 5,200mAh Li-ion"],
-      ["연속 사용", "Runtime", "약 2시간 30분 / 터보 약 1시간 15분", "About 2 h 30 min / turbo about 1 h 15 min"]
+      [
+        "형식",
+        "Type",
+        "정전류 파워 LED",
+        "Constant-current power LED"
+      ],
+      [
+        "유효 조사거리",
+        "Effective range",
+        "0.6–6 m",
+        "0.6–6 m"
+      ],
+      [
+        "빔각",
+        "Beam angle",
+        "수평 110° / 수직 90°",
+        "110° H / 90° V"
+      ],
+      [
+        "색온도",
+        "Colour temperature",
+        "3200–5800K, 240K 단위",
+        "3200–5800K in 240K steps"
+      ],
+      [
+        "밝기",
+        "Dimming",
+        "10–100%, 230 lm 단위",
+        "10–100% in 230 lm steps"
+      ],
+      [
+        "광속",
+        "Luminous flux",
+        "1,100 lm / 터보 2,200 lm",
+        "1,100 lm / turbo 2,200 lm"
+      ],
+      [
+        "입력 전압",
+        "Input voltage",
+        "DC 12V",
+        "12V DC"
+      ],
+      [
+        "소비 전력",
+        "Power",
+        "최대 18W / 터보 36W",
+        "18W max / turbo 36W"
+      ],
+      [
+        "효율",
+        "Efficacy",
+        "66 lm/W",
+        "66 lm/W"
+      ],
+      [
+        "배터리",
+        "Battery",
+        "12V 5,200mAh 리튬이온",
+        "12V 5,200mAh Li-ion"
+      ],
+      [
+        "연속 사용",
+        "Runtime",
+        "약 2시간 30분 / 터보 약 1시간 15분",
+        "About 2 h 30 min / turbo about 1 h 15 min"
+      ]
     ],
     "kits": [
-      ["DSLR 키트", "DSLR kit", "LED 모듈, ML-DF2 디퓨저, ML-PC1 케이블, ML-LB3 브래킷, ML-CHG1 충전기, ML-BA12 배터리, ML-SL10/AT1 슬라이드", "LED module, ML-DF2 diffuser, ML-PC1 cable, ML-LB3 bracket, ML-CHG1 charger, ML-BA12 battery, ML-SL10/AT1 slide"],
-      ["핸드헬드 키트", "Handheld kit", "LED 모듈, ML-DF2 디퓨저, ML-PC1 케이블, ML-LB3 브래킷, ML-CHG1 충전기, ML-BA12 배터리, ML-SL30/AT1 슬라이드", "LED module, ML-DF2 diffuser, ML-PC1 cable, ML-LB3 bracket, ML-CHG1 charger, ML-BA12 battery, ML-SL30/AT1 slide"],
-      ["ENG 카메라 키트", "ENG camera kit", "LED 모듈, ML-PT2 D-Tap 케이블, ML-DF2 디퓨저, ML-LB3 브래킷, ML-MSC1 슈 컨버터", "LED module, ML-PT2 D-Tap cable, ML-DF2 diffuser, ML-LB3 bracket, ML-MSC1 shoe converter"]
+      [
+        "DSLR 키트",
+        "DSLR kit",
+        "LED 모듈, ML-DF2 디퓨저, ML-PC1 케이블, ML-LB3 브래킷, ML-CHG1 충전기, ML-BA12 배터리, ML-SL10/AT1 슬라이드",
+        "LED module, ML-DF2 diffuser, ML-PC1 cable, ML-LB3 bracket, ML-CHG1 charger, ML-BA12 battery, ML-SL10/AT1 slide"
+      ],
+      [
+        "핸드헬드 키트",
+        "Handheld kit",
+        "LED 모듈, ML-DF2 디퓨저, ML-PC1 케이블, ML-LB3 브래킷, ML-CHG1 충전기, ML-BA12 배터리, ML-SL30/AT1 슬라이드",
+        "LED module, ML-DF2 diffuser, ML-PC1 cable, ML-LB3 bracket, ML-CHG1 charger, ML-BA12 battery, ML-SL30/AT1 slide"
+      ],
+      [
+        "ENG 카메라 키트",
+        "ENG camera kit",
+        "LED 모듈, ML-PT2 D-Tap 케이블, ML-DF2 디퓨저, ML-LB3 브래킷, ML-MSC1 슈 컨버터",
+        "LED module, ML-PT2 D-Tap cable, ML-DF2 diffuser, ML-LB3 bracket, ML-MSC1 shoe converter"
+      ]
     ],
     "docs": [
-      ["manual", "matrix-light-ml-9-%ec%82%ac%ec%9a%a9%ec%9e%90-%ed%95%9c%ea%b8%80-%eb%a7%a4%eb%89%b4%ec%96%bc-final.pdf"],
-      ["brochure", "matrixlight-%ec%8b%a0%ec%a0%9c%ed%92%88-%ea%b0%80%ec%9d%b4%eb%93%9c.pdf"]
+      [
+        "manual",
+        "matrix-light-ml-9-%ec%82%ac%ec%9a%a9%ec%9e%90-%ed%95%9c%ea%b8%80-%eb%a7%a4%eb%89%b4%ec%96%bc-final.pdf"
+      ],
+      [
+        "brochure",
+        "matrixlight-%ec%8b%a0%ec%a0%9c%ed%92%88-%ea%b0%80%ec%9d%b4%eb%93%9c.pdf"
+      ]
+    ],
+    "bg": "#fbfaf8",
+    "features": [
+      {
+        "img": "ml9-rear.jpg",
+        "tone": "light",
+        "ko": [
+          "메모리 버튼 3개",
+          "자주 쓰는 밝기와 색온도를 M1~M3에 저장해 급박한 현장에서 바로 불러옵니다. 듀얼 인디케이터로 밝기와 색온도를 동시에 확인합니다."
+        ],
+        "en": [
+          "Three memory buttons",
+          "Store favourite brightness and colour temperature on M1 to M3 and recall them in a second. Dual indicators show both at once."
+        ]
+      },
+      {
+        "img": "../field-kbs-ml9.jpg",
+        "tone": "light",
+        "ko": [
+          "보도국 카메라 위에서",
+          "다른 조명이 없을 때는 터보 모드로 2,200 lm까지 냅니다."
+        ],
+        "en": [
+          "On newsroom cameras",
+          "When there is no other light, turbo mode delivers up to 2,200 lm."
+        ]
+      }
     ]
   },
   {
@@ -80,32 +399,149 @@
     "category": "top",
     "badge": "HOT",
     "image": "products/ml-115r.jpg",
-    "name": { "ko": "ML-115R LED 링라이트", "en": "ML-115R LED Ring Light" },
-    "tagline": { "ko": "VR 360°·근접 촬영 링라이트", "en": "Ring light for VR 360° and close-up" },
+    "name": {
+      "ko": "ML-115R LED 링라이트",
+      "en": "ML-115R LED Ring Light"
+    },
+    "tagline": {
+      "ko": "VR 360°·근접 촬영 링라이트",
+      "en": "Ring light for VR 360° and close-up"
+    },
     "summary": {
       "ko": "렌즈를 감싸는 링 구조로 그림자 없는 빛을 만듭니다. USB로 여러 대를 하나처럼 제어할 수 있어 VR 360° 촬영, 고속 카메라, 디지털 현미경, 크로마키, 적외선 촬영에 씁니다.",
       "en": "A ring around the lens for shadow-free light. Link several units over USB and control them as one for VR 360°, high-speed cameras, digital microscopes, chroma key and infrared work."
     },
-    "keys": [["2,200 lm", "터보", "turbo"], ["90°", "빔각", "beam"], ["USB", "다중 연동", "multi-link"]],
+    "keys": [
+      [
+        "2,200 lm",
+        "터보",
+        "turbo"
+      ],
+      [
+        "90°",
+        "빔각",
+        "beam"
+      ],
+      [
+        "USB",
+        "다중 연동",
+        "multi-link"
+      ]
+    ],
     "specs": [
-      ["형식", "Type", "정전류 파워 LED", "Constant-current power LED"],
-      ["유효 조사거리", "Effective range", "0.6–6 m", "0.6–6 m"],
-      ["빔각", "Beam angle", "90°", "90°"],
-      ["색온도", "Colour temperature", "3200–5800K, 11단계", "3200–5800K, 11 steps"],
-      ["밝기", "Dimming", "10–100%, 10단계", "10–100%, 10 steps"],
-      ["광속", "Luminous flux", "1,100 lm / 터보 2,200 lm", "1,100 lm / turbo 2,200 lm"],
-      ["입력 전압", "Input voltage", "DC 12V", "12V DC"],
-      ["소비 전력", "Power", "최대 18W / 터보 36W", "18W max / turbo 36W"],
-      ["배터리", "Battery", "12V 5,200mAh 리튬이온", "12V 5,200mAh Li-ion"],
-      ["연속 사용", "Runtime", "약 2시간 30분 / 터보 약 1시간 15분", "About 2 h 30 min / turbo about 1 h 15 min"]
+      [
+        "형식",
+        "Type",
+        "정전류 파워 LED",
+        "Constant-current power LED"
+      ],
+      [
+        "유효 조사거리",
+        "Effective range",
+        "0.6–6 m",
+        "0.6–6 m"
+      ],
+      [
+        "빔각",
+        "Beam angle",
+        "90°",
+        "90°"
+      ],
+      [
+        "색온도",
+        "Colour temperature",
+        "3200–5800K, 11단계",
+        "3200–5800K, 11 steps"
+      ],
+      [
+        "밝기",
+        "Dimming",
+        "10–100%, 10단계",
+        "10–100%, 10 steps"
+      ],
+      [
+        "광속",
+        "Luminous flux",
+        "1,100 lm / 터보 2,200 lm",
+        "1,100 lm / turbo 2,200 lm"
+      ],
+      [
+        "입력 전압",
+        "Input voltage",
+        "DC 12V",
+        "12V DC"
+      ],
+      [
+        "소비 전력",
+        "Power",
+        "최대 18W / 터보 36W",
+        "18W max / turbo 36W"
+      ],
+      [
+        "배터리",
+        "Battery",
+        "12V 5,200mAh 리튬이온",
+        "12V 5,200mAh Li-ion"
+      ],
+      [
+        "연속 사용",
+        "Runtime",
+        "약 2시간 30분 / 터보 약 1시간 15분",
+        "About 2 h 30 min / turbo about 1 h 15 min"
+      ]
     ],
     "kits": [
-      ["DSLR 키트", "DSLR kit", "ML-115R 모듈, ML-DF3 디퓨저, ML-PC1 케이블, ML-SL10/AT1 슬라이드, ML-CHG1 충전기, ML-BA12 배터리", "ML-115R module, ML-DF3 diffuser, ML-PC1 cable, ML-SL10/AT1 slide, ML-CHG1 charger, ML-BA12 battery"],
-      ["VR360 키트", "VR360 kit", "ML-115R ×2, ML-DF3 ×2, ML-PC1 ×2, ML-LB4 VR360 브래킷, ML-CHG1 ×2, ML-BA12 ×2, ML-EB1 10cm 연장바", "ML-115R ×2, ML-DF3 ×2, ML-PC1 ×2, ML-LB4 VR360 bracket, ML-CHG1 ×2, ML-BA12 ×2, ML-EB1 10 cm extension bar"],
-      ["ENG 카메라 키트", "ENG camera kit", "ML-115R 모듈, ML-DF3 디퓨저, ML-PT2 D-Tap 케이블", "ML-115R module, ML-DF3 diffuser, ML-PT2 D-Tap cable"]
+      [
+        "DSLR 키트",
+        "DSLR kit",
+        "ML-115R 모듈, ML-DF3 디퓨저, ML-PC1 케이블, ML-SL10/AT1 슬라이드, ML-CHG1 충전기, ML-BA12 배터리",
+        "ML-115R module, ML-DF3 diffuser, ML-PC1 cable, ML-SL10/AT1 slide, ML-CHG1 charger, ML-BA12 battery"
+      ],
+      [
+        "VR360 키트",
+        "VR360 kit",
+        "ML-115R ×2, ML-DF3 ×2, ML-PC1 ×2, ML-LB4 VR360 브래킷, ML-CHG1 ×2, ML-BA12 ×2, ML-EB1 10cm 연장바",
+        "ML-115R ×2, ML-DF3 ×2, ML-PC1 ×2, ML-LB4 VR360 bracket, ML-CHG1 ×2, ML-BA12 ×2, ML-EB1 10 cm extension bar"
+      ],
+      [
+        "ENG 카메라 키트",
+        "ENG camera kit",
+        "ML-115R 모듈, ML-DF3 디퓨저, ML-PT2 D-Tap 케이블",
+        "ML-115R module, ML-DF3 diffuser, ML-PT2 D-Tap cable"
+      ]
     ],
     "docs": [
-      ["manual", "matrix-light-ml-115r-%ec%82%ac%ec%9a%a9%ec%9e%90-%ed%95%9c%ea%b8%80-%eb%a7%a4%eb%89%b4%ec%96%bc-final.pdf"]
+      [
+        "manual",
+        "matrix-light-ml-115r-%ec%82%ac%ec%9a%a9%ec%9e%90-%ed%95%9c%ea%b8%80-%eb%a7%a4%eb%89%b4%ec%96%bc-final.pdf"
+      ]
+    ],
+    "bg": "#f5f5f7",
+    "features": [
+      {
+        "img": "ml115r-vr.jpg",
+        "tone": "light",
+        "ko": [
+          "렌즈를 감싸는 링",
+          "링 구조로 그림자 없는 빛을 만듭니다. USB로 여러 대를 하나처럼 제어해 VR 360° 촬영에 씁니다."
+        ],
+        "en": [
+          "A ring around the lens",
+          "The ring shape gives shadow-free light. Link several units over USB and control them as one for VR 360° shoots."
+        ]
+      },
+      {
+        "img": "../field-ring.jpg",
+        "tone": "light",
+        "ko": [
+          "근접·특수 촬영",
+          "고속 카메라, 디지털 현미경, 크로마키, 적외선 촬영까지."
+        ],
+        "en": [
+          "Close-up and special shoots",
+          "High-speed cameras, digital microscopes, chroma key and infrared."
+        ]
+      }
     ]
   },
   {
@@ -114,33 +550,123 @@
     "category": "top",
     "badge": "",
     "image": "products/ml-80.jpg",
-    "name": { "ko": "ML-80 LED 라이트", "en": "ML-80 LED Light" },
-    "tagline": { "ko": "185g 경량 기본형", "en": "185 g, the essential" },
+    "name": {
+      "ko": "ML-80 LED 라이트",
+      "en": "ML-80 LED Light"
+    },
+    "tagline": {
+      "ko": "185g 경량 기본형",
+      "en": "185 g, the essential"
+    },
     "summary": {
       "ko": "185g의 가벼운 무게에 1,250 lm. 스위치 두 개로 전원과 색온도(3단계)를 바로 바꿉니다. 650 lm에서 5시간 연속 사용합니다.",
       "en": "1,250 lm in 185 g. Two switches for power and three colour temperatures. Five hours of runtime at 650 lm."
     },
-    "keys": [["1,250 lm", "", ""], ["185 g", "", ""], ["5 h", "650 lm", "at 650 lm"]],
+    "keys": [
+      [
+        "1,250 lm",
+        "",
+        ""
+      ],
+      [
+        "185 g",
+        "",
+        ""
+      ],
+      [
+        "5 h",
+        "650 lm",
+        "at 650 lm"
+      ]
+    ],
     "specs": [
-      ["크기", "Dimensions", "105 × 87 × 27 mm", "105 × 87 × 27 mm"],
-      ["무게", "Weight", "185 g", "185 g"],
-      ["유효 조사거리", "Effective range", "0.6–20 m", "0.6–20 m"],
-      ["색온도", "Colour temperature", "3400K, 4500K, 5600K", "3400K, 4500K, 5600K"],
-      ["광속", "Luminous flux", "650 lm / 1,250 lm", "650 lm / 1,250 lm"],
-      ["입력 전압", "Input voltage", "DC 12V", "12V DC"],
-      ["소비 전력", "Power", "11.5W / 23W", "11.5W / 23W"],
-      ["효율", "Efficacy", "66 lm/W", "66 lm/W"],
-      ["배터리", "Battery", "12V 5,200mAh 리튬이온", "12V 5,200mAh Li-ion"],
-      ["연속 사용", "Runtime", "5시간(650 lm) / 2시간 30분(1,250 lm)", "5 h (650 lm) / 2 h 30 min (1,250 lm)"]
+      [
+        "크기",
+        "Dimensions",
+        "105 × 87 × 27 mm",
+        "105 × 87 × 27 mm"
+      ],
+      [
+        "무게",
+        "Weight",
+        "185 g",
+        "185 g"
+      ],
+      [
+        "유효 조사거리",
+        "Effective range",
+        "0.6–20 m",
+        "0.6–20 m"
+      ],
+      [
+        "색온도",
+        "Colour temperature",
+        "3400K, 4500K, 5600K",
+        "3400K, 4500K, 5600K"
+      ],
+      [
+        "광속",
+        "Luminous flux",
+        "650 lm / 1,250 lm",
+        "650 lm / 1,250 lm"
+      ],
+      [
+        "입력 전압",
+        "Input voltage",
+        "DC 12V",
+        "12V DC"
+      ],
+      [
+        "소비 전력",
+        "Power",
+        "11.5W / 23W",
+        "11.5W / 23W"
+      ],
+      [
+        "효율",
+        "Efficacy",
+        "66 lm/W",
+        "66 lm/W"
+      ],
+      [
+        "배터리",
+        "Battery",
+        "12V 5,200mAh 리튬이온",
+        "12V 5,200mAh Li-ion"
+      ],
+      [
+        "연속 사용",
+        "Runtime",
+        "5시간(650 lm) / 2시간 30분(1,250 lm)",
+        "5 h (650 lm) / 2 h 30 min (1,250 lm)"
+      ]
     ],
     "kits": [
-      ["ENG 카메라 키트", "ENG camera kit", "ML-80 모듈, ML-PT2 D-Tap 케이블, ML-DF1 디퓨저, ML-LB3 브래킷, ML-MSC1 슈 컨버터", "ML-80 module, ML-PT2 D-Tap cable, ML-DF1 diffuser, ML-LB3 bracket, ML-MSC1 shoe converter"],
-      ["핸드헬드 키트", "Handheld kit", "ML-80 모듈, ML-CHG1 충전기, ML-SL30/AT1 슬라이드, ML-DF1 디퓨저, ML-PC1 케이블, ML-LB3 브래킷, ML-BA12 배터리", "ML-80 module, ML-CHG1 charger, ML-SL30/AT1 slide, ML-DF1 diffuser, ML-PC1 cable, ML-LB3 bracket, ML-BA12 battery"]
+      [
+        "ENG 카메라 키트",
+        "ENG camera kit",
+        "ML-80 모듈, ML-PT2 D-Tap 케이블, ML-DF1 디퓨저, ML-LB3 브래킷, ML-MSC1 슈 컨버터",
+        "ML-80 module, ML-PT2 D-Tap cable, ML-DF1 diffuser, ML-LB3 bracket, ML-MSC1 shoe converter"
+      ],
+      [
+        "핸드헬드 키트",
+        "Handheld kit",
+        "ML-80 모듈, ML-CHG1 충전기, ML-SL30/AT1 슬라이드, ML-DF1 디퓨저, ML-PC1 케이블, ML-LB3 브래킷, ML-BA12 배터리",
+        "ML-80 module, ML-CHG1 charger, ML-SL30/AT1 slide, ML-DF1 diffuser, ML-PC1 cable, ML-LB3 bracket, ML-BA12 battery"
+      ]
     ],
     "docs": [
-      ["manual", "matrix-light-ml-80-%ed%95%9c%ea%b8%80%eb%a7%a4%eb%89%b4%ec%96%bc-20110207.pdf"],
-      ["brochure", "ml-80-e-brochure-%ed%95%9c%ea%b8%80-2.pdf"]
-    ]
+      [
+        "manual",
+        "matrix-light-ml-80-%ed%95%9c%ea%b8%80%eb%a7%a4%eb%89%b4%ec%96%bc-20110207.pdf"
+      ],
+      [
+        "brochure",
+        "ml-80-e-brochure-%ed%95%9c%ea%b8%80-2.pdf"
+      ]
+    ],
+    "bg": "#ffffff",
+    "features": []
   },
   {
     "id": "ml-sl5",
@@ -148,32 +674,119 @@
     "category": "spot",
     "badge": "BEST",
     "image": "products/ml-sl5.jpg",
-    "name": { "ko": "ML-SL5 LED 스팟 라이트", "en": "ML-SL5 LED Spot Light" },
-    "tagline": { "ko": "IP68 방수 헤드 고연색 스팟", "en": "IP68 waterproof high-CRI spot" },
+    "name": {
+      "ko": "ML-SL5 LED 스팟 라이트",
+      "en": "ML-SL5 LED Spot Light"
+    },
+    "tagline": {
+      "ko": "IP68 방수 헤드 고연색 스팟",
+      "en": "IP68 waterproof high-CRI spot"
+    },
     "summary": {
       "ko": "1m에서 약 3,500 lux를 내는 휴대용 스팟. IP68 방수 헤드와 전용 방수 가방, CRI 97 이상의 연색성, DMX-512 제어를 갖췄습니다.",
       "en": "A portable spot rated at about 3,500 lux at 1 m, with an IP68 waterproof head and bag, CRI above 97 and DMX-512 control."
     },
-    "keys": [["3,500 lux", "1m", "at 1 m"], ["CRI 97+", "", ""], ["IP68", "", ""]],
+    "keys": [
+      [
+        "3,500 lux",
+        "1m",
+        "at 1 m"
+      ],
+      [
+        "CRI 97+",
+        "",
+        ""
+      ],
+      [
+        "IP68",
+        "",
+        ""
+      ]
+    ],
     "specs": [
-      ["헤드", "Lamp head", "Ø95 × 119 mm, 600 g", "Ø95 × 119 mm, 600 g"],
-      ["빔각", "Beam angle", "60°", "60°"],
-      ["틸트", "Tilt", "±90°", "±90°"],
-      ["입력", "Input", "DC 48V, 정격 70W / 최대 100W, 4핀 XLR", "48V DC, 70W nominal / 100W max, 4-pin XLR"],
-      ["색온도", "Colour temperature", "2800–6500K (±400K)", "2800–6500K (±400K)"],
-      ["연색성", "Colour rendering", "CRI > 97, TLCI > 95", "CRI > 97, TLCI > 95"],
-      ["디밍", "Dimming", "0–100%", "0–100%"],
-      ["제어", "Control", "온보드 컨트롤러, 3핀 DMX 입출력", "On-board controller, 3-pin DMX in/through"],
-      ["방수", "Protection", "IP68", "IP68"],
-      ["동작 온도", "Operating temperature", "-20 ~ +45℃", "-20 to +45°C"],
-      ["LED 수명", "LED life", "50,000시간 (L70)", "50,000 h (L70)"]
+      [
+        "헤드",
+        "Lamp head",
+        "Ø95 × 119 mm, 600 g",
+        "Ø95 × 119 mm, 600 g"
+      ],
+      [
+        "빔각",
+        "Beam angle",
+        "60°",
+        "60°"
+      ],
+      [
+        "틸트",
+        "Tilt",
+        "±90°",
+        "±90°"
+      ],
+      [
+        "입력",
+        "Input",
+        "DC 48V, 정격 70W / 최대 100W, 4핀 XLR",
+        "48V DC, 70W nominal / 100W max, 4-pin XLR"
+      ],
+      [
+        "색온도",
+        "Colour temperature",
+        "2800–6500K (±400K)",
+        "2800–6500K (±400K)"
+      ],
+      [
+        "연색성",
+        "Colour rendering",
+        "CRI > 97, TLCI > 95",
+        "CRI > 97, TLCI > 95"
+      ],
+      [
+        "디밍",
+        "Dimming",
+        "0–100%",
+        "0–100%"
+      ],
+      [
+        "제어",
+        "Control",
+        "온보드 컨트롤러, 3핀 DMX 입출력",
+        "On-board controller, 3-pin DMX in/through"
+      ],
+      [
+        "방수",
+        "Protection",
+        "IP68",
+        "IP68"
+      ],
+      [
+        "동작 온도",
+        "Operating temperature",
+        "-20 ~ +45℃",
+        "-20 to +45°C"
+      ],
+      [
+        "LED 수명",
+        "LED life",
+        "50,000시간 (L70)",
+        "50,000 h (L70)"
+      ]
     ],
     "kits": [
-      ["기본 구성", "In the box", "ML-SL5 라이트 헤드, ML-HG1 핸드 그립, ML-PS5 전원부, ML-WPB1 방수 가방", "ML-SL5 light head, ML-HG1 hand grip, ML-PS5 power supply, ML-WPB1 waterproof bag"]
+      [
+        "기본 구성",
+        "In the box",
+        "ML-SL5 라이트 헤드, ML-HG1 핸드 그립, ML-PS5 전원부, ML-WPB1 방수 가방",
+        "ML-SL5 light head, ML-HG1 hand grip, ML-PS5 power supply, ML-WPB1 waterproof bag"
+      ]
     ],
     "docs": [
-      ["manual", "matrix-light-ml-sl5-user-manual-korean.pdf"]
-    ]
+      [
+        "manual",
+        "matrix-light-ml-sl5-user-manual-korean.pdf"
+      ]
+    ],
+    "bg": "#eceef1",
+    "features": []
   },
   {
     "id": "ml-sg4k",
@@ -181,33 +794,143 @@
     "category": "spot",
     "badge": "SALE",
     "image": "products/ml-sg4k.jpg",
-    "name": { "ko": "ML-SG4K LED 선건", "en": "ML-SG4K LED Sun Gun" },
-    "tagline": { "ko": "4,750 lm 전천후 선건", "en": "4,750 lm all-weather sun gun" },
+    "name": {
+      "ko": "ML-SG4K LED 선건",
+      "en": "ML-SG4K LED Sun Gun"
+    },
+    "tagline": {
+      "ko": "4,750 lm 전천후 선건",
+      "en": "4,750 lm all-weather sun gun"
+    },
     "summary": {
       "ko": "동급 최고 밝기 4,750 lm의 휴대용 선건. 가볍고 단단한 알루미늄 바디, IP64 생활방수, 손잡이 버튼으로 10단계 밝기 조절. 최대 밝기로 2시간 연속 사용합니다.",
       "en": "A handheld sun gun with a class-leading 4,750 lm. Light, rigid aluminium body, IP64 rain protection and 10-step dimming from the handle. Two hours at full output."
     },
-    "keys": [["4,750 lm", "", ""], ["IP64", "", ""], ["2 h", "최대 출력", "at full"]],
+    "keys": [
+      [
+        "4,750 lm",
+        "",
+        ""
+      ],
+      [
+        "IP64",
+        "",
+        ""
+      ],
+      [
+        "2 h",
+        "최대 출력",
+        "at full"
+      ]
+    ],
     "specs": [
-      ["유효 조사거리", "Effective range", "0.6–10 m", "0.6–10 m"],
-      ["빔각", "Beam angle", "60° × 60°", "60° × 60°"],
-      ["색온도", "Colour temperature", "4000K", "4000K"],
-      ["밝기", "Dimming", "10–100%, 10단계", "10–100%, 10 steps"],
-      ["광속", "Luminous flux", "4,750 lm", "4,750 lm"],
-      ["1m 조도", "Illuminance at 1 m", "최대 4,000 lux", "Up to 4,000 lux"],
-      ["구동 전압", "Drive voltage", "DC 48V", "48V DC"],
-      ["소비 전력", "Power", "최대 48W", "48W max"],
-      ["효율", "Efficacy", "96 lm/W", "96 lm/W"],
-      ["배터리", "Battery", "48V 2,600mAh 리튬이온", "48V 2,600mAh Li-ion"],
-      ["연속 사용", "Runtime", "최대 밝기 2시간", "2 h at full output"],
-      ["방수", "Protection", "IP64", "IP64"]
+      [
+        "유효 조사거리",
+        "Effective range",
+        "0.6–10 m",
+        "0.6–10 m"
+      ],
+      [
+        "빔각",
+        "Beam angle",
+        "60° × 60°",
+        "60° × 60°"
+      ],
+      [
+        "색온도",
+        "Colour temperature",
+        "4000K",
+        "4000K"
+      ],
+      [
+        "밝기",
+        "Dimming",
+        "10–100%, 10단계",
+        "10–100%, 10 steps"
+      ],
+      [
+        "광속",
+        "Luminous flux",
+        "4,750 lm",
+        "4,750 lm"
+      ],
+      [
+        "1m 조도",
+        "Illuminance at 1 m",
+        "최대 4,000 lux",
+        "Up to 4,000 lux"
+      ],
+      [
+        "구동 전압",
+        "Drive voltage",
+        "DC 48V",
+        "48V DC"
+      ],
+      [
+        "소비 전력",
+        "Power",
+        "최대 48W",
+        "48W max"
+      ],
+      [
+        "효율",
+        "Efficacy",
+        "96 lm/W",
+        "96 lm/W"
+      ],
+      [
+        "배터리",
+        "Battery",
+        "48V 2,600mAh 리튬이온",
+        "48V 2,600mAh Li-ion"
+      ],
+      [
+        "연속 사용",
+        "Runtime",
+        "최대 밝기 2시간",
+        "2 h at full output"
+      ],
+      [
+        "방수",
+        "Protection",
+        "IP64",
+        "IP64"
+      ]
     ],
     "kits": [
-      ["기본 구성", "In the box", "ML-SG4K 모듈, ML-PC10 케이블, ML-DF4 디퓨저, ML-BA48W 배터리(48V/125W), ML-CHG5 충전기", "ML-SG4K module, ML-PC10 cable, ML-DF4 diffuser, ML-BA48W battery (48V/125W), ML-CHG5 charger"],
-      ["옵션", "Options", "ML-BA48W 스트랩, ML-LS1 스탠드, ML-PS2 AC 전원부, ML-PC11 연장 케이블", "ML-BA48W strap, ML-LS1 stand, ML-PS2 AC power supply, ML-PC11 extension cable"]
+      [
+        "기본 구성",
+        "In the box",
+        "ML-SG4K 모듈, ML-PC10 케이블, ML-DF4 디퓨저, ML-BA48W 배터리(48V/125W), ML-CHG5 충전기",
+        "ML-SG4K module, ML-PC10 cable, ML-DF4 diffuser, ML-BA48W battery (48V/125W), ML-CHG5 charger"
+      ],
+      [
+        "옵션",
+        "Options",
+        "ML-BA48W 스트랩, ML-LS1 스탠드, ML-PS2 AC 전원부, ML-PC11 연장 케이블",
+        "ML-BA48W strap, ML-LS1 stand, ML-PS2 AC power supply, ML-PC11 extension cable"
+      ]
     ],
     "docs": [
-      ["manual", "ml-sg4k-%ec%82%ac%ec%9a%a9%ec%9e%90-%eb%a7%a4%eb%89%b4%ec%96%bc.pdf"]
+      [
+        "manual",
+        "ml-sg4k-%ec%82%ac%ec%9a%a9%ec%9e%90-%eb%a7%a4%eb%89%b4%ec%96%bc.pdf"
+      ]
+    ],
+    "bg": "#eceef1",
+    "features": [
+      {
+        "img": "../field-sg4k.jpg",
+        "tone": "light",
+        "ko": [
+          "현장의 선건",
+          "동급 최고 밝기 4,750 lm. 손잡이 버튼으로 밝기를 10단계 조절합니다."
+        ],
+        "en": [
+          "A sun gun for the field",
+          "4,750 lm, the brightest in its class. Ten brightness steps from the grip button."
+        ]
+      }
     ]
   },
   {
@@ -215,35 +938,185 @@
     "model": "ML-AL1 · 2 · 4",
     "category": "studio",
     "badge": "HOT",
-    "image": "products/ml-al124.jpg",
-    "name": { "ko": "ALL LIGHT 1 · 2 · 4", "en": "ALL LIGHT 1 · 2 · 4" },
-    "tagline": { "ko": "RGB 풀컬러 스튜디오 패널", "en": "Full-colour RGB studio panels" },
+    "image": "products/ml-al2.jpg",
+    "name": {
+      "ko": "ALL LIGHT 1 · 2 · 4",
+      "en": "ALL LIGHT 1 · 2 · 4"
+    },
+    "tagline": {
+      "ko": "RGB 풀컬러 스튜디오 패널",
+      "en": "Full-colour RGB studio panels"
+    },
     "summary": {
       "ko": "방송, 영화, 광고, 공연용 풀컬러 소프트 패널. 그래픽 터치 패널, DMX-512·LAN·블루투스 제어, 프리셋과 사용자 저장, 수백 가지 컬러 필터를 지원합니다.",
       "en": "Full-colour soft panels for broadcast, film, commercials and live events. Graphic touch panel, DMX-512, LAN and Bluetooth control, presets and user memory, and hundreds of colour filters."
     },
-    "keys": [["2800–10,000K", "", ""], ["CRI 95+", "", ""], ["Bluetooth", "", ""]],
+    "keys": [
+      [
+        "2800–10,000K",
+        "",
+        ""
+      ],
+      [
+        "CRI 95+",
+        "",
+        ""
+      ],
+      [
+        "Bluetooth",
+        "",
+        ""
+      ]
+    ],
     "specs": [
-      ["패널 크기", "Panel size", "AL1 310×166 / AL2 310×310 / AL4 610×310 mm", "AL1 310×166 / AL2 310×310 / AL4 610×310 mm"],
-      ["무게", "Weight", "6.5 / 8.9 / 16.0 kg", "6.5 / 8.9 / 16.0 kg"],
-      ["정격 전력", "Nominal power", "110 / 220 / 450 W", "110 / 220 / 450 W"],
-      ["빔각", "Beam angle", "115°", "115°"],
-      ["입력", "Input", "DC 48V, 3핀 XLR", "48V DC, 3-pin XLR"],
-      ["색온도", "Colour temperature", "2800–10,000K 연속 가변 (±100K)", "2800–10,000K continuous (±100K)"],
-      ["컬러", "Colour", "RGB+WW+PW, 색상·채도 제어, 그린-마젠타 보정", "RGB+WW+PW, hue and saturation, green-magenta correction"],
-      ["연색성", "Colour rendering", "CRI > 95, TLCI > 91", "CRI > 95, TLCI > 91"],
-      ["제어", "Control", "5핀 DMX, RJ45 LAN, USB-A, 블루투스", "5-pin DMX, RJ45 LAN, USB-A, Bluetooth"],
-      ["3m 조도 (5600K)", "Illuminance at 3 m (5600K)", "AL1 406 / AL2 811 / AL4 1,623 lux", "AL1 406 / AL2 811 / AL4 1,623 lux"],
-      ["LED 수명", "LED life", "50,000시간 (L70)", "50,000 h (L70)"],
-      ["보호 등급", "Protection", "IP20", "IP20"]
+      [
+        "패널 크기",
+        "Panel size",
+        "AL1 310×166 / AL2 310×310 / AL4 610×310 mm",
+        "AL1 310×166 / AL2 310×310 / AL4 610×310 mm"
+      ],
+      [
+        "무게",
+        "Weight",
+        "6.5 / 8.9 / 16.0 kg",
+        "6.5 / 8.9 / 16.0 kg"
+      ],
+      [
+        "정격 전력",
+        "Nominal power",
+        "110 / 220 / 450 W",
+        "110 / 220 / 450 W"
+      ],
+      [
+        "빔각",
+        "Beam angle",
+        "115°",
+        "115°"
+      ],
+      [
+        "입력",
+        "Input",
+        "DC 48V, 3핀 XLR",
+        "48V DC, 3-pin XLR"
+      ],
+      [
+        "색온도",
+        "Colour temperature",
+        "2800–10,000K 연속 가변 (±100K)",
+        "2800–10,000K continuous (±100K)"
+      ],
+      [
+        "컬러",
+        "Colour",
+        "RGB+WW+PW, 색상·채도 제어, 그린-마젠타 보정",
+        "RGB+WW+PW, hue and saturation, green-magenta correction"
+      ],
+      [
+        "연색성",
+        "Colour rendering",
+        "CRI > 95, TLCI > 91",
+        "CRI > 95, TLCI > 91"
+      ],
+      [
+        "제어",
+        "Control",
+        "5핀 DMX, RJ45 LAN, USB-A, 블루투스",
+        "5-pin DMX, RJ45 LAN, USB-A, Bluetooth"
+      ],
+      [
+        "3m 조도 (5600K)",
+        "Illuminance at 3 m (5600K)",
+        "AL1 406 / AL2 811 / AL4 1,623 lux",
+        "AL1 406 / AL2 811 / AL4 1,623 lux"
+      ],
+      [
+        "LED 수명",
+        "LED life",
+        "50,000시간 (L70)",
+        "50,000 h (L70)"
+      ],
+      [
+        "보호 등급",
+        "Protection",
+        "IP20",
+        "IP20"
+      ]
     ],
     "kits": [
-      ["모델별 구성", "Per model", "LED 모듈, ML-APC1 AC 케이블, ML-APC2 DC 케이블, 전용 48V 전원부(APS1·2·4), 반도어(ABD1·2·4), 레인커버(RC1·2·4)", "LED module, ML-APC1 AC cable, ML-APC2 DC cable, 48V power supply (APS1·2·4), barn door (ABD1·2·4), rain cover (RC1·2·4)"],
-      ["옵션", "Options", "ML-PB48 / ML-BA24 배터리 전원, ML-AT2 클램프 또는 ML-QR1 레일 어댑터", "ML-PB48 / ML-BA24 battery power, ML-AT2 clamp or ML-QR1 rail adapter"]
+      [
+        "모델별 구성",
+        "Per model",
+        "LED 모듈, ML-APC1 AC 케이블, ML-APC2 DC 케이블, 전용 48V 전원부(APS1·2·4), 반도어(ABD1·2·4), 레인커버(RC1·2·4)",
+        "LED module, ML-APC1 AC cable, ML-APC2 DC cable, 48V power supply (APS1·2·4), barn door (ABD1·2·4), rain cover (RC1·2·4)"
+      ],
+      [
+        "옵션",
+        "Options",
+        "ML-PB48 / ML-BA24 배터리 전원, ML-AT2 클램프 또는 ML-QR1 레일 어댑터",
+        "ML-PB48 / ML-BA24 battery power, ML-AT2 clamp or ML-QR1 rail adapter"
+      ]
     ],
     "docs": [
-      ["manual", "matrix-light-all-light-user-manual-korean.pdf"],
-      ["brochure", "all-light-brochure-korean.pdf"]
+      [
+        "manual",
+        "matrix-light-all-light-user-manual-korean.pdf"
+      ],
+      [
+        "brochure",
+        "all-light-brochure-korean.pdf"
+      ]
+    ],
+    "bg": "#ffffff",
+    "tall": true,
+    "features": [
+      {
+        "img": "al-head.jpg",
+        "tone": "light",
+        "ko": [
+          "부드러운 풀컬러 패널",
+          "RGB+WW+PW 광원으로 2800–10,000K 연속 가변. 그린-마젠타 보정까지 지원합니다."
+        ],
+        "en": [
+          "A soft full-colour panel",
+          "RGB+WW+PW sources, 2800–10,000K continuously variable, with green-magenta correction."
+        ]
+      },
+      {
+        "img": "ml-al124.jpg",
+        "tone": "light",
+        "ko": [
+          "세 가지 크기",
+          "AL1 310×166, AL2 310×310, AL4 610×310 mm. 공간과 용도에 맞게 고릅니다."
+        ],
+        "en": [
+          "Three sizes",
+          "AL1 310×166, AL2 310×310 and AL4 610×310 mm. Pick the one that fits the set."
+        ]
+      },
+      {
+        "img": "al-ui.jpg",
+        "tone": "light",
+        "ko": [
+          "그래픽 터치 패널",
+          "색상과 채도를 화면에서 바로 고르고 프리셋으로 저장합니다. DMX-512·LAN·블루투스로 원격 제어합니다."
+        ],
+        "en": [
+          "Graphic touch panel",
+          "Pick hue and saturation on screen and save presets. Remote control over DMX-512, LAN and Bluetooth."
+        ]
+      },
+      {
+        "img": "al-studio.jpg",
+        "tone": "light",
+        "ko": [
+          "뉴스룸 세트부터 크로마키까지",
+          "방송, 영화, 광고, 공연 현장에서 씁니다."
+        ],
+        "en": [
+          "From newsroom sets to chroma key",
+          "Used for broadcast, film, commercials and live shows."
+        ]
+      }
     ]
   },
   {
@@ -252,31 +1125,134 @@
     "category": "studio",
     "badge": "BEST",
     "image": "products/ml-al5.jpg",
-    "name": { "ko": "ALL LIGHT 5", "en": "ALL LIGHT 5" },
-    "tagline": { "ko": "CRI 97 고연색 스튜디오 조명", "en": "CRI 97 studio light" },
+    "name": {
+      "ko": "ALL LIGHT 5",
+      "en": "ALL LIGHT 5"
+    },
+    "tagline": {
+      "ko": "CRI 97 고연색 스튜디오 조명",
+      "en": "CRI 97 studio light"
+    },
     "summary": {
       "ko": "방송·스튜디오에 꼭 필요한 기능만 담은 합리적인 고연색 조명. 온도 변화에도 색온도가 안정적이고, DMX-512 8/16bit 제어를 지원합니다.",
       "en": "A sensible high-CRI studio light with only what the set needs. Colour temperature stays stable as it warms up, with 8/16-bit DMX-512 control."
     },
-    "keys": [["CRI 97+", "", ""], ["150 W", "", ""], ["DMX 16bit", "", ""]],
+    "keys": [
+      [
+        "CRI 97+",
+        "",
+        ""
+      ],
+      [
+        "150 W",
+        "",
+        ""
+      ],
+      [
+        "DMX 16bit",
+        "",
+        ""
+      ]
+    ],
     "specs": [
-      ["광학", "Optics", "소프트 디퓨전 패널 410 × 210 mm", "Soft diffusion panel 410 × 210 mm"],
-      ["빔각", "Beam angle", "115°", "115°"],
-      ["무게", "Weight", "4.7 kg", "4.7 kg"],
-      ["틸트", "Tilt", "±90°, 스틸 요크", "±90°, steel yoke"],
-      ["입력", "Input", "DC 48V, PowerCon 3핀", "48V DC, 3-pin PowerCon"],
-      ["소비 전력", "Power", "정격 150W / 최대 230W", "150W nominal / 230W max"],
-      ["색온도", "Colour temperature", "2800–5600K 연속 가변 (±400K)", "2800–5600K continuous (±400K)"],
-      ["연색성", "Colour rendering", "CRI > 97, TLCI > 95", "CRI > 97, TLCI > 95"],
-      ["제어", "Control", "온보드 컨트롤러, 3핀 DMX 입출력", "On-board controller, 3-pin DMX in/through"],
-      ["3m 조도", "Illuminance at 3 m", "550 lux (터보 850 lux)", "550 lux (turbo 850 lux)"],
-      ["LED 수명", "LED life", "50,000시간 (L70)", "50,000 h (L70)"],
-      ["보호 등급", "Protection", "IP20", "IP20"]
+      [
+        "광학",
+        "Optics",
+        "소프트 디퓨전 패널 410 × 210 mm",
+        "Soft diffusion panel 410 × 210 mm"
+      ],
+      [
+        "빔각",
+        "Beam angle",
+        "115°",
+        "115°"
+      ],
+      [
+        "무게",
+        "Weight",
+        "4.7 kg",
+        "4.7 kg"
+      ],
+      [
+        "틸트",
+        "Tilt",
+        "±90°, 스틸 요크",
+        "±90°, steel yoke"
+      ],
+      [
+        "입력",
+        "Input",
+        "DC 48V, PowerCon 3핀",
+        "48V DC, 3-pin PowerCon"
+      ],
+      [
+        "소비 전력",
+        "Power",
+        "정격 150W / 최대 230W",
+        "150W nominal / 230W max"
+      ],
+      [
+        "색온도",
+        "Colour temperature",
+        "2800–5600K 연속 가변 (±400K)",
+        "2800–5600K continuous (±400K)"
+      ],
+      [
+        "연색성",
+        "Colour rendering",
+        "CRI > 97, TLCI > 95",
+        "CRI > 97, TLCI > 95"
+      ],
+      [
+        "제어",
+        "Control",
+        "온보드 컨트롤러, 3핀 DMX 입출력",
+        "On-board controller, 3-pin DMX in/through"
+      ],
+      [
+        "3m 조도",
+        "Illuminance at 3 m",
+        "550 lux (터보 850 lux)",
+        "550 lux (turbo 850 lux)"
+      ],
+      [
+        "LED 수명",
+        "LED life",
+        "50,000시간 (L70)",
+        "50,000 h (L70)"
+      ],
+      [
+        "보호 등급",
+        "Protection",
+        "IP20",
+        "IP20"
+      ]
     ],
     "kits": [],
     "docs": [
-      ["manual", "matrix-light-all-light-5-user-manual-korean.pdf"],
-      ["brochure", "all-light-5-brochuer-ko2.pdf"]
+      [
+        "manual",
+        "matrix-light-all-light-5-user-manual-korean.pdf"
+      ],
+      [
+        "brochure",
+        "all-light-5-brochuer-ko2.pdf"
+      ]
+    ],
+    "bg": "#f5f5f7",
+    "features": [
+      {
+        "img": "al5-yoke.jpg",
+        "tone": "light",
+        "ko": [
+          "스틸 요크, ±90° 틸트",
+          "온도 변화에도 색온도가 안정적이고, DMX-512 8/16bit 제어를 지원합니다."
+        ],
+        "en": [
+          "Steel yoke, ±90° tilt",
+          "Colour temperature stays stable as it warms up. DMX-512 8/16-bit control."
+        ]
+      }
     ]
   },
   {
@@ -285,27 +1261,110 @@
     "category": "power",
     "badge": "NEW",
     "image": "products/ml-mps1.jpg",
-    "name": { "ko": "ML-MPS1 멀티 파워 서플라이", "en": "ML-MPS1 Multi Power Supply" },
-    "tagline": { "ko": "스타링크 생중계용 BP 배터리 전원", "en": "BP battery power for Starlink" },
+    "name": {
+      "ko": "ML-MPS1 멀티 파워 서플라이",
+      "en": "ML-MPS1 Multi Power Supply"
+    },
+    "tagline": {
+      "ko": "스타링크 생중계용 BP 배터리 전원",
+      "en": "BP battery power for Starlink"
+    },
     "summary": {
       "ko": "AC 전원 없이 V-mount BP 배터리로 스타링크 위성 안테나와 카메라를 함께 구동합니다. 사용 중 배터리를 바꿀 수 있어 끊김 없는 생중계가 가능합니다.",
       "en": "Runs a Starlink antenna and your camera together on V-mount BP batteries, no mains needed. Hot-swap batteries mid-broadcast without interruption."
     },
-    "keys": [["AC 220V", "400W", "400W"], ["V-mount ×4", "", ""], ["2.3 kg", "", ""]],
+    "keys": [
+      [
+        "AC 220V",
+        "400W",
+        "400W"
+      ],
+      [
+        "V-mount ×4",
+        "",
+        ""
+      ],
+      [
+        "2.3 kg",
+        "",
+        ""
+      ]
+    ],
     "specs": [
-      ["입력", "Input", "DC 24V 16A 400W (BP 배터리 4개 연결)", "24V DC 16A 400W (4 BP batteries)"],
-      ["출력", "Output", "DC 14.4V 4A 48W / AC 220V 2A 400W", "14.4V DC 4A 48W / 220V AC 2A 400W"],
-      ["배터리 연결", "Battery mount", "V-mount BP 배터리 플레이트", "V-mount BP battery plates"],
-      ["무게", "Weight", "2.3 kg (배터리 제외)", "2.3 kg (without batteries)"],
-      ["크기", "Dimensions", "136 × 136 × 244 mm", "136 × 136 × 244 mm"],
-      ["제어", "Control", "온보드 컨트롤러, 배터리 잔량 표시", "On-board controller, battery level display"],
-      ["보호 등급", "Protection", "IP20", "IP20"],
-      ["색상", "Colour", "실버 / 블랙", "Silver / black"]
+      [
+        "입력",
+        "Input",
+        "DC 24V 16A 400W (BP 배터리 4개 연결)",
+        "24V DC 16A 400W (4 BP batteries)"
+      ],
+      [
+        "출력",
+        "Output",
+        "DC 14.4V 4A 48W / AC 220V 2A 400W",
+        "14.4V DC 4A 48W / 220V AC 2A 400W"
+      ],
+      [
+        "배터리 연결",
+        "Battery mount",
+        "V-mount BP 배터리 플레이트",
+        "V-mount BP battery plates"
+      ],
+      [
+        "무게",
+        "Weight",
+        "2.3 kg (배터리 제외)",
+        "2.3 kg (without batteries)"
+      ],
+      [
+        "크기",
+        "Dimensions",
+        "136 × 136 × 244 mm",
+        "136 × 136 × 244 mm"
+      ],
+      [
+        "제어",
+        "Control",
+        "온보드 컨트롤러, 배터리 잔량 표시",
+        "On-board controller, battery level display"
+      ],
+      [
+        "보호 등급",
+        "Protection",
+        "IP20",
+        "IP20"
+      ],
+      [
+        "색상",
+        "Colour",
+        "실버 / 블랙",
+        "Silver / black"
+      ]
     ],
     "kits": [],
     "docs": [
-      ["manual", "matrix-light-ml-ps1-user-manual-korean.pdf"],
-      ["brochure", "ml-ps1.pdf"]
+      [
+        "manual",
+        "matrix-light-ml-ps1-user-manual-korean.pdf"
+      ],
+      [
+        "brochure",
+        "ml-ps1.pdf"
+      ]
+    ],
+    "bg": "#eceef1",
+    "features": [
+      {
+        "img": "mps1-panel.jpg",
+        "tone": "light",
+        "ko": [
+          "잔량이 보이는 전원",
+          "배터리 잔량 표시와 AC 220V·DC 14.4V 출력을 한 면에 모았습니다. 사용 중에도 배터리를 바꿀 수 있습니다."
+        ],
+        "en": [
+          "Power you can read",
+          "Battery level display and AC 220V and DC 14.4V outputs on one face. Swap batteries while it runs."
+        ]
+      }
     ]
   }
 ]

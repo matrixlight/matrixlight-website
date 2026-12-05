@@ -40,9 +40,6 @@ export const testimonials = [
   },
 ];
 
-// ML-X 실측 연색 지수 R1~R15 (ML-X Concept 2.jpg)
-export const mlxCri = [98, 100, 97, 99, 98, 97, 98, 98, 97, 99, 98, 78, 98, 97, 97];
-
 export const t = {
   ko: {
     metaTitle: '매트릭스라이트 | 방송용 LED 조명',
@@ -60,16 +57,9 @@ export const t = {
     mlxNew: '신제품',
     mlxTitle: 'ML-X\n스스로 빛을 맞추는 조명',
     mlxText: 'AI 버튼을 누르면 멀티스펙트럼 센서가 주변 빛을 읽고 밝기와 색온도를 자동으로 맞춥니다. 촬영기자는 구도와 피사체에만 집중하면 됩니다.',
-    mlxKeys: [['2,200 lm', '터보 모드, 200W 백열등 수준'], ['CRI 97+', '초고연색 LED'], ['2800–6500K', '100K 단위 조절'], ['IP67', '전원 커넥터까지 방수']],
+    mlxKeys: [['2,200 lm', '터보 모드, 200W 백열등 수준'], ['CRI ≤ 96', '고연색 LED'], ['2800–6500K', '100K 단위 조절'], ['IP67', '전원 커넥터까지 방수']],
     mlxCta: '전체 사양 보기',
     quoteCta: '구매·견적 문의',
-    mlxDet: [
-      ['mlx-sensor.jpg', 'ML-X 상단의 주변광 센서', '멀티스펙트럼 센서', '적색·녹색·청색·적외선을 따로 측정합니다. AI 보정 범위는 3단계입니다.'],
-      ['mlx-lcd.jpg', 'ML-X 후면 1.4인치 컬러 LCD', '1.4" 컬러 LCD', '현재 설정과 AI 보정값을 한눈에 보여 줍니다. 메모리 버튼 M1~M3.'],
-      ['mlx-ip67.jpg', '물속에서 작동하는 ML-X', 'IP67 방수', '비와 먼지, 가장 험한 취재 현장을 위해 만들었습니다.'],
-    ],
-    criTitle: '실측 연색성',
-    criText: 'Ra(R1–R8) 98, Re(R1–R15) 97. 진한 파랑(R12)을 뺀 모든 지수가 97 이상입니다.',
     lineup: '제품 라인업',
     details: '자세히',
     fieldTitle: '뉴스가 있는 곳에',
@@ -101,6 +91,16 @@ export const t = {
     kitsTbd: '구성품 목록은 확인 후 추가합니다.',
     backToProducts: '제품 목록',
     home: '홈',
+    learnMore: '더 알아보기',
+    buy: '구매 문의',
+    overview: '개요',
+    seeSpecs: '사양 보기',
+    keyFigures: '숫자로 보는',
+    explore: '라인업 살펴보기',
+    otherProducts: '다른 제품',
+    docs: '자료 내려받기',
+    readyTitle: '현장에 맞는 구성을 안내해 드립니다',
+    readyText: '가격, 키트 구성, 납기는 전화나 이메일로 바로 답해 드립니다.',
   },
   en: {
     metaTitle: 'Matrix Light | LED lighting for broadcast',
@@ -118,16 +118,9 @@ export const t = {
     mlxNew: 'New',
     mlxTitle: 'ML-X.\nLight that reads the room.',
     mlxText: 'Stop adjusting. Start creating. Press AI and a multi-spectrum sensor reads the ambient light, then sets brightness and colour temperature for you. Focus on the shot, not the settings.',
-    mlxKeys: [['2,200 lm', 'Turbo mode, like a 200W bulb'], ['CRI 97+', 'Ultra-high colour rendering'], ['2800–6500K', 'In 100K steps'], ['IP67', 'Waterproof, incl. power connector']],
+    mlxKeys: [['2,200 lm', 'Turbo mode, like a 200W bulb'], ['CRI ≤ 96', 'High colour rendering'], ['2800–6500K', 'In 100K steps'], ['IP67', 'Waterproof, incl. power connector']],
     mlxCta: 'Full specifications',
     quoteCta: 'Buy or get a quote',
-    mlxDet: [
-      ['mlx-sensor.jpg', 'Ambient light sensor on top of ML-X', 'Multi-spectrum sensor', 'Measures red, green, blue and infrared separately. Three AI correction ranges.'],
-      ['mlx-lcd.jpg', '1.4-inch colour LCD on the back of ML-X', '1.4" colour LCD', "Shows current output and the AI's correction values at a glance. Memory buttons M1 to M3."],
-      ['mlx-ip67.jpg', 'ML-X working in water', 'IP67 waterproof', 'Built for rain, dust and the worst days on the job.'],
-    ],
-    criTitle: 'Measured colour rendering',
-    criText: 'Ra (R1–R8) 98, Re (R1–R15) 97. Every index but R12 deep blue is 97 or higher.',
     lineup: 'The lineup',
     details: 'Details',
     fieldTitle: 'Where the news happens',
@@ -159,6 +152,16 @@ export const t = {
     kitsTbd: 'Kit contents will be added soon.',
     backToProducts: 'Products',
     home: 'Home',
+    learnMore: 'Learn more',
+    buy: 'Get a quote',
+    overview: 'Overview',
+    seeSpecs: 'See specs',
+    keyFigures: 'By the numbers',
+    explore: 'Explore the lineup',
+    otherProducts: 'More products',
+    docs: 'Downloads',
+    readyTitle: 'Let us help you build the right kit',
+    readyText: 'Call or email for prices, kit options and lead times.',
   },
 };
 

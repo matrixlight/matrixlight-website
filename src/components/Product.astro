@@ -1,42 +1,114 @@
 ---
 import Base from '../layouts/Base.astro';
 import products from '../data/products.json';
-import { t, base, assetBase, categories, type Lang } from '../data/site';
+import { t, base, assetBase, contact, type Lang } from '../data/site';
 
 interface Props { lang: Lang; id: string }
 const { lang, id } = Astro.props;
-const p = products.find((x) => x.id === id)!;
+const p: any = products.find((x) => x.id === id)!;
 const s = t[lang];
 const b = base(lang);
 const ko = lang === 'ko';
-const cat = categories.find((c) => c.id === p.category)!;
 const altPath = ko ? `/en/products/${p.id}/` : `/products/${p.id}/`;
+const img = (f: string) => (f.startsWith('../') ? `/images/${f.slice(3)}` : `/images/f/${f}`);
+const others = products.filter((x) => x.id !== p.id);
 ---
 <Base lang={lang} altPath={altPath} title={`${p.name[lang]} | Matrix Light`} description={p.summary[lang]}>
-  <section class="sec"><div class="w pp">
-    <div class="pic"><img src={`/images/${p.image}`} alt={p.name[lang]} width="1200" height="900"></div>
-    <div>
-      <p class="crumb"><a href={b}>{s.home}</a> / <a href={`${b}#products`}>{s.backToProducts}</a> / {cat[lang]}</p>
-      {p.badge && <p style="font-weight:600"><span class="dot"></span>{p.badge}</p>}
-      <h1 style="font-size:clamp(34px,4.4vw,56px);margin-top:12px">{p.name[lang]}</h1>
-      <p class="lead" style="margin-top:12px;font-size:20px;color:var(--ink)">{p.tagline[lang]}</p>
-      <p class="lead" style="margin-top:14px">{p.summary[lang]}</p>
+  <nav class="lnav" aria-label={p.model}><div class="w">
+    <b>{p.model}</b>
+    <div><a href="#top">{s.overview}</a><a href="#specs">{s.specs}</a><a class="pill sm" href="#buy">{s.buy}</a></div>
+  </div></nav>
 
-      <h2 style="font-size:24px;font-weight:600;margin-top:36px">{s.specs}</h2>
-      <table class="spec">
-        {p.specs.map((r) => <tr><td>{ko ? r[0] : r[1]}</td><td>{ko ? r[2] : r[3]}</td></tr>)}
-      </table>
+  <section class="phero" id="top" style={`--pbg:${p.bg}`}>
+    <div class="w ptx">
+      {p.badge && <p class="eyebrow">{p.badge}</p>}
+      <h1>{p.model}</h1>
+      <p class="tag">{p.tagline[lang]}</p>
+      <div class="ctas"><a class="pill" href="#buy">{s.buy}</a><a class="more" href="#specs">{s.seeSpecs}</a></div>
+    </div>
+    <div class={`pimg${p.tall ? ' tall' : ''}`}>
+      <img src={`/images/${p.image}`} alt={p.name[lang]} width={p.tall ? 1500 : 2000} height={p.tall ? 2000 : 1500} fetchpriority="high">
+    </div>
+  </section>
 
-      <div class="kit">
-        <h2 style="font-size:24px;font-weight:600;margin-top:36px">{s.kits}</h2>
-        {p.kits.length === 0 && <p style="margin-top:8px">{s.kitsTbd}</p>}
-        {p.kits.map((k) => <><h3>{ko ? k[0] : k[1]}</h3><p>{ko ? k[2] : k[3]}</p></>)}
+  <section class="intro"><div class="w">
+    <p class="big r">{p.summary[lang]}</p>
+  </div></section>
+
+  <section class="pnums"><div class="w">
+    {p.keys.map((k: string[]) => (
+      <div class="r"><b>{k[0]}</b><span>{(ko ? k[1] : k[2]) || ' '}</span></div>
+    ))}
+  </div></section>
+
+  {p.steps && (
+    <section class="steps" style={`--pbg:${p.bg}`}><div class="w">
+      <h2 class="r">{p.steps[lang]}</h2>
+      <div class="stg">
+        <div class="stm" aria-hidden="true"><div class="stb">
+          {p.steps.items.map((f: any, i: number) => <img class={i === 0 ? 'on' : ''} data-i={i} src={img(f.img)} alt="" loading="lazy">)}
+        </div></div>
+        <ol class="stl">
+          {p.steps.items.map((f: any, i: number) => (
+            <li data-i={i}>
+              <img class="stmob" src={img(f.img)} alt={f[lang][0]} loading="lazy">
+              <span class="n">{String(i + 1).padStart(2, '0')}</span>
+              <h3>{f[lang][0]}</h3>
+              <p>{f[lang][1]}</p>
+            </li>
+          ))}
+        </ol>
       </div>
+    </div></section>
+  )}
 
-      <div class="acts">
-        <a class="btn fill" href={`${b}#store`}>{s.quoteCta}</a>
-        {p.docs.map(([k, f]) => <a class="btn" href={assetBase + f} target="_blank" rel="noopener">{k === 'manual' ? s.manual : s.brochure} PDF</a>)}
-      </div>
+  {p.features.map((f: any, i: number) => (
+    <section class={`feat ${f.tone === 'dark' ? 'dark' : ''} ${i % 2 ? 'alt' : ''}`}><div class="w">
+      <div class="ft r"><h2>{f[lang][0]}</h2><p>{f[lang][1]}</p></div>
+      <figure class="fi r"><img src={img(f.img)} alt={f[lang][0]} loading="lazy"></figure>
+    </div></section>
+  ))}
+
+  <section class="specs" id="specs"><div class="w">
+    <h2 class="r">{s.specs}</h2>
+    <dl class="sg">
+      {p.specs.map((r: string[]) => <div class="r"><dt>{ko ? r[0] : r[1]}</dt><dd>{ko ? r[2] : r[3]}</dd></div>)}
+    </dl>
+  </div></section>
+
+  <section class="kits"><div class="w">
+    <h2 class="r">{s.kits}</h2>
+    {p.kits.length === 0 && <p class="mut">{s.kitsTbd}</p>}
+    <div class="kg">
+      {p.kits.map((k: string[]) => <div class="kc r"><h3>{ko ? k[0] : k[1]}</h3><p>{ko ? k[2] : k[3]}</p></div>)}
     </div>
   </div></section>
+
+  <section class="buy" id="buy"><div class="w">
+    <h2 class="r">{s.readyTitle}</h2>
+    <p class="r">{s.readyText}</p>
+    <div class="ctas r">
+      <a class="pill" href={`mailto:${contact.email}?subject=${encodeURIComponent(p.model)}`}>{s.emailUs}</a>
+      <a class="pill ghost" href={`tel:${contact.phoneIntl.replace(/-/g, '')}`}>{ko ? contact.phone : contact.phoneIntl}</a>
+    </div>
+    {p.docs.length > 0 && (
+      <div class="docs r">
+        <span>{s.docs}</span>
+        {p.docs.map(([k, f]: string[]) => <a class="more" href={assetBase + f} target="_blank" rel="noopener">{k === 'manual' ? s.manual : s.brochure} PDF</a>)}
+      </div>
+    )}
+  </div></section>
+
+  <section class="others"><div class="w">
+    <h2>{s.otherProducts}</h2>
+  </div>
+    <div class="rail">
+      {others.map((o: any) => (
+        <a class="oc" href={`${b}products/${o.id}/`} style={`--pbg:${o.bg}`}>
+          <img src={`/images/${o.image}`} alt={o.name[lang]} loading="lazy">
+          <b>{o.model}</b><span>{o.tagline[lang]}</span>
+        </a>
+      ))}
+    </div>
+  </section>
 </Base>
