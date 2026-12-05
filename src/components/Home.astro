@@ -1,0 +1,153 @@
+---
+import Base from '../layouts/Base.astro';
+import products from '../data/products.json';
+import { t, base, contact, categories, testimonials, mlxCri, assetBase, type Lang } from '../data/site';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t[lang];
+const b = base(lang);
+const other = lang === 'ko' ? '/en/' : '/';
+const ko = lang === 'ko';
+---
+<Base lang={lang} altPath={other}>
+  <section class="hero" id="top">
+    <img src="/images/hero-press.jpg" alt={s.heroAlt} width="2400" height="1127" fetchpriority="high">
+    <div class="w">
+      <h1>{s.heroTitle}</h1>
+      <p>{s.heroText}</p>
+      <div class="cta"><a class="btn fill" href="#ml-x">{s.heroCta1}</a><a class="btn" href="#products">{s.heroCta2}</a></div>
+    </div>
+    <span class="cap">{s.heroCap}</span>
+  </section>
+
+  <section class="sec"><div class="w stmt">
+    <div>
+      <h2>{s.stmtTitle}</h2>
+      <p class="lead" style="margin-top:20px">{s.stmtText}</p>
+    </div>
+    <div class="figs">
+      {s.figs.map(([v, l]) => <div><b>{v}</b><span>{l}</span></div>)}
+    </div>
+  </div></section>
+
+  <section class="sec mlx" id="ml-x"><div class="w">
+    <div class="mx">
+      <img src="/images/ml-x.jpg" alt="ML-X" width="1200" height="900" loading="lazy">
+      <div>
+        <p style="font-weight:600"><span class="dot"></span>{s.mlxNew}</p>
+        <h2 style="margin-top:14px;white-space:pre-line">{s.mlxTitle}</h2>
+        <p class="lead" style="margin-top:18px">{s.mlxText}</p>
+        <div class="kv">{s.mlxKeys.map(([v, l]) => <div><b>{v}</b><span>{l}</span></div>)}</div>
+        <div class="cta"><a class="btn fill" href={`${b}products/ml-x/`}>{s.mlxCta}</a><a class="btn" href="#store">{s.quoteCta}</a></div>
+      </div>
+    </div>
+    <div class="det">
+      {s.mlxDet.map(([img, alt, h, p]) => (
+        <figure><img src={`/images/${img}`} alt={alt} width="1200" height="900" loading="lazy"><figcaption><h3>{h}</h3><p>{p}</p></figcaption></figure>
+      ))}
+    </div>
+    <div class="cri">
+      <div><h3>{s.criTitle}</h3><p class="lead" style="margin-top:8px;font-size:15px">{s.criText}</p></div>
+      <div class="bars" role="img" aria-label={s.criText}>
+        {mlxCri.map((v, i) => <div><span>{v}</span><i class={v < 90 ? 'lo' : ''} style={`height:${((v - 40) / 60) * 120}px`}></i><em>R{i + 1}</em></div>)}
+      </div>
+    </div>
+  </div></section>
+
+  <section class="sec" id="products"><div class="w">
+    <div class="ph">
+      <h2>{s.lineup}</h2>
+      <div class="tabs" id="tabs">
+        {categories.map((c, i) => <button type="button" data-c={c.id} aria-pressed={i === 0 ? 'true' : 'false'}>{c[lang]}</button>)}
+      </div>
+    </div>
+    <div class="grid" id="grid">
+      {products.map((p) => (
+        <a class="card" href={`${b}products/${p.id}/`} data-cat={p.category} style="text-decoration:none">
+          <div class="im">{p.badge && <span class={`bdg ${p.badge}`}>{p.badge}</span>}<img src={`/images/${p.image}`} alt={p.name[lang]} width="1200" height="900" loading="lazy"></div>
+          <div class="nm"><b>{p.model}</b><span>{s.details} →</span></div>
+          <p class="sb">{p.tagline[lang]}</p>
+          <div class="sp">{p.keys.map((k) => <span><b>{k[0]}</b>{(ko ? k[1] : k[2]) && ' ' + (ko ? k[1] : k[2])}</span>)}</div>
+        </a>
+      ))}
+    </div>
+  </div></section>
+
+  <section class="sec field" id="field"><div class="w">
+    <h2>{s.fieldTitle}</h2>
+    <p class="lead" style="margin-top:16px">{s.fieldText}</p>
+    <div class="mos">
+      <figure class="a"><img src="/images/field-kbs-ml9.jpg" alt="ML-9 · KBS" loading="lazy"><figcaption>ML-9 · KBS</figcaption></figure>
+      <figure><img src="/images/field-sg4k.jpg" alt="ML-SG4K + ML-9" loading="lazy"><figcaption>ML-SG4K + ML-9</figcaption></figure>
+      <figure><img src="/images/field-ml9-event.jpg" alt="ML-9" loading="lazy"><figcaption>ML-9</figcaption></figure>
+      <figure class="b"><img src="/images/field-ring.jpg" alt="ML-115R · KBS" loading="lazy"><figcaption>ML-115R · KBS</figcaption></figure>
+    </div>
+    <div class="quotes">
+      {testimonials.map((q) => <blockquote><p>“{ko ? q.ko : q.en}”</p><cite>{ko ? q.byKo : q.byEn}</cite></blockquote>)}
+    </div>
+  </div></section>
+
+  <section class="studio">
+    <img src="/images/studio.jpg" alt={s.studioAlt} loading="lazy">
+    <div class="tx">
+      <h2>{s.studioTitle}</h2>
+      <p class="lead">{s.studioText}</p>
+      <ul>
+        <li><b>ML-AL1 · 2 · 4</b><span>2800–10,000K · RGB+WW+PW</span></li>
+        <li><b>ML-AL5</b><span>CRI 97+ · TLCI 95+ · 150W</span></li>
+        <li><b>{s.control}</b><span>DMX-512 · RJ45 · Bluetooth</span></li>
+      </ul>
+      <p><a class="link" href={`${b}products/ml-al124/`}>{s.studioCta}</a></p>
+    </div>
+  </section>
+
+  <section class="sec" id="about"><div class="w">
+    <div class="co">
+      <div class="tx">
+        <h2>{s.aboutTitle}</h2>
+        <p class="lead">{s.aboutText}</p>
+        <div class="steps">{s.steps.map(([h, l]) => <div><b>{h}</b><span>{l}</span></div>)}</div>
+      </div>
+      <img src="/images/cnc.jpg" alt={s.cncAlt} loading="lazy">
+      <img src="/images/hq.jpg" alt={s.hqAlt} loading="lazy">
+    </div>
+    <div class="logos">
+      {['kbs', 'sbs', 'mbc', 'ytn', 'mbn', 'jtbc', 'tvchosun'].map((n) => <img src={`/images/ci-${n}.png`} alt={n === 'tvchosun' ? 'TV조선' : n.toUpperCase()} loading="lazy">)}
+    </div>
+  </div></section>
+
+  <section class="sec" id="support" style="padding-top:0"><div class="w sup">
+    <div>
+      <h2>{s.supportTitle}</h2>
+      <p class="lead" style="margin-top:16px">{s.supportText}</p>
+      <p style="margin-top:20px;font-size:15px">{ko ? contact.phone : contact.phoneIntl}<br>{contact.email}</p>
+    </div>
+    <div>
+      <h3 style="margin-bottom:14px">{s.downloads}</h3>
+      <div class="dl">
+        {products.map((p) => (
+          <div><b>{p.model}</b><span style="display:flex;gap:14px">{p.docs.map(([k, f]) => <a href={assetBase + f} target="_blank" rel="noopener">{k === 'manual' ? s.manual : s.brochure} PDF</a>)}</span></div>
+        ))}
+      </div>
+    </div>
+  </div></section>
+
+  <section class="sec store" id="store" style="padding-block:56px"><div class="w">
+    <div><h2>{s.storeTitle}</h2><p style="margin-top:10px;font-size:17px">{s.storeText}</p></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn fill" href={`mailto:${contact.email}`}>{s.emailUs}</a><a class="btn" href={`tel:${contact.phoneIntl.replace(/-/g, '')}`}>{s.callUs}</a></div>
+  </div></section>
+
+  <script>
+    const tabs = document.getElementById('tabs');
+    tabs?.addEventListener('click', (e) => {
+      const btn = (e.target as HTMLElement).closest('button');
+      if (!btn) return;
+      const c = btn.dataset.c;
+      tabs.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === btn)));
+      document.querySelectorAll<HTMLElement>('#grid .card').forEach((card) => {
+        card.hidden = c !== 'all' && card.dataset.cat !== c;
+      });
+    });
+  </script>
+</Base>

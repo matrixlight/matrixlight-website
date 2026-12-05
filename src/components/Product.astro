@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import products from '../data/products.json';
+import { t, base, assetBase, categories, type Lang } from '../data/site';
+
+interface Props { lang: Lang; id: string }
+const { lang, id } = Astro.props;
+const p = products.find((x) => x.id === id)!;
+const s = t[lang];
+const b = base(lang);
+const ko = lang === 'ko';
+const cat = categories.find((c) => c.id === p.category)!;
+const altPath = ko ? `/en/products/${p.id}/` : `/products/${p.id}/`;
+---
+<Base lang={lang} altPath={altPath} title={`${p.name[lang]} | Matrix Light`} description={p.summary[lang]}>
+  <section class="sec"><div class="w pp">
+    <div class="pic"><img src={`/images/${p.image}`} alt={p.name[lang]} width="1200" height="900"></div>
+    <div>
+      <p class="crumb"><a href={b}>{s.home}</a> / <a href={`${b}#products`}>{s.backToProducts}</a> / {cat[lang]}</p>
+      {p.badge && <p style="font-weight:600"><span class="dot"></span>{p.badge}</p>}
+      <h1 style="font-size:clamp(34px,4.4vw,56px);margin-top:12px">{p.name[lang]}</h1>
+      <p class="lead" style="margin-top:12px;font-size:20px;color:var(--ink)">{p.tagline[lang]}</p>
+      <p class="lead" style="margin-top:14px">{p.summary[lang]}</p>
+
+      <h2 style="font-size:24px;font-weight:600;margin-top:36px">{s.specs}</h2>
+      <table class="spec">
+        {p.specs.map((r) => <tr><td>{ko ? r[0] : r[1]}</td><td>{ko ? r[2] : r[3]}</td></tr>)}
+      </table>
+
+      <div class="kit">
+        <h2 style="font-size:24px;font-weight:600;margin-top:36px">{s.kits}</h2>
+        {p.kits.length === 0 && <p style="margin-top:8px">{s.kitsTbd}</p>}
+        {p.kits.map((k) => <><h3>{ko ? k[0] : k[1]}</h3><p>{ko ? k[2] : k[3]}</p></>)}
+      </div>
+
+      <div class="acts">
+        {p.docs.map(([k, f]) => <a class="btn" href={assetBase + f} target="_blank" rel="noopener">{k === 'manual' ? s.manual : s.brochure} PDF</a>)}
+        <a class="btn fill" href={`${b}#store`}>{s.quoteCta}</a>
+      </div>
+    </div>
+  </div></section>
+</Base>

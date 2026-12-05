@@ -1,0 +1,77 @@
+---
+import '../styles/global.css';
+import { t, base, contact, type Lang } from '../data/site';
+
+interface Props {
+  lang: Lang;
+  title?: string;
+  description?: string;
+  altPath: string; // 같은 페이지의 다른 언어 주소
+}
+const { lang, title, description, altPath } = Astro.props;
+const s = t[lang];
+const b = base(lang);
+const koPath = lang === 'ko' ? Astro.url.pathname : altPath;
+const enPath = lang === 'en' ? Astro.url.pathname : altPath;
+---
+<!DOCTYPE html>
+<html lang={lang}>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{title ?? s.metaTitle}</title>
+  <meta name="description" content={description ?? s.metaDesc}>
+  <link rel="alternate" hreflang="ko" href={new URL(koPath, Astro.site)}>
+  <link rel="alternate" hreflang="en" href={new URL(enPath, Astro.site)}>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <meta property="og:title" content={title ?? s.metaTitle}>
+  <meta property="og:description" content={description ?? s.metaDesc}>
+  <meta property="og:image" content={new URL('/images/hero-press.jpg', Astro.site)}>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+</head>
+<body>
+<header class="top"><div class="w">
+  <a class="logo" href={b} aria-label="Matrix Light"><img class="ld" src="/images/logo-dark.png" alt="Matrix Light" width="1101" height="323"><img class="lw" src="/images/logo-white.png" alt="Matrix Light" width="1101" height="323"></a>
+  <nav class="menu">
+    <a href={`${b}#products`}>{s.nav.products}</a>
+    <a href={`${b}#ml-x`}>{s.nav.mlx}</a>
+    <a href={`${b}#field`}>{s.nav.field}</a>
+    <a href={`${b}#about`}>{s.nav.about}</a>
+    <a href={`${b}#support`}>{s.nav.support}</a>
+  </nav>
+  <div class="tools">
+    <div class="lang" role="group" aria-label="Language">
+      <a href={koPath} aria-current={lang === 'ko' ? 'true' : undefined} lang="ko">KO</a>
+      <a href={enPath} aria-current={lang === 'en' ? 'true' : undefined} lang="en">EN</a>
+    </div>
+    <a class="btn fill" href={`${b}#store`}>{s.nav.store}</a>
+    <details class="menu-m"><summary aria-label="Menu">☰</summary><nav>
+      <a href={`${b}#products`}>{s.nav.products}</a><a href={`${b}#ml-x`}>{s.nav.mlx}</a><a href={`${b}#field`}>{s.nav.field}</a><a href={`${b}#about`}>{s.nav.about}</a><a href={`${b}#support`}>{s.nav.support}</a><a href={`${b}#store`}>{s.nav.store}</a>
+    </nav></details>
+  </div>
+</div></header>
+
+<main><slot /></main>
+
+<footer><div class="w">
+  <div>
+    <img src="/images/logo-dark.png" alt="Matrix Light" style="height:26px;width:auto">
+    <p style="margin-top:14px">{s.company}</p>
+    <p style="margin-top:10px">{lang === 'ko' ? contact.phone : contact.phoneIntl} · {contact.email}</p>
+  </div>
+  <div><h4>{s.fProducts}</h4><ul>
+    <li><a href={`${b}#products`}>{s.nav.products}</a></li>
+    <li><a href={`${b}products/ml-x/`}>ML-X</a></li>
+    <li><a href={`${b}products/ml-al124/`}>ALL LIGHT</a></li>
+  </ul></div>
+  <div><h4>{s.fSupport}</h4><ul>
+    <li><a href={`${b}#support`}>{s.fLinks.warranty}</a></li>
+    <li><a href={`${b}#support`}>{s.fLinks.downloads}</a></li>
+    <li><a href={`${b}#store`}>{s.nav.store}</a></li>
+  </ul></div>
+  <div><h4>{s.fCompany}</h4><ul>
+    <li><a href={`${b}#about`}>{s.fLinks.about}</a></li>
+  </ul></div>
+</div></footer>
+</body>
+</html>
