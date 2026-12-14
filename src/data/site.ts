@@ -30,7 +30,7 @@ export const testimonials = [
 ];
 
 export const accGroups = [
-  { id: 'power', ko: '배터리·충전기', en: 'Batteries & chargers' },
+  { id: 'power', ko: '배터리·충전기·전원부', en: 'Batteries, chargers & power' },
   { id: 'cable', ko: '전원 케이블', en: 'Power cables' },
   { id: 'mount', ko: '마운트·브래킷', en: 'Mounts & brackets' },
   { id: 'shape', ko: '디퓨저·반도어', en: 'Diffusers & barn doors' },

@@ -1562,6 +1562,38 @@
     "specs": []
   },
   {
+    "id": "ml-psu2",
+    "model": "ML-PSU2",
+    "category": "accessory",
+    "group": "power",
+    "image": "a/ml-psu2.jpg",
+    "name": {
+      "ko": "ALL LIGHT 전원 공급기",
+      "en": "ALL LIGHT power supply"
+    },
+    "fits": {
+      "ko": "ALL LIGHT 1 · 2 · 4",
+      "en": "ALL LIGHT 1 · 2 · 4"
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-psu4",
+    "model": "ML-PSU4",
+    "category": "accessory",
+    "group": "power",
+    "image": "a/ml-psu4.jpg",
+    "name": {
+      "ko": "ALL LIGHT 전원 공급기",
+      "en": "ALL LIGHT power supply"
+    },
+    "fits": {
+      "ko": "ALL LIGHT 1 · 2 · 4",
+      "en": "ALL LIGHT 1 · 2 · 4"
+    },
+    "specs": []
+  },
+  {
     "id": "ml-pc1",
     "model": "ML-PC1",
     "category": "accessory",
