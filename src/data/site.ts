@@ -49,18 +49,20 @@ export const clients = {
   logos: ['kbs', 'sbs', 'mbc', 'ytn', 'mbn', 'jtbc', 'tvchosun'],
   overseas: [
     { name: 'NHK', ko: '일본', en: 'Japan' },
+    { name: 'Yomiuri', ko: '일본', en: 'Japan' },
+    { name: 'FUJI TV', ko: '일본', en: 'Japan' },
     { name: 'CNN', ko: '미국', en: 'USA' },
     { name: 'Reuters', ko: '미국', en: 'USA' },
     { name: 'CCTV', ko: '중국', en: 'China' },
   ],
-  // 주요 기관: 기존 홈페이지(고객사·연혁)에 이름이 나온 곳만 적습니다.
+  // 주요 기관 (대표가 2026-12 제공한 목록)
   sectors: [
-    { ko: '공공기관', en: 'Public institutions', names: [{ ko: '경찰청', en: 'Korean National Police Agency' }] },
+    { ko: '공공기관', en: 'Public institutions', names: [{ ko: '청와대', en: 'Cheong Wa Dae' }, { ko: '대한민국 국회', en: 'National Assembly of Korea' }, { ko: '경찰청', en: 'Korean National Police Agency' }, { ko: '소방청', en: 'National Fire Agency' }, { ko: '산림청', en: 'Korea Forest Service' }, { ko: '대전시청', en: 'Daejeon City Hall' }] },
+    { ko: '학교', en: 'Schools', names: [{ ko: '서울대학교', en: 'Seoul National University' }, { ko: '중앙대학교', en: 'Chung-Ang University' }, { ko: '한양대학교', en: 'Hanyang University' }] },
+    { ko: '병원', en: 'Hospitals', names: [{ ko: '세브란스병원', en: 'Severance Hospital' }] },
+    { ko: '종교기관', en: 'Religious organisations', names: [{ ko: '순복음교회', en: 'Full Gospel Church' }, { ko: '사랑의교회', en: 'SaRang Church' }] },
     { ko: '연구소', en: 'Research institutes', names: [{ ko: '미국 NASA 제트추진연구소(JPL)', en: 'NASA Jet Propulsion Laboratory (JPL), USA' }] },
-    { ko: '학교', en: 'Schools', names: [] },
-    { ko: '병원', en: 'Hospitals', names: [] },
-    { ko: '종교기관', en: 'Religious organisations', names: [] },
-    { ko: '해외 방송사·언론사·제작사', en: 'Overseas broadcasters, press and production companies', names: [] },
+    { ko: '해외 방송사·언론사·제작사', en: 'Overseas broadcasters, press and production companies', names: [{ ko: 'CNN', en: 'CNN' }, { ko: 'NHK', en: 'NHK' }, { ko: 'Yomiuri', en: 'Yomiuri' }, { ko: 'FUJI TV', en: 'FUJI TV' }, { ko: 'CCTV', en: 'CCTV' }, { ko: 'Reuters', en: 'Reuters' }] },
   ],
 };
 
