@@ -400,7 +400,6 @@
       }
     ],
     "gallery": [
-      "g/ml-9-1.jpg",
       "g/ml-9-2.jpg",
       "g/ml-9-3.jpg",
       "g/ml-9-4.jpg",
@@ -410,7 +409,8 @@
       "ko": "/manuals/ml-9-ko.pdf",
       "en": "/manuals/ml-9-en.pdf",
       "ja": "/manuals/ml-9-ja.pdf"
-    }
+    },
+    "galleryNoHero": true
   },
   {
     "id": "ml-115r",
