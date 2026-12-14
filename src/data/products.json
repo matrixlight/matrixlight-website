@@ -233,9 +233,7 @@
     "gallery": [
       "g/ml-x-1.jpg",
       "g/ml-x-2.jpg",
-      "g/ml-x-3.jpg",
-      "g/ml-x-4.jpg",
-      "g/ml-x-5.jpg"
+      "g/ml-x-3.jpg"
     ],
     "manuals": {
       "ko": "/manuals/ml-x-ko.pdf",
