@@ -83,7 +83,7 @@ const related = all.filter((a) => a.category === 'accessory' && a.image && new R
   {p.features.map((f: any, i: number) => (
     <section class={`feat ${f.tone === 'dark' ? 'dark' : ''} ${i % 2 ? 'alt' : ''}`}><div class="w">
       <div class="ft r"><span class="mono">{String(i + 1).padStart(2, '0')}</span><h2>{f[lang][0]}</h2><p>{f[lang][1]}</p></div>
-      <figure class="fi r"><img src={img(f.img)} alt={f[lang][0]} loading="lazy"></figure>
+      <figure class={`fi r ${f.full ? 'full' : ''}`}><img src={img(f.img)} alt={f[lang][0]} loading="lazy"></figure>
     </div></section>
   ))}
 

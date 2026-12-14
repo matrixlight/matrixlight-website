@@ -1224,7 +1224,8 @@
         "en": [
           "Graphic touch panel",
           "Pick hue and saturation on screen and save presets. Remote control over DMX-512, LAN and Bluetooth."
-        ]
+        ],
+        "full": true
       },
       {
         "img": "al-studio.jpg",
@@ -1724,12 +1725,12 @@
       "en": "ALL LIGHT 5"
     },
     "tagline": {
-      "ko": "CRI 97 고연색 스튜디오 조명",
-      "en": "CRI 97 studio light"
+      "ko": "가성비 탁월한 CRI 97 고연색 조명",
+      "en": "Great-value CRI 97 studio light"
     },
     "summary": {
-      "ko": "방송·스튜디오에 꼭 필요한 기능만 담은 합리적인 고연색 조명. 온도 변화에도 색온도가 안정적이고, DMX-512 8/16bit 제어를 지원합니다.",
-      "en": "A sensible high-CRI studio light with only what the set needs. Colour temperature stays stable as it warms up, with 8/16-bit DMX-512 control."
+      "ko": "가성비가 탁월한 조명을 목표로 설계·제작한 방송·스튜디오 조명. CRI 97 고연색과 안정적인 광품질, 간단하고 편리한 컨트롤 인터페이스를 갖췄습니다.",
+      "en": "A broadcast and studio light designed and built to deliver outstanding value. CRI 97 colour rendering, dependable light quality and a simple, easy control interface."
     },
     "keys": [
       [
@@ -1738,12 +1739,12 @@
         ""
       ],
       [
-        "150 W",
+        "TLCI 95+",
         "",
         ""
       ],
       [
-        "DMX 16bit",
+        "DMX 8/16bit",
         "",
         ""
       ]
@@ -1880,15 +1881,40 @@
     "bg": "#f5f5f7",
     "features": [
       {
-        "img": "al5-yoke.jpg",
+        "img": "al5-value.jpg",
         "tone": "light",
         "ko": [
-          "스틸 요크, ±90° 틸트",
-          "온도 변화에도 색온도가 안정적이고, DMX-512 8/16bit 제어를 지원합니다."
+          "탁월한 가성비",
+          "꼭 필요한 기능에 집중해 가성비가 탁월한 조명을 목표로 설계·제작했습니다. 방송과 스튜디오를 위한 실질적이고 합리적인 대안입니다."
         ],
         "en": [
-          "Steel yoke, ±90° tilt",
-          "Colour temperature stays stable as it warms up. DMX-512 8/16-bit control."
+          "Outstanding value",
+          "Focused on what the set really needs, ML-AL5 was designed and built to be outstanding value. A practical, sensible choice for broadcast and studio."
+        ]
+      },
+      {
+        "img": "al5-light.jpg",
+        "tone": "light",
+        "ko": [
+          "CRI 97, 높은 광품질",
+          "CRI 97 · TLCI 95의 초고연색성. 온도 변화에 따른 광특성 변화 폭을 최소화해 믿을 수 있는 빛을 냅니다."
+        ],
+        "en": [
+          "CRI 97 light quality",
+          "Ultra-high colour rendering at CRI 97 and TLCI 95. Changes in light output as the unit warms up are kept to a minimum, for light you can rely on."
+        ]
+      },
+      {
+        "img": "al5-panel.jpg",
+        "tone": "light",
+        "full": true,
+        "ko": [
+          "간단하고 편리한 인터페이스",
+          "직관적인 컨트롤 패널로 여러 메뉴에 빠르게 접근합니다. DMX-512 표준을 따르며 8bit·16bit 제어를 지원합니다."
+        ],
+        "en": [
+          "Simple, easy interface",
+          "An intuitive control panel gets you to every menu quickly. Follows the DMX-512 standard with 8-bit and 16-bit control."
         ]
       }
     ],
