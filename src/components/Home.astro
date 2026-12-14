@@ -182,6 +182,28 @@ const L = (l: string) => (s.langs as any)[l];
     </div>
   </div></section>
 
+  <section class="sec svc" id="service"><div class="w">
+    <div class="shead"><h2>{s.svcTitle}</h2><p class="mut">{s.svcText}</p></div>
+    <ol class="svs">{s.svcSteps.map(([h, l], i) => <li class="r"><span class="mono">{String(i + 1).padStart(2, '0')}</span><b>{h}</b><p>{l}</p></li>)}</ol>
+    <div class="svg">
+      <div>
+        <h3 class="lbl">{s.svcContact}</h3>
+        <dl class="sg one">
+          <div><dt>{s.svcKr}</dt><dd><a href={`tel:${contact.phoneIntl.replace(/-/g, '')}`}>{ko ? contact.phone : contact.phoneIntl}</a></dd></div>
+          <div><dt>{s.svcIntl}</dt><dd><a href={`mailto:${contact.email}`}>{contact.email}</a></dd></div>
+          <div><dt>{s.svcCenter}</dt><dd>{ko ? location.ko : location.en}</dd></div>
+        </dl>
+      </div>
+      <div>
+        <h3 class="lbl">{s.svcWarranty}</h3>
+        <div class="wr">
+          <div><h4>{s.svcFreeL}</h4><ul>{s.svcFree.map((x) => <li>{x}</li>)}</ul></div>
+          <div><h4>{s.svcPaidL}</h4><ul>{s.svcPaid.map((x) => <li>{x}</li>)}</ul></div>
+        </div>
+      </div>
+    </div>
+  </div></section>
+
   <section class="sec contact" id="contact"><div class="w">
     <h2>{s.storeTitle}</h2>
     <p class="mut">{s.storeText}</p>
