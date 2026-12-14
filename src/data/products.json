@@ -693,7 +693,6 @@
     "features": [],
     "gallery": [
       "g/ml-80-1.jpg",
-      "g/ml-80-2.jpg",
       "g/ml-80-3.jpg",
       "g/ml-80-4.jpg"
     ],
@@ -701,7 +700,8 @@
       "ko": "/manuals/ml-80-ko.pdf",
       "en": "/manuals/ml-80-en.pdf",
       "ja": "/manuals/ml-80-ja.pdf"
-    }
+    },
+    "galleryNoHero": true
   },
   {
     "id": "ml-sl5",

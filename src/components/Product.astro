@@ -13,7 +13,7 @@ const ko = lang === 'ko';
 const altPath = ko ? `/en/products/${p.id}/` : `/products/${p.id}/`;
 const img = (f: string) => (f.startsWith('../') ? `/images/${f.slice(3)}` : `/images/f/${f}`);
 const others = all.filter((x) => x.id !== p.id && x.category !== 'accessory');
-const shots: string[] = [p.image, ...(p.gallery ?? [])];
+const shots: string[] = p.galleryNoHero ? p.gallery : [p.image, ...(p.gallery ?? [])];
 const L = (l: string) => (s.langs as any)[l];
 // 이 제품의 키트에 들어가는 액세서리 (사진이 있는 것만)
 const kitText = p.kits.map((k: string[]) => k[3]).join(' ');
