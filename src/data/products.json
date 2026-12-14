@@ -1163,6 +1163,7 @@
     ],
     "gallery": [
       "g/ml-al124-1.jpg",
+      "products/ml-al2.jpg",
       "g/ml-al124-2.jpg",
       "g/ml-al124-3.jpg",
       "g/ml-al124-4.jpg",
@@ -1172,7 +1173,8 @@
       "ko": "/manuals/ml-al124-ko.pdf",
       "en": "/manuals/ml-al124-en.pdf",
       "ja": "/manuals/ml-al124-ja.pdf"
-    }
+    },
+    "galleryNoHero": true
   },
   {
     "id": "ml-al5",
