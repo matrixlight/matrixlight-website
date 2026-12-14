@@ -1425,10 +1425,8 @@
       }
     ],
     "gallery": [
-      "g/ml-ps1-1.jpg",
       "g/ml-ps1-2.jpg",
-      "g/ml-ps1-3.jpg",
-      "g/ml-ps1-4.jpg"
+      "g/ml-ps1-3.jpg"
     ],
     "manuals": {
       "ko": "/manuals/ml-ps1-ko.pdf",
