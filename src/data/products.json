@@ -560,10 +560,8 @@
       }
     ],
     "gallery": [
-      "g/ml-115r-1.jpg",
       "g/ml-115r-2.jpg",
-      "g/ml-115r-3.jpg",
-      "g/ml-115r-4.jpg"
+      "g/ml-115r-3.jpg"
     ],
     "manuals": {
       "ko": "/manuals/ml-115r-ko.pdf",
