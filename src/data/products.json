@@ -1017,46 +1017,94 @@
     ],
     "specs": [
       [
-        "패널 크기",
-        "Panel size",
-        "AL1 310×166 / AL2 310×310 / AL4 610×310 mm",
-        "AL1 310×166 / AL2 310×310 / AL4 610×310 mm"
+        "광학",
+        "Optics",
+        "소프트 디퓨전 패널",
+        "Soft diffusion panel"
       ],
       [
-        "무게",
-        "Weight",
-        "6.5 / 8.9 / 16.0 kg",
-        "6.5 / 8.9 / 16.0 kg"
-      ],
-      [
-        "정격 전력",
-        "Nominal power",
-        "110 / 220 / 450 W",
-        "110 / 220 / 450 W"
+        "발광면",
+        "Light aperture",
+        "AL1 310 × 166 mm\nAL2 310 × 310 mm\nAL4 610 × 310 mm",
+        "AL1 310 × 166 mm\nAL2 310 × 310 mm\nAL4 610 × 310 mm"
       ],
       [
         "빔각",
         "Beam angle",
-        "115°",
-        "115°"
+        "115° (반치각)",
+        "115° (half peak angle)"
       ],
       [
-        "입력",
-        "Input",
-        "DC 48V, 3핀 XLR",
-        "48V DC, 3-pin XLR"
+        "무게",
+        "Weight",
+        "AL1 6.5 kg\nAL2 8.9 kg\nAL4 16 kg",
+        "AL1 6.5 kg\nAL2 8.9 kg\nAL4 16 kg"
+      ],
+      [
+        "거치",
+        "Handling",
+        "알루미늄 요크, 고강도 틸트 잠금, 폴 조작 옵션 (팬·틸트)",
+        "Aluminium yoke, high-strength tilt lock, pole operation option (pan & tilt)"
+      ],
+      [
+        "마운트",
+        "Mounting",
+        "16 mm / 28 mm 콤보 핀 (Baby 5/8\" / Junior 1-1/8\")",
+        "16 mm / 28 mm combo pin (Baby 5/8\" / Junior 1-1/8\")"
+      ],
+      [
+        "틸트",
+        "Tilt",
+        "±90°",
+        "±90°"
+      ],
+      [
+        "입력 전압",
+        "Input voltage",
+        "DC 48V",
+        "48V DC"
+      ],
+      [
+        "소비 전력",
+        "Power",
+        "AL1 2.6A · 정격 110W / 최대 120W\nAL2 5.2A · 정격 220W / 최대 290W\nAL4 10.4A · 정격 450W / 최대 580W",
+        "AL1 2.6A · 110W nominal / 120W max\nAL2 5.2A · 220W nominal / 290W max\nAL4 10.4A · 450W nominal / 580W max"
+      ],
+      [
+        "전원 커넥터",
+        "Power connector",
+        "3핀 XLR 수 · 15A",
+        "Male 3-pin XLR · 15A"
+      ],
+      [
+        "배터리",
+        "Battery",
+        "3핀 XLR 암 · 15A, DC 48V, 배터리 사용 시 출력 100%",
+        "Female 3-pin XLR · 15A, 48V DC, 100% output on battery"
       ],
       [
         "색온도",
         "Colour temperature",
-        "2800–10,000K 연속 가변 (±100K)",
-        "2800–10,000K continuous (±100K)"
+        "2,800–10,000K 연속 가변",
+        "2,800–10,000K continuously variable"
       ],
       [
         "컬러",
         "Colour",
-        "RGB+WW+PW, 색상·채도 제어, 그린-마젠타 보정",
-        "RGB+WW+PW, hue and saturation, green-magenta correction"
+        "RGB+WW+PW 풀컬러, 색상·채도 제어",
+        "Full RGB+WW+PW gamut, hue and saturation control"
+      ],
+      [
+        "색온도 허용 오차",
+        "CCT tolerance",
+        "±100K, 그린-마젠타 ±1/8",
+        "±100K, green-magenta ±1/8"
+      ],
+      [
+        "그린-마젠타 보정",
+        "Green-magenta",
+        "풀 마이너스그린 ~ 풀 플러스그린 연속 조절",
+        "Continuous, full minus green to full plus green"
       ],
       [
         "연색성",
@@ -1065,16 +1113,46 @@
         "CRI > 95, TLCI > 91"
       ],
       [
-        "제어",
-        "Control",
-        "5핀 DMX, RJ45 LAN, USB-A, 블루투스",
-        "5-pin DMX, RJ45 LAN, USB-A, Bluetooth"
+        "디밍",
+        "Dimming",
+        "0–100% 연속",
+        "0–100% continuous"
       ],
       [
-        "3m 조도 (5600K)",
-        "Illuminance at 3 m (5600K)",
-        "AL1 406 / AL2 811 / AL4 1,623 lux",
-        "AL1 406 / AL2 811 / AL4 1,623 lux"
+        "제어",
+        "Control",
+        "온보드 컨트롤러, 5핀 DMX 입·출력, RJ45 LAN, USB-A",
+        "On-board controller, 5-pin DMX in/through, RJ45 LAN, USB-A"
+      ],
+      [
+        "블루투스",
+        "Bluetooth",
+        "DMX 설정, 사용 시간 확인, 기본 제어",
+        "DMX setup, hour counter, standard control"
+      ],
+      [
+        "소프트웨어",
+        "Software",
+        "USB-A 플래시 드라이브로 업그레이드",
+        "Upgrade via USB-A flash drive"
+      ],
+      [
+        "하우징 색상",
+        "Housing colour",
+        "오렌지/실버, 블랙, 화이트",
+        "Orange/silver, black, white"
+      ],
+      [
+        "사용 온도",
+        "Operating temperature",
+        "−20 ~ +45 °C",
+        "−20 to +45 °C (−4 to +113 °F)"
+      ],
+      [
+        "보호 등급",
+        "Protection",
+        "Class III / IP20",
+        "Class III / IP20"
       ],
       [
         "LED 수명",
@@ -1083,10 +1161,10 @@
         "50,000 h (L70)"
       ],
       [
-        "보호 등급",
-        "Protection",
-        "IP20",
-        "IP20"
+        "수명 중 색 변화",
+        "Colour shift over life",
+        "CCT ±5%",
+        "CCT ±5%"
       ]
     ],
     "kits": [
@@ -1174,7 +1252,466 @@
       "en": "/manuals/ml-al124-en.pdf",
       "ja": "/manuals/ml-al124-ja.pdf"
     },
-    "galleryNoHero": true
+    "galleryNoHero": true,
+    "psu": {
+      "title": {
+        "ko": "전원부 ML-APS1 · 2 · 4",
+        "en": "Power supply ML-APS1 · 2 · 4"
+      },
+      "specs": [
+        [
+          "입력",
+          "Input",
+          "AC 110–240V, 50/60Hz",
+          "110–240V AC, 50/60Hz"
+        ],
+        [
+          "출력",
+          "Output",
+          "DC 48V",
+          "48V DC"
+        ],
+        [
+          "입력 커넥터",
+          "Input connector",
+          "PowerCON TRUE1 (나선·Schuko·Edison 케이블)",
+          "PowerCON TRUE1 (bare-end, Schuko or Edison cable)"
+        ],
+        [
+          "출력 커넥터",
+          "Output connector",
+          "3핀 XLR 암 · 10A, PowerCON TRUE1 (AC 연결 출력)",
+          "Female 3-pin XLR · 10A, PowerCON TRUE1 (mains through)"
+        ],
+        [
+          "무게",
+          "Weight",
+          "APS1 2.5 kg\nAPS2 2.9 kg\nAPS4 4.9 kg",
+          "APS1 2.5 kg\nAPS2 2.9 kg\nAPS4 4.9 kg"
+        ],
+        [
+          "크기",
+          "Dimensions",
+          "APS1·2 348 × 124 × 70 mm\nAPS4 390 × 176 × 76 mm",
+          "APS1·2 348 × 124 × 70 mm\nAPS4 390 × 176 × 76 mm"
+        ],
+        [
+          "스위치",
+          "Switch",
+          "본체 전원 스위치",
+          "On-board on/off switch"
+        ],
+        [
+          "마운트",
+          "Mounting",
+          "ML-AT2 퀵 릴리즈 클램프 / ML-QR1 레일 어댑터",
+          "ML-AT2 quick-release clamp / ML-QR1 rail mount adapter"
+        ]
+      ]
+    },
+    "photometric": {
+      "cct": [
+        "3,200K",
+        "5,600K"
+      ],
+      "groups": [
+        {
+          "name": "ALL LIGHT 1",
+          "rows": [
+            {
+              "ko": "표준 디퓨전",
+              "en": "Standard diffusion",
+              "lux": [
+                [
+                  414,
+                  406
+                ],
+                [
+                  149,
+                  146
+                ],
+                [
+                  76,
+                  74
+                ],
+                [
+                  46,
+                  45
+                ]
+              ],
+              "fc": [
+                [
+                  38,
+                  38
+                ],
+                [
+                  14,
+                  14
+                ],
+                [
+                  7,
+                  7
+                ],
+                [
+                  4,
+                  4
+                ]
+              ]
+            },
+            {
+              "ko": "라이트 디퓨전",
+              "en": "Lite diffusion",
+              "lux": [
+                [
+                  448,
+                  437
+                ],
+                [
+                  161,
+                  157
+                ],
+                [
+                  82,
+                  80
+                ],
+                [
+                  50,
+                  49
+                ]
+              ],
+              "fc": [
+                [
+                  42,
+                  41
+                ],
+                [
+                  15,
+                  15
+                ],
+                [
+                  7,
+                  7
+                ],
+                [
+                  5,
+                  5
+                ]
+              ]
+            },
+            {
+              "ko": "헤비 디퓨전",
+              "en": "Heavy diffusion",
+              "lux": [
+                [
+                  343,
+                  333
+                ],
+                [
+                  124,
+                  120
+                ],
+                [
+                  63,
+                  61
+                ],
+                [
+                  38,
+                  37
+                ]
+              ],
+              "fc": [
+                [
+                  32,
+                  31
+                ],
+                [
+                  11,
+                  11
+                ],
+                [
+                  6,
+                  5
+                ],
+                [
+                  3,
+                  3
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "name": "ALL LIGHT 2",
+          "rows": [
+            {
+              "ko": "표준 디퓨전",
+              "en": "Standard diffusion",
+              "lux": [
+                [
+                  829,
+                  811
+                ],
+                [
+                  298,
+                  292
+                ],
+                [
+                  153,
+                  149
+                ],
+                [
+                  92,
+                  90
+                ]
+              ],
+              "fc": [
+                [
+                  77,
+                  76
+                ],
+                [
+                  28,
+                  27
+                ],
+                [
+                  14,
+                  14
+                ],
+                [
+                  8,
+                  8
+                ]
+              ]
+            },
+            {
+              "ko": "라이트 디퓨전",
+              "en": "Lite diffusion",
+              "lux": [
+                [
+                  895,
+                  873
+                ],
+                [
+                  323,
+                  315
+                ],
+                [
+                  165,
+                  161
+                ],
+                [
+                  100,
+                  97
+                ]
+              ],
+              "fc": [
+                [
+                  84,
+                  81
+                ],
+                [
+                  30,
+                  30
+                ],
+                [
+                  15,
+                  15
+                ],
+                [
+                  9,
+                  9
+                ]
+              ]
+            },
+            {
+              "ko": "헤비 디퓨전",
+              "en": "Heavy diffusion",
+              "lux": [
+                [
+                  686,
+                  667
+                ],
+                [
+                  247,
+                  240
+                ],
+                [
+                  126,
+                  123
+                ],
+                [
+                  76,
+                  74
+                ]
+              ],
+              "fc": [
+                [
+                  63,
+                  62
+                ],
+                [
+                  23,
+                  23
+                ],
+                [
+                  12,
+                  11
+                ],
+                [
+                  7,
+                  7
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "name": "ALL LIGHT 4",
+          "rows": [
+            {
+              "ko": "표준 디퓨전",
+              "en": "Standard diffusion",
+              "lux": [
+                [
+                  1658,
+                  1623
+                ],
+                [
+                  597,
+                  583
+                ],
+                [
+                  305,
+                  297
+                ],
+                [
+                  184,
+                  181
+                ]
+              ],
+              "fc": [
+                [
+                  154,
+                  151
+                ],
+                [
+                  57,
+                  54
+                ],
+                [
+                  27,
+                  27
+                ],
+                [
+                  16,
+                  16
+                ]
+              ]
+            },
+            {
+              "ko": "라이트 디퓨전",
+              "en": "Lite diffusion",
+              "lux": [
+                [
+                  1790,
+                  1747
+                ],
+                [
+                  645,
+                  629
+                ],
+                [
+                  329,
+                  321
+                ],
+                [
+                  200,
+                  194
+                ]
+              ],
+              "fc": [
+                [
+                  167,
+                  162
+                ],
+                [
+                  59,
+                  59
+                ],
+                [
+                  30,
+                  30
+                ],
+                [
+                  19,
+                  19
+                ]
+              ]
+            },
+            {
+              "ko": "헤비 디퓨전",
+              "en": "Heavy diffusion",
+              "lux": [
+                [
+                  1372,
+                  1334
+                ],
+                [
+                  494,
+                  481
+                ],
+                [
+                  251,
+                  246
+                ],
+                [
+                  151,
+                  149
+                ]
+              ],
+              "fc": [
+                [
+                  127,
+                  124
+                ],
+                [
+                  46,
+                  46
+                ],
+                [
+                  24,
+                  22
+                ],
+                [
+                  14,
+                  14
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "dims": [
+      {
+        "img": "d/ml-al1.png",
+        "name": "ALL LIGHT 1",
+        "w": 1570,
+        "h": 1075
+      },
+      {
+        "img": "d/ml-al2.png",
+        "name": "ALL LIGHT 2",
+        "w": 1648,
+        "h": 1099
+      },
+      {
+        "img": "d/ml-al4.png",
+        "name": "ALL LIGHT 4",
+        "w": 1792,
+        "h": 1184
+      }
+    ]
   },
   {
     "id": "ml-al5",
@@ -1215,14 +1752,26 @@
       [
         "광학",
         "Optics",
-        "소프트 디퓨전 패널 410 × 210 mm",
-        "Soft diffusion panel 410 × 210 mm"
+        "소프트 디퓨전 패널",
+        "Soft diffusion panel"
+      ],
+      [
+        "발광면",
+        "Light aperture",
+        "410 × 210 mm",
+        "410 × 210 mm"
+      ],
+      [
+        "외형 크기",
+        "Dimensions",
+        "450 × 250 × 103 mm (전원부 포함)",
+        "450 × 250 × 103 mm (with power supply)"
       ],
       [
         "빔각",
         "Beam angle",
-        "115°",
-        "115°"
+        "115° (반치각)",
+        "115° (half peak angle)"
       ],
       [
         "무게",
@@ -1231,28 +1780,46 @@
         "4.7 kg"
       ],
       [
-        "틸트",
-        "Tilt",
-        "±90°, 스틸 요크",
-        "±90°, steel yoke"
+        "거치",
+        "Handling",
+        "스틸 요크, 폴 조작 옵션 (팬·틸트)",
+        "Steel yoke, pole operation option (pan & tilt)"
       ],
       [
-        "입력",
-        "Input",
-        "DC 48V, PowerCon 3핀",
-        "48V DC, 3-pin PowerCon"
+        "틸트",
+        "Tilt",
+        "±90°",
+        "±90°"
+      ],
+      [
+        "입력 전압",
+        "Input voltage",
+        "DC 48V",
+        "48V DC"
       ],
       [
         "소비 전력",
         "Power",
-        "정격 150W / 최대 230W",
-        "150W nominal / 230W max"
+        "4.8A · 정격 150W / 최대 230W",
+        "4.8A · 150W nominal / 230W max"
+      ],
+      [
+        "전원 커넥터",
+        "Power connector",
+        "3핀 PowerCON 수 · 15A",
+        "Male 3-pin PowerCON · 15A"
       ],
       [
         "색온도",
         "Colour temperature",
-        "2800–5600K 연속 가변 (±400K)",
-        "2800–5600K continuous (±400K)"
+        "2,800–5,600K 연속 가변",
+        "2,800–5,600K continuously variable"
+      ],
+      [
+        "색온도 허용 오차",
+        "CCT tolerance",
+        "±400K",
+        "±400K"
       ],
       [
         "연색성",
@@ -1261,16 +1828,34 @@
         "CRI > 97, TLCI > 95"
       ],
       [
-        "제어",
-        "Control",
-        "온보드 컨트롤러, 3핀 DMX 입출력",
-        "On-board controller, 3-pin DMX in/through"
+        "디밍",
+        "Dimming",
+        "0–100% 연속",
+        "0–100% continuous"
       ],
       [
-        "3m 조도",
-        "Illuminance at 3 m",
-        "550 lux (터보 850 lux)",
-        "550 lux (turbo 850 lux)"
+        "제어",
+        "Control",
+        "온보드 컨트롤러, 3핀 DMX 입·출력 (8/16bit)",
+        "On-board controller, 3-pin DMX in/through (8/16-bit)"
+      ],
+      [
+        "하우징 색상",
+        "Housing colour",
+        "오렌지/실버, 블랙, 화이트",
+        "Orange/silver, black, white"
+      ],
+      [
+        "사용 온도",
+        "Operating temperature",
+        "−20 ~ +45 °C",
+        "−20 to +45 °C (−4 to +113 °F)"
+      ],
+      [
+        "보호 등급",
+        "Protection",
+        "Class III / IP20",
+        "Class III / IP20"
       ],
       [
         "LED 수명",
@@ -1279,10 +1864,10 @@
         "50,000 h (L70)"
       ],
       [
-        "보호 등급",
-        "Protection",
-        "IP20",
-        "IP20"
+        "수명 중 색 변화",
+        "Colour shift over life",
+        "CCT ±5%",
+        "CCT ±5%"
       ]
     ],
     "kits": [],
@@ -1315,7 +1900,138 @@
       "ko": "/manuals/ml-al5-ko.pdf",
       "en": "/manuals/ml-al5-en.pdf",
       "ja": "/manuals/ml-al5-ja.pdf"
-    }
+    },
+    "psu": {
+      "title": {
+        "ko": "전원부",
+        "en": "Power supply"
+      },
+      "specs": [
+        [
+          "입력",
+          "Input",
+          "AC 110–240V, 50/60Hz",
+          "110–240V AC, 50/60Hz"
+        ],
+        [
+          "출력",
+          "Output",
+          "DC 48V · 4.8A",
+          "48V DC · 4.8A"
+        ],
+        [
+          "입력 커넥터",
+          "Input connector",
+          "PowerCON TRUE1",
+          "PowerCON TRUE1"
+        ],
+        [
+          "스위치",
+          "Switch",
+          "본체 전원 스위치",
+          "On-board on/off switch"
+        ]
+      ]
+    },
+    "photometric": {
+      "cct": [
+        "3,200K",
+        "5,600K"
+      ],
+      "groups": [
+        {
+          "name": "ALL LIGHT 5",
+          "rows": [
+            {
+              "ko": "표준 디퓨전",
+              "en": "Standard diffusion",
+              "lux": [
+                [
+                  550,
+                  550
+                ],
+                [
+                  240,
+                  230
+                ],
+                [
+                  125,
+                  125
+                ],
+                [
+                  80,
+                  80
+                ]
+              ],
+              "fc": [
+                [
+                  51,
+                  51
+                ],
+                [
+                  22,
+                  22
+                ],
+                [
+                  12,
+                  12
+                ],
+                [
+                  7,
+                  7
+                ]
+              ]
+            },
+            {
+              "ko": "터보 모드 (4,200K · 표준 디퓨전)",
+              "en": "Turbo mode (4,200K · standard diffusion)",
+              "lux": [
+                [
+                  850
+                ],
+                [
+                  370
+                ],
+                [
+                  200
+                ],
+                [
+                  123
+                ]
+              ],
+              "fc": [
+                [
+                  78
+                ],
+                [
+                  34
+                ],
+                [
+                  19
+                ],
+                [
+                  11
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "dims": [
+      {
+        "img": "d/ml-al5-1.png",
+        "name": "ALL LIGHT 5",
+        "w": 797,
+        "h": 842
+      },
+      {
+        "img": "d/ml-al5-2.png",
+        "name": "ALL LIGHT 5",
+        "w": 582,
+        "h": 1008
+      }
+    ]
   },
   {
     "id": "ml-ps1",

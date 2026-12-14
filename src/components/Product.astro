@@ -98,7 +98,52 @@ const related = all.filter((a) => a.category === 'accessory' && a.image && new R
         {p.specs.map((r: string[]) => <div><dt>{ko ? r[0] : r[1]}</dt><dd>{ko ? r[2] : r[3]}</dd></div>)}
       </dl>
     </div>
+    {p.psu && (
+      <div class="spg psu">
+        <div class="hl"><h3 class="lbl">{p.psu.title[lang]}</h3></div>
+        <dl class="sg">
+          {p.psu.specs.map((r: string[]) => <div><dt>{ko ? r[0] : r[1]}</dt><dd>{ko ? r[2] : r[3]}</dd></div>)}
+        </dl>
+      </div>
+    )}
   </div></section>
+
+  {p.photometric && (
+    <section class="sec photo" id="photometric"><div class="w">
+      <div class="shead"><h2>{s.photometric}</h2><p class="mut">{s.photoNote}</p></div>
+      {p.photometric.groups.map((g: any) => (
+        <div class="ptw">
+          <table class="pt">
+            <thead>
+              <tr><th scope="col" rowspan="2">{g.name}</th>{['3 m', '5 m', '7 m', '9 m'].map((m) => <th scope="colgroup" colspan="2">{m}</th>)}</tr>
+              <tr>{[0, 1, 2, 3].map(() => p.photometric.cct.map((c: string) => <th scope="col" class="cct">{c}</th>))}</tr>
+            </thead>
+            <tbody>
+              {g.rows.map((row: any) => (
+                <tr>
+                  <th scope="row">{row[lang]}</th>
+                  {row.lux.map((cell: number[], i: number) => cell.map((v: number, j: number) => (
+                    <td colspan={cell.length === 1 ? 2 : undefined}><b>{v.toLocaleString('en-US')}</b><small>{row.fc[i][j]} fc</small></td>
+                  )))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      ))}
+    </div></section>
+  )}
+
+  {p.dims && (
+    <section class="sec dims" id="dimensions"><div class="w">
+      <div class="shead"><h2>{s.dims}</h2><p class="mut">{s.dimsNote}</p></div>
+      <div class={`dgrid n${p.dims.length}`}>
+        {p.dims.map((d: any) => (
+          <figure><img src={`/images/${d.img}`} alt={`${d.name} ${s.dims}`} width={d.w} height={d.h} loading="lazy"><figcaption>{d.name}</figcaption></figure>
+        ))}
+      </div>
+    </div></section>
+  )}
 
   {p.kits.length > 0 && (
     <section class="sec kits" id="kits"><div class="w">
