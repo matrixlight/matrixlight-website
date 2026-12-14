@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import products from '../data/products.json';
-import { t, base, contact, testimonials, assetBase, type Lang } from '../data/site';
+import { t, base, contact, testimonials, assetBase, categories, type Lang } from '../data/site';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -9,84 +9,86 @@ const s = t[lang];
 const b = base(lang);
 const other = lang === 'ko' ? '/en/' : '/';
 const ko = lang === 'ko';
-const P: any = Object.fromEntries(products.map((p) => [p.id, p]));
-const big = ['ml-9', 'ml-al124'];
-const tiles = ['ml-115r', 'ml-sg4k', 'ml-sl5', 'ml-80', 'ml-al5', 'ml-mps1'];
+const lights: any[] = products.filter((p: any) => p.category !== 'accessory');
+const acc: any[] = products.filter((p: any) => p.category === 'accessory' && p.image);
+const mlx: any = lights.find((p) => p.id === 'ml-x');
 const u = (id: string) => `${b}products/${id}/`;
+const cats = categories.filter((c) => c.id === 'all' || lights.some((p) => p.category === c.id) || c.id === 'accessory');
+const L = (l: string) => (s.langs as any)[l];
 ---
 <Base lang={lang} altPath={other}>
-  <section class="tile hero" id="ml-x" style={`--pbg:${P['ml-x'].bg}`}>
-    <div class="ttx">
-      <p class="eyebrow">{s.mlxNew}</p>
-      <h1>ML-X</h1>
-      <p class="tag" style="white-space:pre-line">{s.mlxTitle.split('\n')[1]}</p>
-      <div class="ctas"><a class="pill" href={u('ml-x')}>{s.learnMore}</a><a class="more" href={`${u('ml-x')}#buy`}>{s.buy}</a></div>
+  <section class="hhero" style={`--pbg:${mlx.bg}`}>
+    <div class="hh-tx">
+      <p class="lbl"><span class="dot"></span>{s.mlxNew} · ML-X</p>
+      <h1>{s.mlxTitle.split('\n')[1]}</h1>
+      <p class="lead">{s.mlxText}</p>
+      <div class="ctas"><a class="btn" href={u('ml-x')}>{s.learnMore}</a><a class="lnk" href={`${u('ml-x')}#specs`}>{s.seeSpecs}</a></div>
     </div>
-    <div class="timg"><img src={`/images/${P['ml-x'].image}`} alt={P['ml-x'].name[lang]} width="2000" height="1500" fetchpriority="high"></div>
+    <a class="hh-img" href={u('ml-x')} aria-label="ML-X"><img src={`/images/${mlx.image}`} alt={mlx.name[lang]} width="2000" height="1500" fetchpriority="high"></a>
+    <dl class="hh-keys">{s.mlxKeys.map(([v, l]) => <div><dt>{l}</dt><dd>{v}</dd></div>)}</dl>
   </section>
 
-  <section class="tile dark mlxglow">
-    <div class="ttx r">
-      <h2>{s.mlxText.split('. ')[0]}.</h2>
+  <section class="sec" id="products"><div class="w">
+    <div class="shead">
+      <h2>{s.idxTitle} <sup>{lights.length}</sup></h2>
+      <p class="mut">{s.idxNote}</p>
     </div>
-    <div class="kvs r">{s.mlxKeys.map(([v, l]) => <div><b>{v}</b><span>{l}</span></div>)}</div>
-    <div class="timg r"><img src="/images/f/mlx-glow.jpg" alt="ML-X" loading="lazy"></div>
-  </section>
-
-  {big.map((id) => (
-    <section class="tile" style={`--pbg:${P[id].bg}`} id={id === 'ml-al124' ? 'studio' : undefined}>
-      <div class="ttx r">
-        <h2>{P[id].model}</h2>
-        <p class="tag">{P[id].tagline[lang]}</p>
-        <div class="ctas"><a class="pill" href={u(id)}>{s.learnMore}</a><a class="more" href={`${u(id)}#buy`}>{s.buy}</a></div>
-      </div>
-      <div class="timg r"><img src={`/images/${id === 'ml-al124' ? 'f/ml-al124.jpg' : P[id].image}`} alt={P[id].name[lang]} loading="lazy"></div>
-    </section>
-  ))}
-
-  <section class="tgrid" id="products">
-    {tiles.map((id) => (
-      <a class="tile sm" href={u(id)} style={`--pbg:${P[id].bg}`}>
-        <div class="ttx">
-          {P[id].badge && <p class="eyebrow">{P[id].badge}</p>}
-          <h2>{P[id].model}</h2>
-          <p class="tag">{P[id].tagline[lang]}</p>
-          <span class="more">{s.learnMore}</span>
+    <div class="chips" role="group" aria-label={s.idxTitle}>
+      {cats.map((c, i) => <button type="button" data-k={c.id} aria-pressed={i === 0 ? 'true' : 'false'}>{ko ? c.ko : c.en}</button>)}
+    </div>
+    <div class="pgrid">
+      {lights.map((p) => (
+        <a class="pc r" href={u(p.id)} data-cat={p.category}>
+          <div class="pc-img" style={`--pbg:${p.bg}`}><img src={`/images/${p.image}`} alt={p.name[lang]} width={p.tall ? 1500 : 2000} height={p.tall ? 2000 : 1500} loading="lazy"></div>
+          <div class="pc-tx">
+            <b>{p.model}</b>{p.badge && <em>{p.badge}</em>}
+            <span>{p.tagline[lang]}</span>
+          </div>
+        </a>
+      ))}
+      <a class="pc r" href={`${b}accessories/`} data-cat="accessory">
+        <div class="pc-img accm">
+          {acc.slice(0, 4).map((a) => <img src={`/images/${a.image}`} alt="" loading="lazy">)}
         </div>
-        <div class="timg"><img src={`/images/${P[id].image}`} alt={P[id].name[lang]} loading="lazy"></div>
+        <div class="pc-tx"><b>{s.accTitle}</b><span>{s.accText}</span></div>
       </a>
-    ))}
-  </section>
-
-  <section class="sec stmt2"><div class="w">
-    <h2 class="r">{s.stmtTitle}</h2>
-    <p class="big r">{s.stmtText}</p>
-    <div class="nums">{s.figs.map(([v, l]) => <div class="r"><b>{v}</b><span>{l}</span></div>)}</div>
+    </div>
   </div></section>
 
   <section class="sec field" id="field"><div class="w">
-    <h2 class="r">{s.fieldTitle}</h2>
-    <p class="big r">{s.fieldText}</p>
+    <div class="shead"><h2>{s.fieldTitle}</h2><p class="mut">{s.fieldText}</p></div>
   </div>
-    <div class="rail photos">
+    <div class="rail">
+      <figure><img src="/images/hero-press.jpg" alt={s.heroAlt} loading="lazy"><figcaption>{s.heroCap}</figcaption></figure>
       <figure><img src="/images/field-kbs-ml9.jpg" alt="ML-9 · KBS" loading="lazy"><figcaption>ML-9 · KBS</figcaption></figure>
       <figure><img src="/images/field-sg4k.jpg" alt="ML-SG4K + ML-9" loading="lazy"><figcaption>ML-SG4K + ML-9</figcaption></figure>
-      <figure><img src="/images/field-ml9-event.jpg" alt="ML-9" loading="lazy"><figcaption>ML-9</figcaption></figure>
       <figure><img src="/images/field-ring.jpg" alt="ML-115R · KBS" loading="lazy"><figcaption>ML-115R · KBS</figcaption></figure>
-    </div>
-    <div class="w quotes">
-      {testimonials.map((q) => <blockquote class="r"><p>“{ko ? q.ko : q.en}”</p><cite>{ko ? q.byKo : q.byEn}</cite></blockquote>)}
+      <figure><img src="/images/field-ml9-event.jpg" alt="ML-9" loading="lazy"><figcaption>ML-9</figcaption></figure>
+      <figure><img src="/images/studio.jpg" alt={s.studioAlt} loading="lazy"><figcaption>ALL LIGHT</figcaption></figure>
     </div>
   </section>
 
-  <section class="sec" id="about"><div class="w">
-    <h2 class="r">{s.aboutTitle}</h2>
-    <p class="big r">{s.aboutText}</p>
+  <section class="sec voices" id="voices"><div class="w">
+    <div class="shead"><h2>{s.voices}</h2><p class="mut">{s.voicesText}</p></div>
+    <div class="vgrid">
+      {testimonials.map((q) => (
+        <figure class="vq r">
+          <img src={`/images/t/${q.img}.jpg`} alt={ko ? q.byKo : q.byEn} width="480" height="480" loading="lazy">
+          <blockquote>{ko ? q.ko : q.en}</blockquote>
+          <figcaption><b>{ko ? q.byKo : q.byEn}</b><span>{ko ? q.orgKo : q.orgEn}</span></figcaption>
+        </figure>
+      ))}
+    </div>
+  </div></section>
+
+  <section class="sec about" id="about"><div class="w">
+    <div class="shead"><h2>{s.aboutTitle}</h2><p class="mut">{s.aboutText}</p></div>
+    <dl class="figs">{s.figs.map(([v, l]) => <div class="r"><dd>{v}</dd><dt>{l}</dt></div>)}</dl>
+    <ol class="flow">{s.steps.map(([h, l], i) => <li class="r"><span>{String(i + 1).padStart(2, '0')}</span><b>{h}</b><em>{l}</em></li>)}</ol>
     <div class="co">
       <img class="r" src="/images/cnc.jpg" alt={s.cncAlt} loading="lazy">
       <img class="r" src="/images/hq.jpg" alt={s.hqAlt} loading="lazy">
     </div>
-    <ol class="flow">{s.steps.map(([h, l], i) => <li class="r"><span>{String(i + 1).padStart(2, '0')}</span><b>{h}</b><em>{l}</em></li>)}</ol>
     <div class="logos">
       {['kbs', 'sbs', 'mbc', 'ytn', 'mbn', 'jtbc', 'tvchosun'].map((n) => <img src={`/images/ci-${n}.png`} alt={n === 'tvchosun' ? 'TV조선' : n.toUpperCase()} loading="lazy">)}
     </div>
@@ -95,22 +97,30 @@ const u = (id: string) => `${b}products/${id}/`;
   <section class="sec" id="support"><div class="w sup">
     <div>
       <h2>{s.supportTitle}</h2>
-      <p class="big" style="margin-top:16px">{s.supportText}</p>
-      <p style="margin-top:20px">{ko ? contact.phone : contact.phoneIntl}<br>{contact.email}</p>
+      <p class="mut" style="margin-top:16px">{s.supportText}</p>
     </div>
     <div>
-      <h3>{s.downloads}</h3>
-      <div class="dl">
-        {products.map((p) => (
-          <div><b>{p.model}</b><span>{p.docs.map(([k, f]) => <a href={assetBase + f} target="_blank" rel="noopener">{k === 'manual' ? s.manual : s.brochure}</a>)}</span></div>
-        ))}
-      </div>
+      <h3 class="lbl">{s.manualsTitle}</h3>
+      <table class="mt">
+        <tbody>
+          {lights.map((p) => (
+            <tr>
+              <th><a href={u(p.id)}>{p.model}</a></th>
+              {['ko', 'en', 'ja'].map((l) => <td><a href={p.manuals[l]} target="_blank" rel="noopener" hreflang={l}>{L(l)}</a></td>)}
+              <td>{p.docs.map(([, f]: string[]) => <a href={assetBase + f} target="_blank" rel="noopener">{s.brochure}</a>)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
     </div>
   </div></section>
 
-  <section class="buy" id="store"><div class="w">
-    <h2 class="r">{s.storeTitle}</h2>
-    <p class="r">{s.storeText}</p>
-    <div class="ctas r"><a class="pill" href={`mailto:${contact.email}`}>{s.emailUs}</a><a class="pill ghost" href={`tel:${contact.phoneIntl.replace(/-/g, '')}`}>{s.callUs}</a></div>
+  <section class="sec contact" id="contact"><div class="w">
+    <h2>{s.storeTitle}</h2>
+    <p class="mut">{s.storeText}</p>
+    <div class="ctas">
+      <a class="btn" href={`mailto:${contact.email}`}>{s.emailUs}</a>
+      <a class="btn ghost" href={`tel:${contact.phoneIntl.replace(/-/g, '')}`}>{ko ? contact.phone : contact.phoneIntl}</a>
+    </div>
   </div></section>
 </Base>

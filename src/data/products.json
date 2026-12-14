@@ -125,26 +125,25 @@
         "DSLR 키트",
         "DSLR kit",
         "LED 모듈, ML-PC2 케이블, ML-LB3 볼헤드 브래킷, ML-BA12 배터리, ML-CHG2 충전기, ML-SL10/AT1 슬라이드",
-        "LED module, ML-PC2 cable, ML-LB3 ball-head bracket, ML-BA12 battery, ML-CHG2 charger, ML-SL10/AT1 slide"
+        "LED module, ML-PC2 cable, ML-LB3 ball-head bracket, ML-BA12 battery, ML-CHG2 charger, ML-SL10/AT1 slide",
+        "k/ml-x-dslr.jpg"
       ],
       [
         "ENG 카메라 키트",
         "ENG camera kit",
         "LED 모듈, ML-PT3 D-Tap 케이블, ML-LB3 볼헤드 브래킷, ML-MSC1 슈 컨버터",
-        "LED module, ML-PT3 D-Tap cable, ML-LB3 ball-head bracket, ML-MSC1 shoe converter"
+        "LED module, ML-PT3 D-Tap cable, ML-LB3 ball-head bracket, ML-MSC1 shoe converter",
+        "k/ml-x-eng.jpg"
       ],
       [
         "핸드헬드 키트",
         "Handheld kit",
         "LED 모듈, ML-PC2 케이블, ML-LB3 브래킷, ML-CHG2 충전기, ML-BA12 배터리, ML-SL30/AT1 슬라이드",
-        "LED module, ML-PC2 cable, ML-LB3 bracket, ML-CHG2 charger, ML-BA12 battery, ML-SL30/AT1 slide"
+        "LED module, ML-PC2 cable, ML-LB3 bracket, ML-CHG2 charger, ML-BA12 battery, ML-SL30/AT1 slide",
+        "k/ml-x-hh.jpg"
       ]
     ],
     "docs": [
-      [
-        "manual",
-        "matrixlight-ml-x-%ed%95%9c%ea%b8%80%eb%a7%a4%eb%89%b4%ec%96%bc.pdf"
-      ],
       [
         "brochure",
         "matrixlight-ml-x-%ec%a0%9c%ed%92%88%ea%b0%80%ec%9d%b4%eb%93%9c.pdf"
@@ -230,7 +229,19 @@
           "LUX and CCT keys, colour LCD and memories M1 to M3, all on the back."
         ]
       }
-    ]
+    ],
+    "gallery": [
+      "g/ml-x-1.jpg",
+      "g/ml-x-2.jpg",
+      "g/ml-x-3.jpg",
+      "g/ml-x-4.jpg",
+      "g/ml-x-5.jpg"
+    ],
+    "manuals": {
+      "ko": "/manuals/ml-x-ko.pdf",
+      "en": "/manuals/ml-x-en.pdf",
+      "ja": "/manuals/ml-x-ja.pdf"
+    }
   },
   {
     "id": "ml-9",
@@ -340,7 +351,8 @@
         "DSLR 키트",
         "DSLR kit",
         "LED 모듈, ML-DF2 디퓨저, ML-PC1 케이블, ML-LB3 브래킷, ML-CHG1 충전기, ML-BA12 배터리, ML-SL10/AT1 슬라이드",
-        "LED module, ML-DF2 diffuser, ML-PC1 cable, ML-LB3 bracket, ML-CHG1 charger, ML-BA12 battery, ML-SL10/AT1 slide"
+        "LED module, ML-DF2 diffuser, ML-PC1 cable, ML-LB3 bracket, ML-CHG1 charger, ML-BA12 battery, ML-SL10/AT1 slide",
+        "k/ml-9-dslr.jpg"
       ],
       [
         "핸드헬드 키트",
@@ -352,14 +364,11 @@
         "ENG 카메라 키트",
         "ENG camera kit",
         "LED 모듈, ML-PT2 D-Tap 케이블, ML-DF2 디퓨저, ML-LB3 브래킷, ML-MSC1 슈 컨버터",
-        "LED module, ML-PT2 D-Tap cable, ML-DF2 diffuser, ML-LB3 bracket, ML-MSC1 shoe converter"
+        "LED module, ML-PT2 D-Tap cable, ML-DF2 diffuser, ML-LB3 bracket, ML-MSC1 shoe converter",
+        "k/ml-9-eng.jpg"
       ]
     ],
     "docs": [
-      [
-        "manual",
-        "matrix-light-ml-9-%ec%82%ac%ec%9a%a9%ec%9e%90-%ed%95%9c%ea%b8%80-%eb%a7%a4%eb%89%b4%ec%96%bc-final.pdf"
-      ],
       [
         "brochure",
         "matrixlight-%ec%8b%a0%ec%a0%9c%ed%92%88-%ea%b0%80%ec%9d%b4%eb%93%9c.pdf"
@@ -391,7 +400,19 @@
           "When there is no other light, turbo mode delivers up to 2,200 lm."
         ]
       }
-    ]
+    ],
+    "gallery": [
+      "g/ml-9-1.jpg",
+      "g/ml-9-2.jpg",
+      "g/ml-9-3.jpg",
+      "g/ml-9-4.jpg",
+      "g/ml-9-5.jpg"
+    ],
+    "manuals": {
+      "ko": "/manuals/ml-9-ko.pdf",
+      "en": "/manuals/ml-9-en.pdf",
+      "ja": "/manuals/ml-9-ja.pdf"
+    }
   },
   {
     "id": "ml-115r",
@@ -495,7 +516,8 @@
         "DSLR 키트",
         "DSLR kit",
         "ML-115R 모듈, ML-DF3 디퓨저, ML-PC1 케이블, ML-SL10/AT1 슬라이드, ML-CHG1 충전기, ML-BA12 배터리",
-        "ML-115R module, ML-DF3 diffuser, ML-PC1 cable, ML-SL10/AT1 slide, ML-CHG1 charger, ML-BA12 battery"
+        "ML-115R module, ML-DF3 diffuser, ML-PC1 cable, ML-SL10/AT1 slide, ML-CHG1 charger, ML-BA12 battery",
+        "k/ml-115r-dslr.jpg"
       ],
       [
         "VR360 키트",
@@ -507,15 +529,11 @@
         "ENG 카메라 키트",
         "ENG camera kit",
         "ML-115R 모듈, ML-DF3 디퓨저, ML-PT2 D-Tap 케이블",
-        "ML-115R module, ML-DF3 diffuser, ML-PT2 D-Tap cable"
+        "ML-115R module, ML-DF3 diffuser, ML-PT2 D-Tap cable",
+        "k/ml-115r-eng.jpg"
       ]
     ],
-    "docs": [
-      [
-        "manual",
-        "matrix-light-ml-115r-%ec%82%ac%ec%9a%a9%ec%9e%90-%ed%95%9c%ea%b8%80-%eb%a7%a4%eb%89%b4%ec%96%bc-final.pdf"
-      ]
-    ],
+    "docs": [],
     "bg": "#f5f5f7",
     "features": [
       {
@@ -542,7 +560,18 @@
           "High-speed cameras, digital microscopes, chroma key and infrared."
         ]
       }
-    ]
+    ],
+    "gallery": [
+      "g/ml-115r-1.jpg",
+      "g/ml-115r-2.jpg",
+      "g/ml-115r-3.jpg",
+      "g/ml-115r-4.jpg"
+    ],
+    "manuals": {
+      "ko": "/manuals/ml-115r-ko.pdf",
+      "en": "/manuals/ml-115r-en.pdf",
+      "ja": "/manuals/ml-115r-ja.pdf"
+    }
   },
   {
     "id": "ml-80",
@@ -652,21 +681,29 @@
         "핸드헬드 키트",
         "Handheld kit",
         "ML-80 모듈, ML-CHG1 충전기, ML-SL30/AT1 슬라이드, ML-DF1 디퓨저, ML-PC1 케이블, ML-LB3 브래킷, ML-BA12 배터리",
-        "ML-80 module, ML-CHG1 charger, ML-SL30/AT1 slide, ML-DF1 diffuser, ML-PC1 cable, ML-LB3 bracket, ML-BA12 battery"
+        "ML-80 module, ML-CHG1 charger, ML-SL30/AT1 slide, ML-DF1 diffuser, ML-PC1 cable, ML-LB3 bracket, ML-BA12 battery",
+        "k/ml-80-hh.jpg"
       ]
     ],
     "docs": [
-      [
-        "manual",
-        "matrix-light-ml-80-%ed%95%9c%ea%b8%80%eb%a7%a4%eb%89%b4%ec%96%bc-20110207.pdf"
-      ],
       [
         "brochure",
         "ml-80-e-brochure-%ed%95%9c%ea%b8%80-2.pdf"
       ]
     ],
     "bg": "#ffffff",
-    "features": []
+    "features": [],
+    "gallery": [
+      "g/ml-80-1.jpg",
+      "g/ml-80-2.jpg",
+      "g/ml-80-3.jpg",
+      "g/ml-80-4.jpg"
+    ],
+    "manuals": {
+      "ko": "/manuals/ml-80-ko.pdf",
+      "en": "/manuals/ml-80-en.pdf",
+      "ja": "/manuals/ml-80-ja.pdf"
+    }
   },
   {
     "id": "ml-sl5",
@@ -776,17 +813,24 @@
         "기본 구성",
         "In the box",
         "ML-SL5 라이트 헤드, ML-HG1 핸드 그립, ML-PS5 전원부, ML-WPB1 방수 가방",
-        "ML-SL5 light head, ML-HG1 hand grip, ML-PS5 power supply, ML-WPB1 waterproof bag"
+        "ML-SL5 light head, ML-HG1 hand grip, ML-PS5 power supply, ML-WPB1 waterproof bag",
+        "k/ml-sl5-box.jpg"
       ]
     ],
-    "docs": [
-      [
-        "manual",
-        "matrix-light-ml-sl5-user-manual-korean.pdf"
-      ]
-    ],
+    "docs": [],
     "bg": "#eceef1",
-    "features": []
+    "features": [],
+    "gallery": [
+      "g/ml-sl5-1.jpg",
+      "g/ml-sl5-2.jpg",
+      "g/ml-sl5-3.jpg",
+      "g/ml-sl5-4.jpg"
+    ],
+    "manuals": {
+      "ko": "/manuals/ml-sl5-ko.pdf",
+      "en": "/manuals/ml-sl5-en.pdf",
+      "ja": "/manuals/ml-sl5-ja.pdf"
+    }
   },
   {
     "id": "ml-sg4k",
@@ -902,7 +946,8 @@
         "기본 구성",
         "In the box",
         "ML-SG4K 모듈, ML-PC10 케이블, ML-DF4 디퓨저, ML-BA48W 배터리(48V/125W), ML-CHG5 충전기",
-        "ML-SG4K module, ML-PC10 cable, ML-DF4 diffuser, ML-BA48W battery (48V/125W), ML-CHG5 charger"
+        "ML-SG4K module, ML-PC10 cable, ML-DF4 diffuser, ML-BA48W battery (48V/125W), ML-CHG5 charger",
+        "k/ml-sg4k-box.jpg"
       ],
       [
         "옵션",
@@ -911,12 +956,7 @@
         "ML-BA48W strap, ML-LS1 stand, ML-PS2 AC power supply, ML-PC11 extension cable"
       ]
     ],
-    "docs": [
-      [
-        "manual",
-        "ml-sg4k-%ec%82%ac%ec%9a%a9%ec%9e%90-%eb%a7%a4%eb%89%b4%ec%96%bc.pdf"
-      ]
-    ],
+    "docs": [],
     "bg": "#eceef1",
     "features": [
       {
@@ -931,7 +971,19 @@
           "4,750 lm, the brightest in its class. Ten brightness steps from the grip button."
         ]
       }
-    ]
+    ],
+    "gallery": [
+      "g/ml-sg4k-1.jpg",
+      "g/ml-sg4k-2.jpg",
+      "g/ml-sg4k-3.jpg",
+      "g/ml-sg4k-4.jpg",
+      "g/ml-sg4k-5.jpg"
+    ],
+    "manuals": {
+      "ko": "/manuals/ml-sg4k-ko.pdf",
+      "en": "/manuals/ml-sg4k-en.pdf",
+      "ja": "/manuals/ml-sg4k-ja.pdf"
+    }
   },
   {
     "id": "ml-al124",
@@ -1058,10 +1110,6 @@
     ],
     "docs": [
       [
-        "manual",
-        "matrix-light-all-light-user-manual-korean.pdf"
-      ],
-      [
         "brochure",
         "all-light-brochure-korean.pdf"
       ]
@@ -1117,7 +1165,19 @@
           "Used for broadcast, film, commercials and live shows."
         ]
       }
-    ]
+    ],
+    "gallery": [
+      "g/ml-al124-1.jpg",
+      "g/ml-al124-2.jpg",
+      "g/ml-al124-3.jpg",
+      "g/ml-al124-4.jpg",
+      "g/ml-al124-5.jpg"
+    ],
+    "manuals": {
+      "ko": "/manuals/ml-al124-ko.pdf",
+      "en": "/manuals/ml-al124-en.pdf",
+      "ja": "/manuals/ml-al124-ja.pdf"
+    }
   },
   {
     "id": "ml-al5",
@@ -1231,10 +1291,6 @@
     "kits": [],
     "docs": [
       [
-        "manual",
-        "matrix-light-all-light-5-user-manual-korean.pdf"
-      ],
-      [
         "brochure",
         "all-light-5-brochuer-ko2.pdf"
       ]
@@ -1253,17 +1309,28 @@
           "Colour temperature stays stable as it warms up. DMX-512 8/16-bit control."
         ]
       }
-    ]
+    ],
+    "gallery": [
+      "g/ml-al5-1.jpg",
+      "g/ml-al5-2.jpg",
+      "g/ml-al5-3.jpg",
+      "g/ml-al5-4.jpg"
+    ],
+    "manuals": {
+      "ko": "/manuals/ml-al5-ko.pdf",
+      "en": "/manuals/ml-al5-en.pdf",
+      "ja": "/manuals/ml-al5-ja.pdf"
+    }
   },
   {
-    "id": "ml-mps1",
-    "model": "ML-MPS1",
+    "id": "ml-ps1",
+    "model": "ML-PS1",
     "category": "power",
     "badge": "NEW",
-    "image": "products/ml-mps1.jpg",
+    "image": "products/ml-ps1.jpg",
     "name": {
-      "ko": "ML-MPS1 멀티 파워 서플라이",
-      "en": "ML-MPS1 Multi Power Supply"
+      "ko": "ML-PS1 파워 서플라이",
+      "en": "ML-PS1 Power Supply"
     },
     "tagline": {
       "ko": "스타링크 생중계용 BP 배터리 전원",
@@ -1343,10 +1410,6 @@
     "kits": [],
     "docs": [
       [
-        "manual",
-        "matrix-light-ml-ps1-user-manual-korean.pdf"
-      ],
-      [
         "brochure",
         "ml-ps1.pdf"
       ]
@@ -1354,7 +1417,7 @@
     "bg": "#eceef1",
     "features": [
       {
-        "img": "mps1-panel.jpg",
+        "img": "ps1-panel.jpg",
         "tone": "light",
         "ko": [
           "잔량이 보이는 전원",
@@ -1365,6 +1428,777 @@
           "Battery level display and AC 220V and DC 14.4V outputs on one face. Swap batteries while it runs."
         ]
       }
+    ],
+    "gallery": [
+      "g/ml-ps1-1.jpg",
+      "g/ml-ps1-2.jpg",
+      "g/ml-ps1-3.jpg",
+      "g/ml-ps1-4.jpg"
+    ],
+    "manuals": {
+      "ko": "/manuals/ml-ps1-ko.pdf",
+      "en": "/manuals/ml-ps1-en.pdf",
+      "ja": "/manuals/ml-ps1-ja.pdf"
+    }
+  },
+  {
+    "id": "ml-ba12",
+    "model": "ML-BA12",
+    "category": "accessory",
+    "group": "power",
+    "image": "a/ml-ba12.jpg",
+    "name": {
+      "ko": "리튬이온 배터리",
+      "en": "Li-ion battery"
+    },
+    "fits": {
+      "ko": "ML-80 · ML-9 · ML-115R",
+      "en": "ML-80 · ML-9 · ML-115R"
+    },
+    "specs": [
+      [
+        "방전",
+        "Output",
+        "12V DC / 5,200mA",
+        "12V DC / 5,200mA"
+      ],
+      [
+        "크기",
+        "Size",
+        "69 × 95 × 61 mm",
+        "69 × 95 × 61 mm"
+      ],
+      [
+        "무게",
+        "Weight",
+        "377 g",
+        "377 g"
+      ],
+      [
+        "충전기",
+        "Charger",
+        "ML-CHG1",
+        "ML-CHG1"
+      ]
     ]
+  },
+  {
+    "id": "ml-ba48w",
+    "model": "ML-BA48W",
+    "category": "accessory",
+    "group": "power",
+    "image": "a/ml-ba48w.jpg",
+    "name": {
+      "ko": "방수형 리튬이온 배터리",
+      "en": "Waterproof Li-ion battery"
+    },
+    "fits": {
+      "ko": "ML-SG4K",
+      "en": "ML-SG4K"
+    },
+    "specs": [
+      [
+        "방전",
+        "Output",
+        "48V DC / 125W",
+        "48V DC / 125W"
+      ],
+      [
+        "방수",
+        "Waterproof",
+        "IP64",
+        "IP64"
+      ],
+      [
+        "크기",
+        "Size",
+        "Ø66.5 × 207 mm",
+        "Ø66.5 × 207 mm"
+      ],
+      [
+        "무게",
+        "Weight",
+        "997 g",
+        "997 g"
+      ],
+      [
+        "충전기",
+        "Charger",
+        "ML-CHG5",
+        "ML-CHG5"
+      ]
+    ]
+  },
+  {
+    "id": "ml-chg1",
+    "model": "ML-CHG1",
+    "category": "accessory",
+    "group": "power",
+    "image": "a/ml-chg1.jpg",
+    "name": {
+      "ko": "배터리 충전기",
+      "en": "Battery charger"
+    },
+    "fits": {
+      "ko": "ML-BA12",
+      "en": "ML-BA12"
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-chg5",
+    "model": "ML-CHG5",
+    "category": "accessory",
+    "group": "power",
+    "image": "a/ml-chg5.jpg",
+    "name": {
+      "ko": "배터리 충전기",
+      "en": "Battery charger"
+    },
+    "fits": {
+      "ko": "ML-BA48W",
+      "en": "ML-BA48W"
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-pc1",
+    "model": "ML-PC1",
+    "category": "accessory",
+    "group": "cable",
+    "image": "a/ml-pc1.jpg",
+    "name": {
+      "ko": "전원 케이블",
+      "en": "Power cable"
+    },
+    "fits": {
+      "ko": "ML-BA12 ↔ 라이트",
+      "en": "ML-BA12 to light"
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-pc2",
+    "model": "ML-PC2",
+    "category": "accessory",
+    "group": "cable",
+    "image": "a/ml-pc2.jpg",
+    "name": {
+      "ko": "전원 케이블",
+      "en": "Power cable"
+    },
+    "fits": {
+      "ko": "ML-X",
+      "en": "ML-X"
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-pt2",
+    "model": "ML-PT2",
+    "category": "accessory",
+    "group": "cable",
+    "image": "a/ml-pt2.jpg",
+    "name": {
+      "ko": "D-Tap 전원 케이블",
+      "en": "D-Tap power cable"
+    },
+    "fits": {
+      "ko": "ENG 카메라 · ML-9 · ML-80 · ML-115R",
+      "en": "ENG camera · ML-9 · ML-80 · ML-115R"
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-pt3",
+    "model": "ML-PT3",
+    "category": "accessory",
+    "group": "cable",
+    "image": "a/ml-pt3.jpg",
+    "name": {
+      "ko": "D-Tap 전원 케이블",
+      "en": "D-Tap power cable"
+    },
+    "fits": {
+      "ko": "ENG 카메라 · ML-X",
+      "en": "ENG camera · ML-X"
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-pc10",
+    "model": "ML-PC10",
+    "category": "accessory",
+    "group": "cable",
+    "image": "a/ml-pc10.jpg",
+    "name": {
+      "ko": "48V 6핀 전원 케이블",
+      "en": "48V 6-pin power cable"
+    },
+    "fits": {
+      "ko": "ML-BA48W · ML-SG4K",
+      "en": "ML-BA48W · ML-SG4K"
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-apc1",
+    "model": "ML-APC1",
+    "category": "accessory",
+    "group": "cable",
+    "image": "a/ml-apc1.jpg",
+    "name": {
+      "ko": "PowerCon AC 전원 케이블",
+      "en": "PowerCon AC power cable"
+    },
+    "fits": {
+      "ko": "ALL LIGHT 전원부",
+      "en": "ALL LIGHT power supplies"
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-apc2",
+    "model": "ML-APC2",
+    "category": "accessory",
+    "group": "cable",
+    "image": "a/ml-apc2.jpg",
+    "name": {
+      "ko": "DC 전원 케이블",
+      "en": "DC power cable"
+    },
+    "fits": {
+      "ko": "ALL LIGHT 전원부",
+      "en": "ALL LIGHT power supplies"
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-lb3",
+    "model": "ML-LB3",
+    "category": "accessory",
+    "group": "mount",
+    "image": "a/ml-lb3.jpg",
+    "name": {
+      "ko": "볼헤드 브래킷",
+      "en": "Ball-head bracket"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-msc1",
+    "model": "ML-MSC1",
+    "category": "accessory",
+    "group": "mount",
+    "image": "a/ml-msc1.jpg",
+    "name": {
+      "ko": "슈 컨버터 (수→암)",
+      "en": "Shoe converter (male to female)"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-sl10at1",
+    "model": "ML-SL10/AT1",
+    "category": "accessory",
+    "group": "mount",
+    "image": "a/ml-sl10at1.jpg",
+    "name": {
+      "ko": "C타입 10cm 슬라이드·어태치먼트",
+      "en": "10 cm C-type slide with attachment"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-sl30at1",
+    "model": "ML-SL30/AT1",
+    "category": "accessory",
+    "group": "mount",
+    "image": "a/ml-sl30at1.jpg",
+    "name": {
+      "ko": "L타입 30cm 슬라이드·어태치먼트",
+      "en": "30 cm L-type slide with attachment"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-at1",
+    "model": "ML-AT1",
+    "category": "accessory",
+    "group": "mount",
+    "image": "a/ml-at1.jpg",
+    "name": {
+      "ko": "어태치먼트",
+      "en": "Attachment"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-hg1",
+    "model": "ML-HG1",
+    "category": "accessory",
+    "group": "mount",
+    "image": "a/ml-hg1.jpg",
+    "name": {
+      "ko": "핸드그립 (1/4인치 나사)",
+      "en": "Hand grip (1/4-inch screw)"
+    },
+    "fits": {
+      "ko": "ML-SL5",
+      "en": "ML-SL5"
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-df2",
+    "model": "ML-DF2",
+    "category": "accessory",
+    "group": "shape",
+    "image": "a/ml-df2.jpg",
+    "name": {
+      "ko": "디퓨저",
+      "en": "Diffuser"
+    },
+    "fits": {
+      "ko": "ML-9",
+      "en": "ML-9"
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-df3",
+    "model": "ML-DF3",
+    "category": "accessory",
+    "group": "shape",
+    "image": "a/ml-df3.jpg",
+    "name": {
+      "ko": "디퓨저",
+      "en": "Diffuser"
+    },
+    "fits": {
+      "ko": "ML-115R",
+      "en": "ML-115R"
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-df4",
+    "model": "ML-DF4",
+    "category": "accessory",
+    "group": "shape",
+    "image": "a/ml-df4.jpg",
+    "name": {
+      "ko": "디퓨저",
+      "en": "Diffuser"
+    },
+    "fits": {
+      "ko": "ML-SG4K",
+      "en": "ML-SG4K"
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-bd1",
+    "model": "ML-BD1",
+    "category": "accessory",
+    "group": "shape",
+    "image": "a/ml-bd1.jpg",
+    "name": {
+      "ko": "반도어",
+      "en": "Barn door"
+    },
+    "fits": {
+      "ko": "ML-80",
+      "en": "ML-80"
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-bd2",
+    "model": "ML-BD2",
+    "category": "accessory",
+    "group": "shape",
+    "image": "a/ml-bd2.jpg",
+    "name": {
+      "ko": "반도어",
+      "en": "Barn door"
+    },
+    "fits": {
+      "ko": "ML-9",
+      "en": "ML-9"
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-abd1",
+    "model": "ML-ABD1",
+    "category": "accessory",
+    "group": "shape",
+    "image": "a/ml-bdal1.jpg",
+    "name": {
+      "ko": "반도어",
+      "en": "Barn door"
+    },
+    "fits": {
+      "ko": "ALL LIGHT 1",
+      "en": "ALL LIGHT 1"
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-abd2",
+    "model": "ML-ABD2",
+    "category": "accessory",
+    "group": "shape",
+    "image": "a/ml-bdal2.jpg",
+    "name": {
+      "ko": "반도어",
+      "en": "Barn door"
+    },
+    "fits": {
+      "ko": "ALL LIGHT 2",
+      "en": "ALL LIGHT 2"
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-abd4",
+    "model": "ML-ABD4",
+    "category": "accessory",
+    "group": "shape",
+    "image": "a/ml-bdal4.jpg",
+    "name": {
+      "ko": "반도어",
+      "en": "Barn door"
+    },
+    "fits": {
+      "ko": "ALL LIGHT 4",
+      "en": "ALL LIGHT 4"
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-sc1",
+    "model": "ML-SC1",
+    "category": "accessory",
+    "group": "carry",
+    "image": "a/ml-sc1.jpg",
+    "name": {
+      "ko": "소프트 케이스",
+      "en": "Soft case"
+    },
+    "fits": {
+      "ko": "ML-80 · ML-9",
+      "en": "ML-80 · ML-9"
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-st1",
+    "model": "ML-ST1",
+    "category": "accessory",
+    "group": "carry",
+    "image": "a/ml-st1.jpg",
+    "name": {
+      "ko": "숄더 스트랩",
+      "en": "Shoulder strap"
+    },
+    "fits": {
+      "ko": "ML-BA48W",
+      "en": "ML-BA48W"
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-ls1",
+    "model": "ML-LS1",
+    "category": "accessory",
+    "group": "carry",
+    "image": "a/ml-lst1.jpg",
+    "name": {
+      "ko": "3단 라이트 스탠드 180cm",
+      "en": "3-stage light stand, 180 cm"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-ls2",
+    "model": "ML-LS2",
+    "category": "accessory",
+    "group": "carry",
+    "image": "a/ml-ls2.jpg",
+    "name": {
+      "ko": "미니 라이트 스탠드 50cm",
+      "en": "Mini light stand, 50 cm"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-df1",
+    "model": "ML-DF1",
+    "category": "accessory",
+    "group": "more",
+    "image": null,
+    "name": {
+      "ko": "디퓨저 (ML-80)",
+      "en": "Diffuser (ML-80)"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-adf1·2·4 slh",
+    "model": "ML-ADF1·2·4 S/L/H",
+    "category": "accessory",
+    "group": "more",
+    "image": null,
+    "name": {
+      "ko": "ALL LIGHT 1·2·4 디퓨저",
+      "en": "ALL LIGHT 1·2·4 diffusers"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-rc1·2·4",
+    "model": "ML-RC1·2·4",
+    "category": "accessory",
+    "group": "more",
+    "image": null,
+    "name": {
+      "ko": "ALL LIGHT 1·2·4 레인커버",
+      "en": "ALL LIGHT 1·2·4 rain covers"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-pt2l",
+    "model": "ML-PT2L",
+    "category": "accessory",
+    "group": "more",
+    "image": null,
+    "name": {
+      "ko": "D-Tap 전원 케이블 40cm",
+      "en": "D-Tap power cable, 40 cm"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-pc3",
+    "model": "ML-PC3",
+    "category": "accessory",
+    "group": "more",
+    "image": null,
+    "name": {
+      "ko": "ML-BA12A용 전원 케이블",
+      "en": "Power cable for ML-BA12A"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-cx1 · cx2",
+    "model": "ML-CX1 · CX2",
+    "category": "accessory",
+    "group": "more",
+    "image": null,
+    "name": {
+      "ko": "ML-80·9·115R 연동 케이블",
+      "en": "Sync cable for ML-80, 9, 115R"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-pc11",
+    "model": "ML-PC11",
+    "category": "accessory",
+    "group": "more",
+    "image": null,
+    "name": {
+      "ko": "ML-SG4K 연장 케이블",
+      "en": "Extension cable for ML-SG4K"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-ps2",
+    "model": "ML-PS2",
+    "category": "accessory",
+    "group": "more",
+    "image": null,
+    "name": {
+      "ko": "ML-SG4K용 48V 전원 공급기",
+      "en": "48V power supply for ML-SG4K"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-aps1 · aps2",
+    "model": "ML-APS1 · APS2",
+    "category": "accessory",
+    "group": "more",
+    "image": null,
+    "name": {
+      "ko": "ALL LIGHT 48V DC 전원 공급기",
+      "en": "48V DC power supply for ALL LIGHT"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-aps4",
+    "model": "ML-APS4",
+    "category": "accessory",
+    "group": "more",
+    "image": null,
+    "name": {
+      "ko": "ALL LIGHT AC 전원 공급기",
+      "en": "AC power supply for ALL LIGHT"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-ex2 · ex4",
+    "model": "ML-EX2 · EX4",
+    "category": "accessory",
+    "group": "more",
+    "image": null,
+    "name": {
+      "ko": "라이트·배터리 2개/4개용 확장 브래킷",
+      "en": "Extension bracket for 2 or 4 lights and batteries"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-eb1 · eb3",
+    "model": "ML-EB1 · EB3",
+    "category": "accessory",
+    "group": "more",
+    "image": null,
+    "name": {
+      "ko": "10cm 연장 막대 (1개 / 3개+ML-LB3)",
+      "en": "10 cm extension rod (1, or 3 with ML-LB3)"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-at2",
+    "model": "ML-AT2",
+    "category": "accessory",
+    "group": "more",
+    "image": null,
+    "name": {
+      "ko": "퀵 릴리스 클램프 어댑터",
+      "en": "Quick-release clamp adapter"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-qr1",
+    "model": "ML-QR1",
+    "category": "accessory",
+    "group": "more",
+    "image": null,
+    "name": {
+      "ko": "레일 마운트 어댑터",
+      "en": "Rail mount adapter"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-wbc1",
+    "model": "ML-WBC1",
+    "category": "accessory",
+    "group": "more",
+    "image": null,
+    "name": {
+      "ko": "화이트 밸런스 차트 310 × 185 mm",
+      "en": "White balance chart, 310 × 185 mm"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
   }
 ]

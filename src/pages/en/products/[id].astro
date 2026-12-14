@@ -2,7 +2,7 @@
 import Product from '../../../components/Product.astro';
 import products from '../../../data/products.json';
 export function getStaticPaths() {
-  return products.map((p) => ({ params: { id: p.id } }));
+  return products.filter((p) => p.category !== 'accessory').map((p) => ({ params: { id: p.id } }));
 }
 const { id } = Astro.params;
 ---

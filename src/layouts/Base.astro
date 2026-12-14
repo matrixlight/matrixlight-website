@@ -7,12 +7,20 @@ interface Props {
   title?: string;
   description?: string;
   altPath: string; // 같은 페이지의 다른 언어 주소
+  ogImage?: string;
 }
-const { lang, title, description, altPath } = Astro.props;
+const { lang, title, description, altPath, ogImage } = Astro.props;
 const s = t[lang];
 const b = base(lang);
 const koPath = lang === 'ko' ? Astro.url.pathname : altPath;
 const enPath = lang === 'en' ? Astro.url.pathname : altPath;
+const links = [
+  [`${b}#products`, s.nav.products],
+  [`${b}accessories/`, s.nav.acc],
+  [`${b}#field`, s.nav.field],
+  [`${b}#about`, s.nav.about],
+  [`${b}#support`, s.nav.support],
+];
 ---
 <!DOCTYPE html>
 <html lang={lang}>
@@ -27,57 +35,62 @@ const enPath = lang === 'en' ? Astro.url.pathname : altPath;
   <link rel="icon" type="image/png" href="/favicon.png">
   <meta property="og:title" content={title ?? s.metaTitle}>
   <meta property="og:description" content={description ?? s.metaDesc}>
-  <meta property="og:image" content={new URL('/images/hero-press.jpg', Astro.site)}>
+  <meta property="og:image" content={new URL(ogImage ?? '/images/hero-press.jpg', Astro.site)}>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 </head>
 <body>
-<header class="top"><div class="w">
-  <a class="logo" href={b} aria-label="Matrix Light"><img class="ld" src="/images/logo-dark.png" alt="Matrix Light" width="1101" height="323"><img class="lw" src="/images/logo-white.png" alt="Matrix Light" width="1101" height="323"></a>
-  <nav class="menu">
-    <a href={`${b}#products`}>{s.nav.products}</a>
-    <a href={`${b}products/ml-x/`}>{s.nav.mlx}</a>
-    <a href={`${b}#field`}>{s.nav.field}</a>
-    <a href={`${b}#about`}>{s.nav.about}</a>
-    <a href={`${b}#support`}>{s.nav.support}</a>
+<a class="skip" href="#main">{lang === 'ko' ? '본문으로' : 'Skip to content'}</a>
+<header class="top"><div class="bar">
+  <a class="logo" href={b} aria-label="Matrix Light"><img src="/images/logo-dark.png" alt="Matrix Light" width="1101" height="323"></a>
+  <nav class="menu" aria-label={lang === 'ko' ? '주 메뉴' : 'Main'}>
+    {links.map(([h, l]) => <a href={h}>{l}</a>)}
   </nav>
   <div class="tools">
     <div class="lang" role="group" aria-label="Language">
-      <a href={koPath} aria-current={lang === 'ko' ? 'true' : undefined} lang="ko">KO</a>
-      <a href={enPath} aria-current={lang === 'en' ? 'true' : undefined} lang="en">EN</a>
+      <a href={koPath} aria-current={lang === 'ko' ? 'true' : undefined} lang="ko">KO</a><a href={enPath} aria-current={lang === 'en' ? 'true' : undefined} lang="en">EN</a>
     </div>
-    <a class="btn fill" href={`${b}#store`}>{s.nav.store}</a>
-    <details class="menu-m"><summary aria-label="Menu">☰</summary><nav>
-      <a href={`${b}#products`}>{s.nav.products}</a><a href={`${b}products/ml-x/`}>{s.nav.mlx}</a><a href={`${b}#field`}>{s.nav.field}</a><a href={`${b}#about`}>{s.nav.about}</a><a href={`${b}#support`}>{s.nav.support}</a><a href={`${b}#store`}>{s.nav.store}</a>
+    <a class="cta" href={`${b}#contact`}>{s.nav.contact}</a>
+    <details class="menu-m"><summary aria-label="Menu"><span></span><span></span></summary><nav>
+      {links.map(([h, l]) => <a href={h}>{l}</a>)}<a href={`${b}#contact`}>{s.nav.contact}</a>
     </nav></details>
   </div>
 </div></header>
 
-<main><slot /></main>
+<main id="main"><slot /></main>
 
-<footer><div class="w">
-  <div>
-    <img src="/images/logo-dark.png" alt="Matrix Light" style="height:26px;width:auto">
-    <p style="margin-top:14px">{s.company}</p>
-    <p style="margin-top:10px">{lang === 'ko' ? contact.phone : contact.phoneIntl} · {contact.email}</p>
+<footer class="foot"><div class="w">
+  <div class="fgrid">
+    <div class="fbrand">
+      <img src="/images/logo-dark.png" alt="Matrix Light" width="1101" height="323">
+      <p>{lang === 'ko' ? contact.phone : contact.phoneIntl}<br><a href={`mailto:${contact.email}`}>{contact.email}</a></p>
+    </div>
+    <div><h4>{s.fProducts}</h4><ul>
+      <li><a href={`${b}products/ml-x/`}>ML-X</a></li>
+      <li><a href={`${b}products/ml-9/`}>ML-9</a></li>
+      <li><a href={`${b}products/ml-115r/`}>ML-115R</a></li>
+      <li><a href={`${b}products/ml-al124/`}>ALL LIGHT</a></li>
+      <li><a href={`${b}accessories/`}>{s.nav.acc}</a></li>
+    </ul></div>
+    <div><h4>{s.fSupport}</h4><ul>
+      <li><a href={`${b}#support`}>{s.fLinks.warranty}</a></li>
+      <li><a href={`${b}#support`}>{s.manualsTitle}</a></li>
+      <li><a href={`${b}#contact`}>{s.nav.contact}</a></li>
+    </ul></div>
+    <div><h4>{s.fCompany}</h4><ul>
+      <li><a href={`${b}#about`}>{s.fLinks.about}</a></li>
+      <li><a href={`${b}#field`}>{s.nav.field}</a></li>
+    </ul></div>
   </div>
-  <div><h4>{s.fProducts}</h4><ul>
-    <li><a href={`${b}#products`}>{s.nav.products}</a></li>
-    <li><a href={`${b}products/ml-x/`}>ML-X</a></li>
-    <li><a href={`${b}products/ml-al124/`}>ALL LIGHT</a></li>
-  </ul></div>
-  <div><h4>{s.fSupport}</h4><ul>
-    <li><a href={`${b}#support`}>{s.fLinks.warranty}</a></li>
-    <li><a href={`${b}#support`}>{s.fLinks.downloads}</a></li>
-    <li><a href={`${b}#store`}>{s.nav.store}</a></li>
-  </ul></div>
-  <div><h4>{s.fCompany}</h4><ul>
-    <li><a href={`${b}#about`}>{s.fLinks.about}</a></li>
-  </ul></div>
+  <p class="legal">{s.company}</p>
+  <p class="legal">© {new Date().getFullYear()} Matrix Light Co., Ltd.</p>
 </div></footer>
 <script is:inline>
 (() => {
   const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
   document.querySelectorAll('.r').forEach((el) => io.observe(el));
+  // 단계별 기능 설명: 스크롤 위치에 맞춰 사진을 바꿉니다.
   const items = document.querySelectorAll('.stl li');
   const imgs = document.querySelectorAll('.stm img');
   if (items.length) {
@@ -90,6 +103,26 @@ const enPath = lang === 'en' ? Astro.url.pathname : altPath;
     items.forEach((x) => so.observe(x));
     items[0].classList.add('on');
   }
+  // 사진 갤러리: 가로 스크롤 + 번호 표시 + 이전/다음 버튼
+  document.querySelectorAll('.gal').forEach((g) => {
+    const track = g.querySelector('.gtrack');
+    const n = g.querySelector('.gn');
+    const slides = track.children;
+    const cur = () => Math.round(track.scrollLeft / track.clientWidth);
+    const show = () => { if (n) n.textContent = String(cur() + 1); };
+    track.addEventListener('scroll', () => requestAnimationFrame(show), { passive: true });
+    const go = (d) => track.scrollTo({ left: Math.max(0, Math.min(slides.length - 1, cur() + d)) * track.clientWidth, behavior: 'smooth' });
+    g.querySelector('.gp')?.addEventListener('click', () => go(-1));
+    g.querySelector('.gx')?.addEventListener('click', () => go(1));
+  });
+  // 제품 목록 분류 필터
+  const chips = document.querySelectorAll('.chips button');
+  chips.forEach((c) => c.addEventListener('click', () => {
+    const k = c.dataset.k;
+    chips.forEach((x) => x.setAttribute('aria-pressed', String(x === c)));
+    document.querySelectorAll('.pgrid > [data-cat]').forEach((el) => { el.hidden = !(k === 'all' || el.dataset.cat === k); });
+  }));
+  document.querySelectorAll('.menu-m nav a').forEach((a) => a.addEventListener('click', () => a.closest('details').removeAttribute('open')));
 })();
 </script>
 </body>
