@@ -328,3 +328,6 @@ nav.menu a:hover{color:var(--ink);text-decoration:underline;text-underline-offse
 .wr ul{margin:0;padding-left:18px;display:grid;gap:6px;font-size:15px;color:#444;line-height:1.5}
 @media (max-width:900px){.svs{grid-template-columns:1fr 1fr}.svg{grid-template-columns:1fr}}
 @media (max-width:560px){.svs,.wr{grid-template-columns:1fr}}
+.cls li{flex-direction:column;gap:2px}
+.cls b{font-weight:600}
+.cls span{color:#444;font-size:14px}

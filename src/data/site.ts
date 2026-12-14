@@ -53,10 +53,15 @@ export const clients = {
     { name: 'Reuters', ko: '미국', en: 'USA' },
     { name: 'CCTV', ko: '중국', en: 'China' },
   ],
-  sectors: {
-    ko: ['국내 방송사·언론사', '공공기관', '학교', '병원', '종교기관', '연구소', '해외 방송사·언론사·제작사'],
-    en: ['Korean broadcasters and press', 'Public institutions', 'Schools', 'Hospitals', 'Religious organisations', 'Research institutes', 'Overseas broadcasters, press and production companies'],
-  },
+  // 주요 기관: 기존 홈페이지(고객사·연혁)에 이름이 나온 곳만 적습니다.
+  sectors: [
+    { ko: '공공기관', en: 'Public institutions', names: [{ ko: '경찰청', en: 'Korean National Police Agency' }] },
+    { ko: '연구소', en: 'Research institutes', names: [{ ko: '미국 NASA 제트추진연구소(JPL)', en: 'NASA Jet Propulsion Laboratory (JPL), USA' }] },
+    { ko: '학교', en: 'Schools', names: [] },
+    { ko: '병원', en: 'Hospitals', names: [] },
+    { ko: '종교기관', en: 'Religious organisations', names: [] },
+    { ko: '해외 방송사·언론사·제작사', en: 'Overseas broadcasters, press and production companies', names: [] },
+  ],
 };
 
 // 대리점 (matrixlight.com 대리점 페이지 기준)
@@ -177,7 +182,7 @@ export const t = {
     svcPaid: ['고객 과실, 천재지변, 도난·분실, 사고, 오용으로 인한 고장', '임의로 수리·개조한 제품과 정상적인 마모', '정품이 아닌 부속품 사용으로 생긴 고장', '고장이 아닌 경우의 서비스 요청'],
     svcFreeL: '무상', svcPaidL: '유상 (보증기간 내 포함)',
     historyTitle: '연혁', historyText: '2008년 ML-80으로 시작해 방송 현장과 함께 제품을 늘려 왔습니다.', fHistory: '연혁',
-    clientsTitle: '주요 고객사', clientsText: '국내 지상파·종편·보도 채널을 비롯해 해외 방송사와 언론사, 공공기관과 교육·의료·종교·연구 현장에서 매트릭스라이트를 씁니다.', clientsKr: '국내 방송사', clientsIntl: '해외', clientsSectors: '이 밖의 납품처',
+    clientsTitle: '주요 고객사', clientsText: '국내 지상파·종편·보도 채널을 비롯해 해외 방송사와 언론사, 공공기관과 교육·의료·종교·연구 현장에서 매트릭스라이트를 씁니다.', clientsKr: '국내 방송사', clientsIntl: '해외', clientsSectors: '주요 기관',
     dealersTitle: '대리점', dealersText: '가까운 대리점에서도 제품 상담과 구입이 가능합니다.', dealersKr: '국내', dealersIntl: '해외', web: '웹사이트',
     locTitle: '오시는 길', locText: '경기도 고양시 고양아크비즈 지식산업센터 3층에 있습니다.', locAddr: '주소', locTel: '전화', locMail: '이메일', mapGoogle: 'Google 지도', mapNaver: '네이버 지도', mapTitle: '매트릭스라이트 위치 지도', fClients: '주요 고객사', fDealers: '대리점', fLocation: '오시는 길',
     storeTitle: '상세한 제품 설명과 가격을 안내해 드립니다',
@@ -273,7 +278,7 @@ export const t = {
     svcPaid: ['Faults caused by user negligence, natural disasters, theft, loss, accidents or misuse', 'Products repaired or modified by anyone else, and normal wear', 'Faults caused by non-genuine accessories', 'Service requests where the product is not faulty'],
     svcFreeL: 'Free', svcPaidL: 'Paid (even within warranty)',
     historyTitle: 'History', historyText: 'We started with the ML-80 in 2008 and have grown our range alongside the people who shoot the news.', fHistory: 'History',
-    clientsTitle: 'Clients', clientsText: 'Korean networks and news channels, broadcasters and news agencies abroad, public institutions, schools, hospitals, religious organisations and research institutes all use Matrix Light.', clientsKr: 'Korean broadcasters', clientsIntl: 'Overseas', clientsSectors: 'We also supply',
+    clientsTitle: 'Clients', clientsText: 'Korean networks and news channels, broadcasters and news agencies abroad, public institutions, schools, hospitals, religious organisations and research institutes all use Matrix Light.', clientsKr: 'Korean broadcasters', clientsIntl: 'Overseas', clientsSectors: 'Institutions',
     dealersTitle: 'Dealers', dealersText: 'You can also get advice and buy from our dealers.', dealersKr: 'Korea', dealersIntl: 'Overseas', web: 'Website',
     locTitle: 'Visit us', locText: 'We are on the 3rd floor of Goyang ArcBiz in Goyang, Gyeonggi-do.', locAddr: 'Address', locTel: 'Phone', locMail: 'Email', mapGoogle: 'Google Maps', mapNaver: 'Naver Map', mapTitle: 'Map to Matrix Light', fClients: 'Clients', fDealers: 'Dealers', fLocation: 'Visit us',
     storeTitle: 'Ask us for full product details and prices',

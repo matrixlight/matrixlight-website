@@ -119,7 +119,7 @@ const L = (l: string) => (s.langs as any)[l];
       </div>
       <div>
         <h3 class="lbl">{s.clientsSectors}</h3>
-        <ul class="cls">{clients.sectors[lang].map((x) => <li>{x}</li>)}</ul>
+        <ul class="cls">{clients.sectors.map((x) => <li><b>{x[lang]}</b>{x.names.length > 0 && <span>{x.names.map((n) => n[lang]).join(', ')}</span>}</li>)}</ul>
       </div>
     </div>
   </div></section>
