@@ -5,44 +5,62 @@ import { t, base, assetBase, contact, type Lang } from '../data/site';
 
 interface Props { lang: Lang; id: string }
 const { lang, id } = Astro.props;
-const p: any = products.find((x) => x.id === id)!;
+const all: any[] = products as any[];
+const p: any = all.find((x) => x.id === id)!;
 const s = t[lang];
 const b = base(lang);
 const ko = lang === 'ko';
 const altPath = ko ? `/en/products/${p.id}/` : `/products/${p.id}/`;
 const img = (f: string) => (f.startsWith('../') ? `/images/${f.slice(3)}` : `/images/f/${f}`);
-const others = products.filter((x) => x.id !== p.id);
+const others = all.filter((x) => x.id !== p.id && x.category !== 'accessory');
+const shots: string[] = p.galleryNoHero ? p.gallery : [p.image, ...(p.gallery ?? [])];
+const L = (l: string) => (s.langs as any)[l];
+// 이 제품의 키트에 들어가는 액세서리 (사진이 있는 것만)
+const kitText = p.kits.map((k: string[]) => k[3]).join(' ');
+const related = all.filter((a) => a.category === 'accessory' && a.image && new RegExp(a.model.replace('/', '\\/') + '(?![0-9A-Z])').test(kitText));
 ---
-<Base lang={lang} altPath={altPath} title={`${p.name[lang]} | Matrix Light`} description={p.summary[lang]}>
+<Base lang={lang} altPath={altPath} title={`${p.name[lang]} | Matrix Light`} description={p.summary[lang]} ogImage={`/images/${p.image}`}>
   <nav class="lnav" aria-label={p.model}><div class="w">
     <b>{p.model}</b>
-    <div><a href="#top">{s.overview}</a><a href="#specs">{s.specs}</a><a class="pill sm" href="#buy">{s.buy}</a></div>
+    <div>
+      <a href="#specs">{s.specs}</a>
+      {p.kits.length > 0 && <a href="#kits">{s.kits}</a>}
+      <a href="#docs">{s.docs}</a>
+      <a class="btn sm" href="#buy">{s.buy}</a>
+    </div>
   </div></nav>
 
-  <section class="phero" id="top" style={`--pbg:${p.bg}`}>
-    <div class="w ptx">
-      {p.badge && <p class="eyebrow">{p.badge}</p>}
-      <h1>{p.model}</h1>
-      <p class="tag">{p.tagline[lang]}</p>
-      <div class="ctas"><a class="pill" href="#buy">{s.buy}</a><a class="more" href="#specs">{s.seeSpecs}</a></div>
+  <section class="phead" id="top"><div class="w">
+    <p class="lbl">{p.badge && <><span class="dot"></span>{p.badge} · </>}{p.name[lang]}</p>
+    <h1>{p.model}</h1>
+    <p class="tag">{p.tagline[lang]}.</p>
+  </div></section>
+
+  <section class="gal" style={`--pbg:${p.bg}`} aria-roledescription="carousel" aria-label={`${p.model} ${s.gallery}`}>
+    <div class="gtrack" tabindex="0">
+      {shots.map((f, i) => (
+        <figure class="gs" aria-label={`${i + 1} ${s.of} ${shots.length}`}>
+          <img src={`/images/${f}`} alt={i === 0 ? p.name[lang] : `${p.model} ${i + 1}`} loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : undefined}>
+        </figure>
+      ))}
     </div>
-    <div class={`pimg${p.tall ? ' tall' : ''}`}>
-      <img src={`/images/${p.image}`} alt={p.name[lang]} width={p.tall ? 1500 : 2000} height={p.tall ? 2000 : 1500} fetchpriority="high">
-    </div>
+    {shots.length > 1 && (
+      <div class="gctl w">
+        <span class="mono"><span class="gn">1</span> {s.of} {shots.length}</span>
+        <span><button class="gp" type="button" aria-label={s.prev}>←</button><button class="gx" type="button" aria-label={s.next}>→</button></span>
+      </div>
+    )}
   </section>
 
   <section class="intro"><div class="w">
     <p class="big r">{p.summary[lang]}</p>
-  </div></section>
-
-  <section class="pnums"><div class="w">
-    {p.keys.map((k: string[]) => (
-      <div class="r"><b>{k[0]}</b><span>{(ko ? k[1] : k[2]) || ' '}</span></div>
-    ))}
+    <dl class="keys">
+      {p.keys.map((k: string[]) => <div class="r"><dd>{k[0]}</dd><dt>{(ko ? k[1] : k[2]) || ' '}</dt></div>)}
+    </dl>
   </div></section>
 
   {p.steps && (
-    <section class="steps" style={`--pbg:${p.bg}`}><div class="w">
+    <section class="steps"><div class="w">
       <h2 class="r">{p.steps[lang]}</h2>
       <div class="stg">
         <div class="stm" aria-hidden="true"><div class="stb">
@@ -52,7 +70,7 @@ const others = products.filter((x) => x.id !== p.id);
           {p.steps.items.map((f: any, i: number) => (
             <li data-i={i}>
               <img class="stmob" src={img(f.img)} alt={f[lang][0]} loading="lazy">
-              <span class="n">{String(i + 1).padStart(2, '0')}</span>
+              <span class="mono">{String(i + 1).padStart(2, '0')}</span>
               <h3>{f[lang][0]}</h3>
               <p>{f[lang][1]}</p>
             </li>
@@ -64,49 +82,126 @@ const others = products.filter((x) => x.id !== p.id);
 
   {p.features.map((f: any, i: number) => (
     <section class={`feat ${f.tone === 'dark' ? 'dark' : ''} ${i % 2 ? 'alt' : ''}`}><div class="w">
-      <div class="ft r"><h2>{f[lang][0]}</h2><p>{f[lang][1]}</p></div>
-      <figure class="fi r"><img src={img(f.img)} alt={f[lang][0]} loading="lazy"></figure>
+      <div class="ft r"><span class="mono">{String(i + 1).padStart(2, '0')}</span><h2>{f[lang][0]}</h2><p>{f[lang][1]}</p></div>
+      <figure class={`fi r ${f.full ? 'full' : ''}`}><img src={img(f.img)} alt={f[lang][0]} loading="lazy"></figure>
     </div></section>
   ))}
 
-  <section class="specs" id="specs"><div class="w">
-    <h2 class="r">{s.specs}</h2>
-    <dl class="sg">
-      {p.specs.map((r: string[]) => <div class="r"><dt>{ko ? r[0] : r[1]}</dt><dd>{ko ? r[2] : r[3]}</dd></div>)}
-    </dl>
-  </div></section>
-
-  <section class="kits"><div class="w">
-    <h2 class="r">{s.kits}</h2>
-    {p.kits.length === 0 && <p class="mut">{s.kitsTbd}</p>}
-    <div class="kg">
-      {p.kits.map((k: string[]) => <div class="kc r"><h3>{ko ? k[0] : k[1]}</h3><p>{ko ? k[2] : k[3]}</p></div>)}
+  <section class="sec specs" id="specs"><div class="w">
+    <div class="shead"><h2>{p.model} {s.specs}</h2></div>
+    <div class="spg">
+      <div class="hl">
+        <h3 class="lbl">{s.highlights}</h3>
+        <ul>{p.keys.map((k: string[]) => <li><b>{k[0]}</b> {(ko ? k[1] : k[2])}</li>)}</ul>
+      </div>
+      <dl class="sg">
+        {p.specs.map((r: string[]) => <div><dt>{ko ? r[0] : r[1]}</dt><dd>{ko ? r[2] : r[3]}</dd></div>)}
+      </dl>
     </div>
-  </div></section>
-
-  <section class="buy" id="buy"><div class="w">
-    <h2 class="r">{s.readyTitle}</h2>
-    <p class="r">{s.readyText}</p>
-    <div class="ctas r">
-      <a class="pill" href={`mailto:${contact.email}?subject=${encodeURIComponent(p.model)}`}>{s.emailUs}</a>
-      <a class="pill ghost" href={`tel:${contact.phoneIntl.replace(/-/g, '')}`}>{ko ? contact.phone : contact.phoneIntl}</a>
-    </div>
-    {p.docs.length > 0 && (
-      <div class="docs r">
-        <span>{s.docs}</span>
-        {p.docs.map(([k, f]: string[]) => <a class="more" href={assetBase + f} target="_blank" rel="noopener">{k === 'manual' ? s.manual : s.brochure} PDF</a>)}
+    {p.psu && (
+      <div class="spg psu">
+        <div class="hl"><h3 class="lbl">{p.psu.title[lang]}</h3></div>
+        <dl class="sg">
+          {p.psu.specs.map((r: string[]) => <div><dt>{ko ? r[0] : r[1]}</dt><dd>{ko ? r[2] : r[3]}</dd></div>)}
+        </dl>
       </div>
     )}
   </div></section>
 
-  <section class="others"><div class="w">
-    <h2>{s.otherProducts}</h2>
-  </div>
+  {p.photometric && (
+    <section class="sec photo" id="photometric"><div class="w">
+      <div class="shead"><h2>{s.photometric}</h2><p class="mut">{s.photoNote}</p></div>
+      {p.photometric.groups.map((g: any) => (
+        <div class="ptw">
+          <table class="pt">
+            <thead>
+              <tr><th scope="col" rowspan="2">{g.name}</th>{['3 m', '5 m', '7 m', '9 m'].map((m) => <th scope="colgroup" colspan="2">{m}</th>)}</tr>
+              <tr>{[0, 1, 2, 3].map(() => p.photometric.cct.map((c: string) => <th scope="col" class="cct">{c}</th>))}</tr>
+            </thead>
+            <tbody>
+              {g.rows.map((row: any) => (
+                <tr>
+                  <th scope="row">{row[lang]}</th>
+                  {row.lux.map((cell: number[], i: number) => cell.map((v: number, j: number) => (
+                    <td colspan={cell.length === 1 ? 2 : undefined}><b>{v.toLocaleString('en-US')}</b><small>{row.fc[i][j]} fc</small></td>
+                  )))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      ))}
+    </div></section>
+  )}
+
+  {p.dims && (
+    <section class="sec dims" id="dimensions"><div class="w">
+      <div class="shead"><h2>{s.dims}</h2><p class="mut">{s.dimsNote}</p></div>
+      <div class={`dgrid n${p.dims.length}`}>
+        {p.dims.map((d: any) => (
+          <figure><img src={`/images/${d.img}`} alt={`${d.name} ${s.dims}`} width={d.w} height={d.h} loading="lazy"><figcaption>{d.name}</figcaption></figure>
+        ))}
+      </div>
+    </div></section>
+  )}
+
+  {p.kits.length > 0 && (
+    <section class="sec kits" id="kits"><div class="w">
+      <div class="shead"><h2>{s.kits}</h2></div>
+      <div class="kl">
+        {p.kits.map((k: string[]) => (
+          <article class={`kit r${k[4] ? '' : ' noimg'}`}>
+            {k[4] && <img src={`/images/${k[4]}`} alt={ko ? k[0] : k[1]} loading="lazy">}
+            <div>
+              <h3>{ko ? k[0] : k[1]}</h3>
+              <ol>{(ko ? k[2] : k[3]).split(', ').map((c: string) => <li>{c}</li>)}</ol>
+            </div>
+          </article>
+        ))}
+      </div>
+      {related.length > 0 && (
+        <div class="rel">
+          <div class="rail sm">
+            {related.map((a) => (
+              <a class="ac" href={`${b}accessories/#${a.id}`}>
+                <img src={`/images/${a.image}`} alt="" loading="lazy">
+                <b>{a.model}</b><span>{a.name[lang]}</span>
+              </a>
+            ))}
+          </div>
+          <a class="lnk" href={`${b}accessories/`}>{s.allAcc}</a>
+        </div>
+      )}
+    </div></section>
+  )}
+
+  <section class="sec docs" id="docs"><div class="w">
+    <div class="shead"><h2>{s.docs}</h2></div>
+    <ul class="dlist">
+      {['ko', 'en', 'ja'].map((l) => (
+        <li><a href={p.manuals[l]} target="_blank" rel="noopener" hreflang={l}><span class="mono">PDF</span><b>{s.manual}</b><em>{L(l)}</em></a></li>
+      ))}
+      {p.docs.map(([, f]: string[]) => (
+        <li><a href={assetBase + f} target="_blank" rel="noopener"><span class="mono">PDF</span><b>{s.brochure}</b><em>{L('ko')}</em></a></li>
+      ))}
+    </ul>
+  </div></section>
+
+  <section class="sec contact" id="buy"><div class="w">
+    <h2>{s.readyTitle}</h2>
+    <p class="mut">{s.readyText}</p>
+    <div class="ctas">
+      <a class="btn" href={`mailto:${contact.email}?subject=${encodeURIComponent(p.model)}`}>{s.emailUs}</a>
+      <a class="btn ghost" href={`tel:${contact.phoneIntl.replace(/-/g, '')}`}>{ko ? contact.phone : contact.phoneIntl}</a>
+    </div>
+  </div></section>
+
+  <section class="sec others"><div class="w"><div class="shead"><h2>{s.otherProducts}</h2></div></div>
     <div class="rail">
-      {others.map((o: any) => (
-        <a class="oc" href={`${b}products/${o.id}/`} style={`--pbg:${o.bg}`}>
-          <img src={`/images/${o.image}`} alt={o.name[lang]} loading="lazy">
-          <b>{o.model}</b><span>{o.tagline[lang]}</span>
+      {others.map((o) => (
+        <a class="pc" href={`${b}products/${o.id}/`}>
+          <div class="pc-img" style={`--pbg:${o.bg}`}><img src={`/images/${o.image}`} alt={o.name[lang]} loading="lazy"></div>
+          <div class="pc-tx"><b>{o.model}</b><span>{o.tagline[lang]}</span></div>
         </a>
       ))}
     </div>
