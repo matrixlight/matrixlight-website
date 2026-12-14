@@ -10,6 +10,72 @@ export const contact = {
 
 export const assetBase = 'https://www.matrixlight.com/assets/';
 
+// 회사 연혁 (matrixlight.com 연혁 페이지 한국어판 기준)
+export const history = [
+  { d: '2008.01', ko: "매트릭스라이트 설립", en: "Matrix Light founded" },
+  { d: '2008.03', ko: "LED를 이용한 ENG 카메라 조명장치로 기술특허 획득", en: "Patent granted for an LED ENG camera lighting device" },
+  { d: '2008.03', ko: "ML-80 LED Light 제품 개발 완료 및 판매 개시", en: "ML-80 LED Light developed and launched" },
+  { d: '2008.07', ko: "KBS한국방송을 선두로 주요 방송사에 ML-80 LED Light 납품 시작", en: "ML-80 deliveries begin to major broadcasters, starting with KBS" },
+  { d: '2009.05', ko: "(주)한국에빅스를 선두로 주요 방송장비 업체와 국내 대리점 계약", en: "Korean dealer agreements with major broadcast equipment companies, starting with AVIX Korea" },
+  { d: '2010.01', ko: "경찰청을 비롯한 주요 국가기관에 Matrix Light 제품 납품 시작", en: "Deliveries begin to major government agencies, including the Korean National Police Agency" },
+  { d: '2010.04', ko: "ML-7 LED Light 제품 개발 완료", en: "ML-7 LED Light developed" },
+  { d: '2010.04', ko: "KOBA 2010 전시회 참가", en: "Exhibited at KOBA 2010" },
+  { d: '2010.07', ko: "주요 방송사에 ML-7 LED Light 납품 시작", en: "ML-7 deliveries begin to major broadcasters" },
+  { d: '2010.12', ko: "일본 Japan Broadcasting System사와 수출 및 총판 계약, 일본 수출 시작", en: "Export and distribution agreement with Japan Broadcasting System; exports to Japan begin" },
+  { d: '2011.05', ko: "일본 총판을 통해 NHK를 비롯한 일본 주요 방송·언론사에 제품 보급", en: "Products supplied to NHK and other major Japanese broadcasters and press through our Japanese distributor" },
+  { d: '2011.06', ko: "주식회사 매트릭스라이트로 법인 전환", en: "Incorporated as Matrix Light Co., Ltd." },
+  { d: '2011.11', ko: "가변출력 전원공급장치로 기술특허 획득", en: "Patent granted for a variable-output power supply" },
+  { d: '2013.05', ko: "ML-PB1 Power Bank 출시", en: "ML-PB1 Power Bank launched" },
+  { d: '2013.08', ko: "ML-PB1L Power Bank 출시", en: "ML-PB1L Power Bank launched" },
+  { d: '2013.10', ko: "KES(한국전자전) 전시회 참가", en: "Exhibited at KES (Korea Electronics Show)" },
+  { d: '2016.05', ko: "ML-9 LED Light 출시", en: "ML-9 LED Light launched" },
+  { d: '2016.05', ko: "ML-115R 출시", en: "ML-115R launched" },
+  { d: '2016.05', ko: "ML-SG4K 출시", en: "ML-SG4K launched" },
+  { d: '2016.05', ko: "KOBA 2016 전시회 참가", en: "Exhibited at KOBA 2016" },
+  { d: '2017.07', ko: "미국 NASA 제트추진연구소(JPL)에 ML-9 LED Light 수출", en: "ML-9 LED Light exported to NASA Jet Propulsion Laboratory (JPL), USA" },
+  { d: '2019.09', ko: "ALL LIGHT 1·2·4 LED Light 출시", en: "ALL LIGHT 1 \u00b7 2 \u00b7 4 LED Light launched" },
+  { d: '2022.07', ko: "ML-AL5 LED Light 출시", en: "ML-AL5 LED Light launched" },
+  { d: '2023.07', ko: "ML-TC1 Total Controller 출시", en: "ML-TC1 Total Controller launched" },
+  { d: '2024.07', ko: "ML-SLPS1 Star Link Power Supply 출시", en: "ML-SLPS1 Starlink Power Supply launched" },
+  { d: '2024.08', ko: "ML-9 LED Light 모듈 업그레이드", en: "ML-9 LED Light module upgraded" },
+  { d: '2024.08', ko: "ML-WBC1 White Balance Chart 출시", en: "ML-WBC1 White Balance Chart launched" },
+];
+
+// 주요 고객사 (matrixlight.com 고객사 페이지 기준)
+export const clients = {
+  logos: ['kbs', 'sbs', 'mbc', 'ytn', 'mbn', 'jtbc', 'tvchosun'],
+  overseas: [
+    { name: 'NHK', ko: '일본', en: 'Japan' },
+    { name: 'CNN', ko: '미국', en: 'USA' },
+    { name: 'Reuters', ko: '미국', en: 'USA' },
+    { name: 'CCTV', ko: '중국', en: 'China' },
+  ],
+  sectors: {
+    ko: ['국내 방송사·언론사', '공공기관', '학교', '병원', '종교기관', '연구소', '해외 방송사·언론사·제작사'],
+    en: ['Korean broadcasters and press', 'Public institutions', 'Schools', 'Hospitals', 'Religious organisations', 'Research institutes', 'Overseas broadcasters, press and production companies'],
+  },
+};
+
+// 대리점 (matrixlight.com 대리점 페이지 기준)
+export const dealers = [
+  { region: 'kr', ko: '대한민국', en: 'Korea', name: 'PSCOM', web: 'www.pscom.co.kr', tel: '+82-2-3275-1175' },
+  { region: 'kr', ko: '대한민국', en: 'Korea', name: 'MF SOLUTION', web: 'www.mfsol.co.kr', tel: '+82-31-966-1148' },
+  { region: 'kr', ko: '대한민국', en: 'Korea', name: 'SEOUL MEDIA TECH', web: 'www.seoulmediatec.com', tel: '+82-2-2637-0531' },
+  { region: 'intl', ko: '미국', en: 'USA', name: 'B&H', web: 'www.bhphotovideo.com', tel: '+1-800-606-6969' },
+  { region: 'intl', ko: '미국', en: 'USA', name: 'KAMERA TOOLS', web: 'www.kameratools.com', email: 'sales@kameratools.com' },
+  { region: 'intl', ko: '일본', en: 'Japan', name: 'JAPAN BROADCAST SYSTEMS', web: 'www.jbs-inc.jp', tel: '+81-6-7670-2121' },
+  { region: 'intl', ko: '아랍에미리트', en: 'UAE', name: 'UNITED BROADCAST', web: 'www.unitedbroadcast.com', tel: '+971-4-282-7171' },
+];
+
+// 회사 위치
+export const location = {
+  ko: '(10550) 경기도 고양시 덕양구 삼원로 63 고양아크비즈 지식산업센터 3층 F314·F315·F316호',
+  en: 'F314–F316, 3F, Goyang ArcBiz, 63 Samwon-ro, Deogyang-gu, Goyang-si, Gyeonggi-do 10550, Republic of Korea',
+  mapEmbed: 'https://maps.google.com/maps?f=q&source=s_q&hl=ko&q=(%EC%A3%BC)%EB%A7%A4%ED%8A%B8%EB%A6%AD%EC%8A%A4%EB%9D%BC%EC%9D%B4%ED%8A%B8&aq=0&ie=UTF8&t=m&z=16&iwloc=A&output=embed',
+  google: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('경기도 고양시 덕양구 삼원로 63'),
+  naver: 'https://map.naver.com/p/search/' + encodeURIComponent('고양아크비즈 지식산업센터'),
+};
+
 export const categories = [
   { id: 'all', ko: '전체', en: 'All' },
   { id: 'top', ko: '카메라 탑', en: 'Camera-top' },
@@ -95,8 +161,12 @@ export const t = {
     downloads: '매뉴얼·브로슈어',
     manual: '매뉴얼',
     brochure: '브로슈어',
-    storeTitle: '온라인 스토어 준비 중',
-    storeText: '오픈 전까지는 전화나 이메일로 가격과 주문을 안내해 드립니다.',
+    historyTitle: '연혁', historyText: '2008년 ML-80으로 시작해 방송 현장과 함께 제품을 늘려 왔습니다.', fHistory: '연혁',
+    clientsTitle: '주요 고객사', clientsText: '국내 지상파·종편·보도 채널을 비롯해 해외 방송사와 언론사, 공공기관과 교육·의료·종교·연구 현장에서 매트릭스라이트를 씁니다.', clientsKr: '국내 방송사', clientsIntl: '해외', clientsSectors: '이 밖의 납품처',
+    dealersTitle: '대리점', dealersText: '가까운 대리점에서도 제품 상담과 구입이 가능합니다.', dealersKr: '국내', dealersIntl: '해외', web: '웹사이트',
+    locTitle: '오시는 길', locText: '경기도 고양시 고양아크비즈 지식산업센터 3층에 있습니다.', locAddr: '주소', locTel: '전화', locMail: '이메일', mapGoogle: 'Google 지도', mapNaver: '네이버 지도', mapTitle: '매트릭스라이트 위치 지도', fClients: '주요 고객사', fDealers: '대리점', fLocation: '오시는 길',
+    storeTitle: '상세한 제품 설명과 가격을 안내해 드립니다',
+    storeText: '제품 선택부터 키트 구성, 견적까지 전화나 이메일로 문의해 주세요. 담당자가 현장에 맞는 제품을 자세히 설명하고 가격을 안내해 드립니다.',
     emailUs: '이메일 문의',
     callUs: '전화 상담',
     company: '(주)매트릭스라이트 · 대표 전성훈 · 사업자등록번호 107-87-54128 · 통신판매업 2008-서울영등포-0109 · 경기도 고양시 덕양구 삼원로 63 고양아크비즈 지식산업센터 3층 F314~F316',
@@ -175,8 +245,12 @@ export const t = {
     downloads: 'Manuals and brochures',
     manual: 'Manual',
     brochure: 'Brochure',
-    storeTitle: 'Online store, coming soon',
-    storeText: 'Until it opens, call or email us for prices and orders.',
+    historyTitle: 'History', historyText: 'We started with the ML-80 in 2008 and have grown our range alongside the people who shoot the news.', fHistory: 'History',
+    clientsTitle: 'Clients', clientsText: 'Korean networks and news channels, broadcasters and news agencies abroad, public institutions, schools, hospitals, religious organisations and research institutes all use Matrix Light.', clientsKr: 'Korean broadcasters', clientsIntl: 'Overseas', clientsSectors: 'We also supply',
+    dealersTitle: 'Dealers', dealersText: 'You can also get advice and buy from our dealers.', dealersKr: 'Korea', dealersIntl: 'Overseas', web: 'Website',
+    locTitle: 'Visit us', locText: 'We are on the 3rd floor of Goyang ArcBiz in Goyang, Gyeonggi-do.', locAddr: 'Address', locTel: 'Phone', locMail: 'Email', mapGoogle: 'Google Maps', mapNaver: 'Naver Map', mapTitle: 'Map to Matrix Light', fClients: 'Clients', fDealers: 'Dealers', fLocation: 'Visit us',
+    storeTitle: 'Ask us for full product details and prices',
+    storeText: 'From choosing a light to building a kit and getting a quote, call or email us. We will walk you through the products that fit your work and send you prices.',
     emailUs: 'Email us',
     callUs: 'Call',
     company: 'Matrix Light Co., Ltd. · CEO Jeon Seong-hoon · Business reg. 107-87-54128 · F314–F316, Goyang ArcBiz, 63 Samwon-ro, Deogyang-gu, Goyang-si, Gyeonggi-do, Republic of Korea',

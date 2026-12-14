@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import products from '../data/products.json';
-import { t, base, contact, testimonials, assetBase, categories, type Lang } from '../data/site';
+import { t, base, contact, testimonials, assetBase, categories, clients, dealers, location, history, type Lang } from '../data/site';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -90,8 +90,74 @@ const L = (l: string) => (s.langs as any)[l];
       <img class="r" src="/images/cnc.jpg" alt={s.cncAlt} loading="lazy">
       <img class="r" src="/images/hq.jpg" alt={s.hqAlt} loading="lazy">
     </div>
-    <div class="logos">
-      {['kbs', 'sbs', 'mbc', 'ytn', 'mbn', 'jtbc', 'tvchosun'].map((n) => <img src={`/images/ci-${n}.png`} alt={n === 'tvchosun' ? 'TV조선' : n.toUpperCase()} loading="lazy">)}
+  </div></section>
+
+  <section class="sec hist" id="history"><div class="w">
+    <div class="shead"><h2>{s.historyTitle}</h2><p class="mut">{s.historyText}</p></div>
+    <ol class="tl">
+      {[...new Set(history.map((h) => h.d.slice(0, 4)))].reverse().map((y) => (
+        <li class="r">
+          <b class="ty">{y}</b>
+          <ul>{history.filter((h) => h.d.startsWith(y)).map((h) => <li><span class="mono">{h.d.slice(5)}</span>{h[lang]}</li>)}</ul>
+        </li>
+      ))}
+    </ol>
+  </div></section>
+
+  <section class="sec clients" id="clients"><div class="w">
+    <div class="shead"><h2>{s.clientsTitle}</h2><p class="mut">{s.clientsText}</p></div>
+    <div class="cl">
+      <div>
+        <h3 class="lbl">{s.clientsKr}</h3>
+        <div class="logos">
+          {clients.logos.map((n) => <img src={`/images/ci-${n}.png`} alt={n === 'tvchosun' ? 'TV조선' : n.toUpperCase()} loading="lazy">)}
+        </div>
+      </div>
+      <div>
+        <h3 class="lbl">{s.clientsIntl}</h3>
+        <ul class="cli">{clients.overseas.map((c) => <li><b>{c.name}</b><span>{ko ? c.ko : c.en}</span></li>)}</ul>
+      </div>
+      <div>
+        <h3 class="lbl">{s.clientsSectors}</h3>
+        <ul class="cls">{clients.sectors[lang].map((x) => <li>{x}</li>)}</ul>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="sec dealers" id="dealers"><div class="w">
+    <div class="shead"><h2>{s.dealersTitle}</h2><p class="mut">{s.dealersText}</p></div>
+    <div class="dl2">
+      {[['kr', s.dealersKr], ['intl', s.dealersIntl]].map(([r, label]) => (
+        <div>
+          <h3 class="lbl">{label}</h3>
+          <ul class="dlr">
+            {dealers.filter((d) => d.region === r).map((d) => (
+              <li>
+                <b>{d.name}</b>
+                <span class="mono">{ko ? d.ko : d.en}</span>
+                <span class="dc">
+                  <a href={`https://${d.web}`} target="_blank" rel="noopener">{d.web}</a>
+                  {d.tel && <a href={`tel:${d.tel.replace(/-/g, '')}`}>{d.tel}</a>}
+                  {d.email && <a href={`mailto:${d.email}`}>{d.email}</a>}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </div></section>
+
+  <section class="sec loc" id="location"><div class="w">
+    <div class="shead"><h2>{s.locTitle}</h2><p class="mut">{s.locText}</p></div>
+    <div class="locg">
+      <dl class="sg one">
+        <div><dt>{s.locAddr}</dt><dd>{ko ? location.ko : location.en}</dd></div>
+        <div><dt>{s.locTel}</dt><dd><a href={`tel:${contact.phoneIntl.replace(/-/g, '')}`}>{ko ? contact.phone : contact.phoneIntl}</a></dd></div>
+        <div><dt>{s.locMail}</dt><dd><a href={`mailto:${contact.email}`}>{contact.email}</a></dd></div>
+        <div class="maps"><a class="btn ghost sm" href={location.google} target="_blank" rel="noopener">{s.mapGoogle}</a><a class="btn ghost sm" href={location.naver} target="_blank" rel="noopener">{s.mapNaver}</a></div>
+      </dl>
+      <div class="map"><iframe src={location.mapEmbed} title={s.mapTitle} loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
     </div>
   </div></section>
 
