@@ -781,8 +781,8 @@
       "en": "IP68 waterproof high-CRI spot"
     },
     "summary": {
-      "ko": "1m에서 약 3,500 lux를 내는 휴대용 스팟. IP68 방수 헤드와 전용 방수 가방, CRI 97 이상의 연색성, DMX-512 제어를 갖췄습니다.",
-      "en": "A portable spot rated at about 3,500 lux at 1 m, with an IP68 waterproof head and bag, CRI above 97 and DMX-512 control."
+      "ko": "1m에서 약 3,500 lux를 내는 휴대용 스팟. IP68 방수 헤드와 전용 방수 가방, CRI 96 초과의 연색성, DMX-512 제어를 갖췄습니다.",
+      "en": "A portable spot rated at about 3,500 lux at 1 m, with an IP68 waterproof head and bag, CRI above 96 and DMX-512 control."
     },
     "keys": [
       [
@@ -791,7 +791,7 @@
         "at 1 m"
       ],
       [
-        "CRI 97+",
+        "CRI 96+",
         "",
         ""
       ],
@@ -841,8 +841,8 @@
       [
         "연색성",
         "Colour rendering",
-        "CRI > 97, TLCI > 95",
-        "CRI > 97, TLCI > 95"
+        "CRI > 96, TLCI > 95",
+        "CRI > 96, TLCI > 95"
       ],
       [
         "디밍",
