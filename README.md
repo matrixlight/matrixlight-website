@@ -29,8 +29,7 @@ npm install
 npm run dev
 ```
 
-## Cloudflare Pages 설정
+## Cloudflare Workers 설정
 
-- Framework preset: Astro
 - Build command: `npm run build`
-- Build output directory: `dist`
+- 배포 설정은 `wrangler.jsonc`에 있고, 빌드 결과인 `dist` 폴더를 그대로 올립니다.

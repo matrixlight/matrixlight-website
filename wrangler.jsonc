@@ -1,0 +1,9 @@
+{
+  // 정적 사이트라 Astro 어댑터 없이 dist 폴더만 올립니다.
+  // 이 파일이 없으면 wrangler가 자동 설정을 시도하다 배포에 실패합니다.
+  "name": "matrixlight-website",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "./dist"
+  }
+}
