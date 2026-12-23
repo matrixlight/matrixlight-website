@@ -1,0 +1,58 @@
+---
+import Base from '../layouts/Base.astro';
+import products from '../data/products.json';
+import { t, base, contact, accGroups, type Lang } from '../data/site';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const s = t[lang];
+const b = base(lang);
+const ko = lang === 'ko';
+const acc: any[] = (products as any[]).filter((p) => p.category === 'accessory');
+const more = acc.filter((a) => a.group === 'more');
+---
+<Base lang={lang} altPath={ko ? '/en/accessories/' : '/accessories/'} title={`${s.accTitle} | Matrix Light`} description={s.accText}>
+  <section class="phead"><div class="w">
+    <p class="lbl">Matrix Light</p>
+    <h1>{s.accTitle}</h1>
+    <p class="tag">{s.accText}</p>
+    <nav class="chips anchors" aria-label={s.accTitle}>
+      {accGroups.map((g) => <a href={`#${g.id}`}>{ko ? g.ko : g.en}</a>)}
+      <a href="#more">{s.accMore}</a>
+    </nav>
+  </div></section>
+
+  {accGroups.map((g) => (
+    <section class="sec accs" id={g.id}><div class="w">
+      <div class="shead"><h2>{ko ? g.ko : g.en}</h2></div>
+      <div class="agrid">
+        {acc.filter((a) => a.group === g.id).map((a) => (
+          <article class="acard r" id={a.id}>
+            <div class="ai"><img src={`/images/${a.image}`} alt={`${a.model} ${a.name[lang]}`} width="1000" height="750" loading="lazy"></div>
+            <h3><b>{a.model}</b><span>{a.name[lang]}</span></h3>
+            {a.fits[lang] && <p class="fit"><span class="mono">{s.fits}</span> {a.fits[lang]}</p>}
+            {a.specs.length > 0 && (
+              <dl>{a.specs.map((r: string[]) => <div><dt>{ko ? r[0] : r[1]}</dt><dd>{ko ? r[2] : r[3]}</dd></div>)}</dl>
+            )}
+          </article>
+        ))}
+      </div>
+    </div></section>
+  ))}
+
+  <section class="sec" id="more"><div class="w">
+    <div class="shead"><h2>{s.accMore}</h2><p class="mut">{s.accMoreNote}</p></div>
+    <dl class="sg">
+      {more.map((a) => <div><dt>{a.model}</dt><dd>{a.name[lang]}</dd></div>)}
+    </dl>
+  </div></section>
+
+  <section class="sec contact"><div class="w">
+    <h2>{s.readyTitle}</h2>
+    <p class="mut">{s.readyText}</p>
+    <div class="ctas">
+      <a class="btn" href={`mailto:${contact.email}?subject=${encodeURIComponent(s.accTitle)}`}>{s.emailUs}</a>
+      <a class="btn ghost" href={`tel:${contact.phoneIntl.replace(/-/g, '')}`}>{ko ? contact.phone : contact.phoneIntl}</a>
+    </div>
+  </div></section>
+</Base>
