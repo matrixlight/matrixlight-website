@@ -1,5 +1,5 @@
 /* Matrix Light 2027 — product-index layout.
-   Products sit on flat tiles (each product's own "bg" from products.json), laid out on a tight grid with hairline rules.
+   Products sit on flat tiles (one shared tile colour, #fbfaf8, set as "bg" in products.json and baked into the product photos), laid out on a tight grid with hairline rules.
    TYPE Pretendard for copy and headlines (500–600, tight tracking); IBM Plex Mono for labels, model numbers, counters and spec keys.
    COLOUR near-black ink on white, light grey panels, logo orange only for small markers. */
 :root{color-scheme:light;--bg:#fff;--ink:#111;--mut:#6b6b6b;--line:#e2e2e2;--panel:#f2f2f0;--or:#f29a1f;--orT:#b4610a;--dk:#0c0c0c;
@@ -91,8 +91,8 @@ nav.menu a:hover{color:var(--ink);text-decoration:underline;text-underline-offse
 .pc-tx b{font-family:var(--mono);font-size:clamp(16px,1.4vw,19px);font-weight:600;letter-spacing:0}
 .pc-tx em{font:500 11px/1 var(--mono);font-style:normal;color:var(--orT);border:1px solid currentColor;border-radius:3px;padding:3px 4px}
 .pc-tx span{flex-basis:100%;font-size:14px;color:var(--mut);line-height:1.4}
-.accm{background:#fff;border:1px solid var(--line);grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;place-items:stretch}
-.accm img{object-fit:contain;padding:8%}
+.accm{background:#fbfaf8;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;place-items:stretch}
+.accm img{object-fit:contain;padding:8%;mix-blend-mode:multiply}
 
 /* rails */
 .rail{display:flex;gap:clamp(12px,1.6vw,24px);overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--pad) 12px;scroll-padding-inline:var(--pad);scrollbar-width:thin}
