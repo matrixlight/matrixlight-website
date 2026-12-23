@@ -2,7 +2,7 @@
    Products sit on flat tiles (one shared tile colour, #fbfaf8, set as "bg" in products.json and baked into the product photos), laid out on a tight grid with hairline rules.
    TYPE Pretendard for copy and headlines (500–600, tight tracking); IBM Plex Mono for labels, model numbers, counters and spec keys.
    COLOUR near-black ink on white, light grey panels, logo orange only for small markers. */
-:root{color-scheme:light;--bg:#fff;--ink:#111;--mut:#6b6b6b;--line:#e2e2e2;--panel:#f2f2f0;--or:#f29a1f;--orT:#b4610a;--dk:#0c0c0c;
+:root{color-scheme:light;--bg:#fff;--ink:#111;--mut:#6b6b6b;--line:#e2e2e2;--panel:#f2f2f0;--tile:#fbfaf8;--or:#f29a1f;--orT:#b4610a;--dk:#0c0c0c;
   --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;--pad:max(4vw,20px)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:122px}
@@ -84,15 +84,15 @@ nav.menu a:hover{color:var(--ink);text-decoration:underline;text-underline-offse
 @media (max-width:760px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .pgrid>[hidden]{display:none}
 .pc{text-decoration:none;display:block}
-.pc-img{background:var(--pbg,var(--panel));aspect-ratio:1/1;overflow:hidden;display:grid;place-items:center}
+.pc-img{background:var(--pbg,var(--tile));aspect-ratio:1/1;overflow:hidden;display:grid;place-items:center}
 .pc-img img{width:100%;height:100%;object-fit:contain;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 .pc:hover .pc-img img{transform:scale(1.04)}
 .pc-tx{padding:12px 2px 4px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px}
 .pc-tx b{font-family:var(--mono);font-size:clamp(16px,1.4vw,19px);font-weight:600;letter-spacing:0}
 .pc-tx em{font:500 11px/1 var(--mono);font-style:normal;color:var(--orT);border:1px solid currentColor;border-radius:3px;padding:3px 4px}
 .pc-tx span{flex-basis:100%;font-size:14px;color:var(--mut);line-height:1.4}
-.accm{background:#fbfaf8;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;place-items:stretch}
-.accm img{object-fit:contain;padding:8%;mix-blend-mode:multiply}
+.accm{background:var(--tile);grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;place-items:stretch}
+.accm img{object-fit:contain;padding:8%}
 
 /* rails */
 .rail{display:flex;gap:clamp(12px,1.6vw,24px);overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--pad) 12px;scroll-padding-inline:var(--pad);scrollbar-width:thin}
@@ -215,7 +215,7 @@ nav.menu a:hover{color:var(--ink);text-decoration:underline;text-underline-offse
 .kl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,32px)}
 @media (max-width:1000px){.kl{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:620px){.kl{grid-template-columns:1fr}}
-.kit img{aspect-ratio:4/3;object-fit:cover;width:100%;background:var(--panel);margin-bottom:16px}
+.kit img{aspect-ratio:4/3;object-fit:cover;width:100%;background:var(--tile);margin-bottom:16px}
 .kit h3{margin-bottom:10px}
 .kit ol{margin:0;padding:0;list-style:none;counter-reset:k;font-size:15px}
 .kit li{counter-increment:k;border-top:1px solid var(--line);padding:8px 0;display:flex;gap:12px}
@@ -223,7 +223,7 @@ nav.menu a:hover{color:var(--ink);text-decoration:underline;text-underline-offse
 .rel{margin-top:48px}
 .rel .rail{padding-inline:0;margin-bottom:16px}
 .ac{text-decoration:none;width:170px;display:flex;flex-direction:column;gap:2px;font-size:13px}
-.ac img{aspect-ratio:4/3;object-fit:contain;border:1px solid var(--line);margin-bottom:8px;width:100%}
+.ac img{aspect-ratio:4/3;object-fit:contain;background:var(--tile);margin-bottom:8px;width:100%}
 .ac b{font-family:var(--mono);font-size:12px}
 .ac span{color:var(--mut)}
 .dlist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
@@ -240,7 +240,7 @@ nav.menu a:hover{color:var(--ink);text-decoration:underline;text-underline-offse
 @media (max-width:1100px){.agrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:760px){.agrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .acard{scroll-margin-top:120px}
-.ai{border:1px solid var(--line);background:#fff}
+.ai{border:1px solid transparent;background:var(--tile)}
 .ai img{width:100%;aspect-ratio:4/3;object-fit:contain}
 .acard:target .ai{border-color:var(--or)}
 .acard h3{display:flex;flex-direction:column;gap:2px;margin-top:12px;font-size:15px;letter-spacing:-.01em;font-weight:500}
