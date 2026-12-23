@@ -1,6 +1,6 @@
 # 매트릭스라이트 홈페이지
 
-Astro로 만든 정적 사이트입니다. `main` 브랜치에 올라가면 Cloudflare Pages가 자동으로 빌드해 www.matrixlight.com 에 반영합니다.
+Astro로 만든 정적 사이트입니다. `main` 브랜치에 올라가면 Cloudflare Workers가 자동으로 빌드해 https://matrixlight-website.makenidea.workers.dev 에 반영합니다. www.matrixlight.com 은 아직 연결하지 않았습니다.
 
 ## 어디를 고치면 되나
 
@@ -10,6 +10,7 @@ Astro로 만든 정적 사이트입니다. `main` 브랜치에 올라가면 Clou
 | 홈 화면 문구(한/영), 추천사, 연락처 | `src/data/site.ts` |
 | 사진 | `public/images/` (제품 갤러리 `g/`, 키트 `k/`, 액세서리 `a/`, 후기 `t/`) |
 | 사용자 매뉴얼 PDF (한/영/일) | `public/manuals/` |
+| 브로슈어 PDF | `public/brochures/` |
 | 액세서리 페이지 배치 | `src/components/Accessories.astro` |
 | 홈 화면 배치 | `src/components/Home.astro` |
 | 제품 상세 페이지 배치 | `src/components/Product.astro` |

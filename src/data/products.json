@@ -14,8 +14,8 @@
       "en": "AI self-adjusting light"
     },
     "summary": {
-      "ko": "AI 버튼을 누르면 멀티스펙트럼 센서가 주변 빛을 읽고 밝기와 색온도를 자동으로 맞춥니다. 후면 1.4인치 컬러 LCD에 설정값과 AI 보정값이 표시됩니다.",
-      "en": "Press AI and a multi-spectrum sensor reads the ambient light, then sets brightness and colour temperature for you. A 1.4-inch colour LCD on the back shows the settings and the AI's correction values."
+      "ko": "AI 버튼을 누르면 멀티스펙트럼 센서가 주변 빛을 읽고 밝기와 색온도를 자동으로 맞춥니다. 후면 1.3인치 컬러 LCD에 설정값과 AI 보정값이 표시됩니다.",
+      "en": "Press AI and a multi-spectrum sensor reads the ambient light, then sets brightness and colour temperature for you. A 1.3-inch colour LCD on the back shows the settings and the AI's correction values."
     },
     "keys": [
       [
@@ -44,8 +44,8 @@
       [
         "자동 보정",
         "Auto correction",
-        "멀티스펙트럼 주변광 센서 알고리즘",
-        "Multi-spectrum ambient light sensor algorithm"
+        "멀티스펙트럼 주변광 센서, AI 3단계, 자기 빛 보정, 장면 전환 인식",
+        "Multi-spectrum ambient light sensor, 3 AI levels, own-light compensation, scene change detection"
       ],
       [
         "유효 조사거리",
@@ -88,6 +88,12 @@
         "Illuminance at 1 m",
         "340 lux / 터보 730 lux",
         "340 lux / turbo 730 lux"
+      ],
+      [
+        "디스플레이",
+        "Display",
+        "1.3인치 컬러 TFT LCD",
+        "1.3-inch colour TFT LCD"
       ],
       [
         "방수",
@@ -146,7 +152,7 @@
     "docs": [
       [
         "brochure",
-        "matrixlight-ml-x-%ec%a0%9c%ed%92%88%ea%b0%80%ec%9d%b4%eb%93%9c.pdf"
+        "ml-x-ko.pdf"
       ]
     ],
     "bg": "#f5f5f7",
@@ -183,11 +189,11 @@
           "tone": "light",
           "ko": [
             "밝기와 색온도를 맞춥니다",
-            "보정 결과는 1.4인치 컬러 LCD에 바로 표시됩니다. AI 보정 범위는 3단계입니다."
+            "보정 결과는 1.3인치 컬러 LCD에 바로 표시됩니다. AI 보정 범위는 3단계입니다."
           ],
           "en": [
             "Brightness and colour, set",
-            "The result shows on the 1.4-inch colour LCD. Choose from three AI correction ranges."
+            "The result shows on the 1.3-inch colour LCD. Choose from three AI correction ranges."
           ]
         }
       ]
@@ -239,6 +245,53 @@
       "ko": "/manuals/ml-x-ko.pdf",
       "en": "/manuals/ml-x-en.pdf",
       "ja": "/manuals/ml-x-ja.pdf"
+    },
+    "levels": {
+      "title": {
+        "ko": "AI 강도 3단계",
+        "en": "Three AI levels"
+      },
+      "note": {
+        "ko": "AI 버튼을 누를 때마다 AI 1, AI 2, AI 3, 수동 순서로 바뀝니다. 설정값을 기준으로 주변 빛에 얼마나 맞출지 고릅니다.",
+        "en": "Each press of the AI button moves through AI 1, AI 2, AI 3 and manual. Choose how far the light moves from your setting toward the ambient light."
+      },
+      "cols": {
+        "ko": [
+          "색온도 반영",
+          "밝기 조절 폭"
+        ],
+        "en": [
+          "Colour temperature match",
+          "Brightness range"
+        ]
+      },
+      "items": [
+        {
+          "n": "AI 1",
+          "cct": 33,
+          "lux": "±15%",
+          "ko": "의도한 색감을 유지하면서 현장 분위기만 살짝 더합니다. 인터뷰에 알맞습니다.",
+          "en": "Keeps your intended look and adds a touch of the ambience. Suited to interviews."
+        },
+        {
+          "n": "AI 2",
+          "cct": 67,
+          "lux": "±30%",
+          "ko": "일반 취재에 알맞습니다.",
+          "en": "For general news gathering."
+        },
+        {
+          "n": "AI 3",
+          "cct": 100,
+          "lux": "±45%",
+          "ko": "주변 색온도와 똑같이 맞춥니다. 실내외를 오가며 피사체와 배경을 맞출 때 씁니다.",
+          "en": "Matches the ambient colour temperature. For keeping subject and background matched between indoors and outdoors."
+        }
+      ],
+      "foot": {
+        "ko": "예: 설정 5600K, 주변 3200K일 때 AI 1은 약 4800K, AI 2는 약 4000K, AI 3은 3200K. 장면이 크게 바뀌면 약 3~4초 안에 따라갑니다.",
+        "en": "Example: set to 5600K in 3200K surroundings, AI 1 gives about 4800K, AI 2 about 4000K and AI 3 3200K. After a big scene change the light adapts within about 3 to 4 seconds."
+      }
     }
   },
   {
@@ -369,7 +422,7 @@
     "docs": [
       [
         "brochure",
-        "matrixlight-%ec%8b%a0%ec%a0%9c%ed%92%88-%ea%b0%80%ec%9d%b4%eb%93%9c.pdf"
+        "ml-9-ko.pdf"
       ]
     ],
     "bg": "#fbfaf8",
@@ -495,6 +548,12 @@
         "Power",
         "최대 18W / 터보 36W",
         "18W max / turbo 36W"
+      ],
+      [
+        "효율",
+        "Efficacy",
+        "66 lm/W",
+        "66 lm/W"
       ],
       [
         "배터리",
@@ -624,6 +683,12 @@
         "0.6–20 m"
       ],
       [
+        "빔각",
+        "Beam angle",
+        "수평 110° / 수직 90°",
+        "110° H / 90° V"
+      ],
+      [
         "색온도",
         "Colour temperature",
         "3400K, 4500K, 5600K",
@@ -650,8 +715,8 @@
       [
         "효율",
         "Efficacy",
-        "66 lm/W",
-        "66 lm/W"
+        "53 lm/W",
+        "53 lm/W"
       ],
       [
         "배터리",
@@ -684,7 +749,7 @@
     "docs": [
       [
         "brochure",
-        "ml-80-e-brochure-%ed%95%9c%ea%b8%80-2.pdf"
+        "ml-80-ko.pdf"
       ]
     ],
     "bg": "#ffffff",
@@ -756,6 +821,12 @@
         "±90°"
       ],
       [
+        "마운트",
+        "Mounting",
+        "1/4\" 나사 (라이트 스탠드용)",
+        "1/4\" screw for light stands"
+      ],
+      [
         "입력",
         "Input",
         "DC 48V, 정격 70W / 최대 100W, 4핀 XLR",
@@ -825,6 +896,141 @@
       "ko": "/manuals/ml-sl5-ko.pdf",
       "en": "/manuals/ml-sl5-en.pdf",
       "ja": "/manuals/ml-sl5-ja.pdf"
+    },
+    "psu": {
+      "title": {
+        "ko": "전원부 ML-PS5",
+        "en": "Power supply ML-PS5"
+      },
+      "specs": [
+        [
+          "입력",
+          "Input",
+          "DC 48V · 3A",
+          "48V DC · 3A"
+        ],
+        [
+          "출력",
+          "Output",
+          "DC 48V · 2A",
+          "48V DC · 2A"
+        ],
+        [
+          "입력 연결",
+          "Input connection",
+          "V-mount BP 배터리 플레이트 / Ø2.1 DC 잭",
+          "V-mount BP battery plate / Ø2.1 DC jack"
+        ],
+        [
+          "무게",
+          "Weight",
+          "860 g",
+          "860 g"
+        ],
+        [
+          "크기",
+          "Dimensions",
+          "224 × 123 × 72 mm",
+          "224 × 123 × 72 mm"
+        ],
+        [
+          "보호 등급",
+          "Protection",
+          "Class III / IP20",
+          "Class III / IP20"
+        ],
+        [
+          "스위치",
+          "Switch",
+          "본체 전원 스위치",
+          "On-board on/off switch"
+        ]
+      ]
+    },
+    "photometric": {
+      "cct": [
+        "3,200K",
+        "5,600K"
+      ],
+      "groups": [
+        {
+          "name": "ML-SL5",
+          "rows": [
+            {
+              "ko": "일반 모드",
+              "en": "Normal mode",
+              "lux": [
+                [
+                  500,
+                  650
+                ],
+                [
+                  200,
+                  260
+                ],
+                [
+                  112,
+                  144
+                ],
+                [
+                  80,
+                  97
+                ]
+              ],
+              "fc": [
+                [
+                  46,
+                  60
+                ],
+                [
+                  19,
+                  24
+                ],
+                [
+                  10,
+                  13
+                ],
+                [
+                  7,
+                  9
+                ]
+              ]
+            },
+            {
+              "ko": "터보 모드 (4,200K)",
+              "en": "Turbo mode (4,200K)",
+              "lux": [
+                [
+                  880
+                ],
+                [
+                  350
+                ],
+                [
+                  190
+                ],
+                [
+                  122
+                ]
+              ],
+              "fc": [
+                [
+                  81
+                ],
+                [
+                  33
+                ],
+                [
+                  18
+                ],
+                [
+                  11
+                ]
+              ]
+            }
+          ]
+        }
+      ]
     }
   },
   {
@@ -908,8 +1114,8 @@
       [
         "소비 전력",
         "Power",
-        "최대 48W",
-        "48W max"
+        "최대 49W",
+        "49W max"
       ],
       [
         "효율",
@@ -1169,22 +1375,22 @@
     ],
     "kits": [
       [
-        "모델별 구성",
-        "Per model",
-        "LED 모듈, ML-APC1 AC 케이블, ML-APC2 DC 케이블, 전용 48V 전원부(APS1·2·4), 반도어(ABD1·2·4), 레인커버(RC1·2·4)",
-        "LED module, ML-APC1 AC cable, ML-APC2 DC cable, 48V power supply (APS1·2·4), barn door (ABD1·2·4), rain cover (RC1·2·4)"
+        "모델별 기본 구성",
+        "In the box, per model",
+        "LED 라이트, 전용 48V 전원부(APS1·2·4), ML-APC1 AC 케이블, ML-APC2 DC 케이블, ML-AT2 전원부 어태치먼트, ML-QR1 퀵 릴리즈",
+        "LED light, 48V power supply (APS1·2·4), ML-APC1 AC cable, ML-APC2 DC cable, ML-AT2 power supply attachment, ML-QR1 quick release"
       ],
       [
         "옵션",
         "Options",
-        "ML-PB48 / ML-BA24 배터리 전원, ML-AT2 클램프 또는 ML-QR1 레일 어댑터",
-        "ML-PB48 / ML-BA24 battery power, ML-AT2 clamp or ML-QR1 rail adapter"
+        "반도어(ML-ABD1·2·4), 레인커버(ML-RC1·2·4), ML-PB48 48V 전원, ML-BP22A BP 배터리",
+        "Barn doors (ML-ABD1·2·4), Rain covers (ML-RC1·2·4), ML-PB48 48V DC supply, ML-BP22A BP battery"
       ]
     ],
     "docs": [
       [
         "brochure",
-        "all-light-brochure-korean.pdf"
+        "ml-al124-ko.pdf"
       ]
     ],
     "bg": "#ffffff",
@@ -1226,6 +1432,19 @@
           "Pick hue and saturation on screen and save presets. Remote control over DMX-512, LAN and Bluetooth."
         ],
         "full": true
+      },
+      {
+        "img": "al-bt.jpg",
+        "tone": "light",
+        "full": true,
+        "ko": [
+          "스마트폰으로도 제어",
+          "블루투스로 연결하면 스마트폰과 태블릿에서도 색상과 밝기를 조절합니다."
+        ],
+        "en": [
+          "Control from your phone",
+          "Connect over Bluetooth and set colour and brightness from a phone or tablet."
+        ]
       },
       {
         "img": "al-studio.jpg",
@@ -1712,7 +1931,81 @@
         "w": 1792,
         "h": 1184
       }
-    ]
+    ],
+    "screens": {
+      "title": {
+        "ko": "터치 패널로 할 수 있는 일",
+        "en": "What the touch panel does"
+      },
+      "items": [
+        {
+          "img": "al-cct.jpg",
+          "ko": [
+            "CCT 모드",
+            "2,800–10,000K 백색광의 밝기와 색온도"
+          ],
+          "en": [
+            "CCT mode",
+            "Brightness and colour temperature, 2,800–10,000K"
+          ]
+        },
+        {
+          "img": "al-rgb.jpg",
+          "ko": [
+            "RGB·HSI 모드",
+            "적·녹·청 조합 또는 색상·채도·밝기로 색 만들기"
+          ],
+          "en": [
+            "RGB and HSI modes",
+            "Mix red, green and blue, or set hue, saturation and intensity"
+          ]
+        },
+        {
+          "img": "al-filter.jpg",
+          "ko": [
+            "컬러 필터 320종",
+            "필터 1 그룹 152종, 필터 2 그룹 168종"
+          ],
+          "en": [
+            "320 colour filters",
+            "152 in group 1 and 168 in group 2"
+          ]
+        },
+        {
+          "img": "al-preset.jpg",
+          "ko": [
+            "광원 프리셋",
+            "텅스텐, 할로겐, HMI 등 자주 쓰는 광원을 바로 선택"
+          ],
+          "en": [
+            "Light source presets",
+            "Tungsten, halogen, HMI and other common sources in one touch"
+          ]
+        },
+        {
+          "img": "al-flash.jpg",
+          "ko": [
+            "내장 이펙트",
+            "카메라 플래시, 번개, TV 화면 등을 세부 조절"
+          ],
+          "en": [
+            "Built-in effects",
+            "Camera flash, lightning, TV screen and more, each adjustable"
+          ]
+        },
+        {
+          "img": "al-custom.jpg",
+          "ko": [
+            "커스텀 이펙트",
+            "색과 밝기의 변화를 직접 그려 저장"
+          ],
+          "en": [
+            "Custom effects",
+            "Draw your own colour and brightness changes and save them"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "ml-al5",
@@ -1785,6 +2078,12 @@
         "Handling",
         "스틸 요크, 폴 조작 옵션 (팬·틸트)",
         "Steel yoke, pole operation option (pan & tilt)"
+      ],
+      [
+        "마운트",
+        "Mounting",
+        "16 mm / 28 mm 콤보 핀 (Baby 5/8\" / Junior 1-1/8\")",
+        "16 mm / 28 mm combo pin (Baby 5/8\" / Junior 1-1/8\")"
       ],
       [
         "틸트",
@@ -1875,7 +2174,7 @@
     "docs": [
       [
         "brochure",
-        "all-light-5-brochuer-ko2.pdf"
+        "ml-al5-ko.pdf"
       ]
     ],
     "bg": "#f5f5f7",
@@ -1936,8 +2235,8 @@
         [
           "입력",
           "Input",
-          "AC 110–240V, 50/60Hz",
-          "110–240V AC, 50/60Hz"
+          "AC 180–240V, 50/60Hz",
+          "180–240V AC, 50/60Hz"
         ],
         [
           "출력",
@@ -1996,7 +2295,7 @@
                 ],
                 [
                   22,
-                  22
+                  21
                 ],
                 [
                   12,
@@ -2098,14 +2397,14 @@
       [
         "입력",
         "Input",
-        "DC 24V 16A 400W (BP 배터리 4개 연결)",
-        "24V DC 16A 400W (4 BP batteries)"
+        "DC 24V 16.7A 400W (BP 배터리 4개 연결)",
+        "24V DC 16.7A 400W (4 BP batteries)"
       ],
       [
         "출력",
         "Output",
-        "DC 14.4V 4A 48W / AC 220V 2A 400W",
-        "14.4V DC 4A 48W / 220V AC 2A 400W"
+        "DC 14.4V 3.3A 최대 48W / AC 220V 1.8A 최대 400W",
+        "14.4V DC 3.3A 48W max / 220V AC 1.8A 400W max"
       ],
       [
         "배터리 연결",
@@ -2148,7 +2447,7 @@
     "docs": [
       [
         "brochure",
-        "ml-ps1.pdf"
+        "ml-ps1-ko.pdf"
       ]
     ],
     "bg": "#eceef1",
@@ -2187,8 +2486,8 @@
       "en": "Li-ion battery"
     },
     "fits": {
-      "ko": "ML-80 · ML-9 · ML-115R",
-      "en": "ML-80 · ML-9 · ML-115R"
+      "ko": "ML-X · ML-80 · ML-9 · ML-115R",
+      "en": "ML-X · ML-80 · ML-9 · ML-115R"
     },
     "specs": [
       [
@@ -2212,8 +2511,8 @@
       [
         "충전기",
         "Charger",
-        "ML-CHG1",
-        "ML-CHG1"
+        "ML-CHG1 / ML-CHG2",
+        "ML-CHG1 / ML-CHG2"
       ]
     ]
   },
@@ -2721,6 +3020,22 @@
     "name": {
       "ko": "미니 라이트 스탠드 50cm",
       "en": "Mini light stand, 50 cm"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-chg2",
+    "model": "ML-CHG2",
+    "category": "accessory",
+    "group": "more",
+    "image": null,
+    "name": {
+      "ko": "ML-X 키트용 배터리 충전기 (ML-BA12)",
+      "en": "Battery charger for ML-X kits (ML-BA12)"
     },
     "fits": {
       "ko": "",
