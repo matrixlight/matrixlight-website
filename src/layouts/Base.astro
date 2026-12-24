@@ -97,17 +97,30 @@ const links = [
   const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
   document.querySelectorAll('.r').forEach((el) => io.observe(el));
   // 단계별 기능 설명: 스크롤 위치에 맞춰 사진을 바꿉니다.
-  const items = document.querySelectorAll('.stl li');
-  const imgs = document.querySelectorAll('.stm img');
-  if (items.length) {
-    const so = new IntersectionObserver((es) => es.forEach((e) => {
-      if (!e.isIntersecting) return;
-      const i = e.target.dataset.i;
-      items.forEach((x) => x.classList.toggle('on', x === e.target));
-      imgs.forEach((x) => x.classList.toggle('on', x.dataset.i === i));
-    }), { rootMargin: '-45% 0px -45% 0px' });
-    items.forEach((x) => so.observe(x));
+  // 아래 사진은 그대로 두고 위 사진만 겹쳐 나타나게 해서, 전환 중에 흰 배경이 비치지 않습니다.
+  const items = [...document.querySelectorAll('.stl li')];
+  const imgs = [...document.querySelectorAll('.stb img')];
+  const box = document.querySelector('.stb');
+  if (items.length && box) {
+    let now = -1;
+    let queued = false;
+    const sync = () => {
+      queued = false;
+      // 고정된 사진의 세로 중심선. 휴대폰에서는 사진 칸이 숨겨져 있어 계산할 필요가 없습니다.
+      if (!box.offsetHeight) return;
+      const line = parseFloat(getComputedStyle(box).top) + box.offsetHeight / 2;
+      let i = 0;
+      items.forEach((x, k) => { if (x.getBoundingClientRect().top <= line) i = k; });
+      if (i === now) return;
+      now = i;
+      items.forEach((x, k) => x.classList.toggle('on', k === i));
+      imgs.forEach((x, k) => x.classList.toggle('on', k <= i));
+    };
+    const ask = () => { if (!queued) { queued = true; requestAnimationFrame(sync); } };
+    addEventListener('scroll', ask, { passive: true });
+    addEventListener('resize', ask);
     items[0].classList.add('on');
+    sync();
   }
   // 사진 갤러리: 가로 스크롤 + 번호 표시 + 이전/다음 버튼
   document.querySelectorAll('.gal').forEach((g) => {

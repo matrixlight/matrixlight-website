@@ -29,8 +29,8 @@ npm install
 npm run dev
 ```
 
-## Cloudflare Pages 설정
+## Cloudflare Workers 설정
 
-- Framework preset: Astro
 - Build command: `npm run build`
-- Build output directory: `dist`
+- Node 버전은 `.node-version`으로 고정합니다. Astro 7.4.13은 Node 22.23.4 이상이 필요합니다.
+- 배포 설정은 `wrangler.jsonc`에 있고, 빌드 결과인 `dist` 폴더를 그대로 올립니다.
