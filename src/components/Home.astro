@@ -1,22 +1,23 @@
 ---
 import Base from '../layouts/Base.astro';
 import products from '../data/products.json';
-import { t, base, contact, testimonials, assetBase, categories, clients, dealers, location, history, type Lang } from '../data/site';
+import { t, base, contact, testimonials, assetBase, categories, clients, dealers, location, history, translator, listSep, type Lang } from '../data/site';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const s = t[lang];
 const b = base(lang);
-const other = lang === 'ko' ? '/en/' : '/';
 const ko = lang === 'ko';
+const tr = translator(lang);
 const lights: any[] = products.filter((p: any) => p.category !== 'accessory');
 const acc: any[] = products.filter((p: any) => p.category === 'accessory' && p.image);
 const mlx: any = lights.find((p) => p.id === 'ml-x');
 const u = (id: string) => `${b}products/${id}/`;
 const cats = categories.filter((c) => c.id === 'all' || lights.some((p) => p.category === c.id) || c.id === 'accessory');
 const L = (l: string) => (s.langs as any)[l];
+const mapLang = { ko: 'ko', en: 'ko', ja: 'ja', zh: 'zh-CN' }[lang];
 ---
-<Base lang={lang} altPath={other}>
+<Base lang={lang}>
   <section class="hhero" style={`--pbg:${mlx.bg}`}>
     <div class="hh-tx">
       <p class="lbl"><span class="dot"></span>{s.mlxNew} · ML-X</p>
@@ -24,7 +25,7 @@ const L = (l: string) => (s.langs as any)[l];
       <p class="lead">{s.mlxText}</p>
       <div class="ctas"><a class="btn" href={u('ml-x')}>{s.learnMore}</a><a class="lnk" href={`${u('ml-x')}#specs`}>{s.seeSpecs}</a></div>
     </div>
-    <a class="hh-img" href={u('ml-x')} aria-label="ML-X"><img src={`/images/${mlx.image}`} alt={mlx.name[lang]} width="2000" height="1500" fetchpriority="high"></a>
+    <a class="hh-img" href={u('ml-x')} aria-label="ML-X"><img src={`/images/${mlx.image}`} alt={tr(mlx.name)} width="2000" height="1500" fetchpriority="high"></a>
     <dl class="hh-keys">{s.mlxKeys.map(([v, l]) => <div><dt>{l}</dt><dd>{v}</dd></div>)}</dl>
   </section>
 
@@ -34,15 +35,15 @@ const L = (l: string) => (s.langs as any)[l];
       <p class="mut">{s.idxNote}</p>
     </div>
     <div class="chips" role="group" aria-label={s.idxTitle}>
-      {cats.map((c, i) => <button type="button" data-k={c.id} aria-pressed={i === 0 ? 'true' : 'false'}>{ko ? c.ko : c.en}</button>)}
+      {cats.map((c, i) => <button type="button" data-k={c.id} aria-pressed={i === 0 ? 'true' : 'false'}>{tr(c)}</button>)}
     </div>
     <div class="pgrid">
       {lights.map((p) => (
         <a class="pc r" href={u(p.id)} data-cat={p.category}>
-          <div class="pc-img" style={`--pbg:${p.bg}`}><img src={`/images/${p.image}`} alt={p.name[lang]} width={p.tall ? 1500 : 2000} height={p.tall ? 2000 : 1500} loading="lazy"></div>
+          <div class="pc-img" style={`--pbg:${p.bg}`}><img src={`/images/${p.image}`} alt={tr(p.name)} width={p.tall ? 1500 : 2000} height={p.tall ? 2000 : 1500} loading="lazy"></div>
           <div class="pc-tx">
             <b>{p.model}</b>{p.badge && <em>{p.badge}</em>}
-            <span>{p.tagline[lang]}</span>
+            <span>{tr(p.tagline)}</span>
           </div>
         </a>
       ))}
@@ -74,9 +75,9 @@ const L = (l: string) => (s.langs as any)[l];
     <div class="vgrid">
       {testimonials.map((q) => (
         <figure class="vq r">
-          <img src={`/images/t/${q.img}.jpg`} alt={ko ? q.byKo : q.byEn} width="480" height="480" loading="lazy">
-          <blockquote>{ko ? q.ko : q.en}</blockquote>
-          <figcaption><b>{ko ? q.byKo : q.byEn}</b><span>{ko ? q.orgKo : q.orgEn}</span></figcaption>
+          <img src={`/images/t/${q.img}.jpg`} alt={tr(q.byKo, q.byEn)} width="480" height="480" loading="lazy">
+          <blockquote>{tr(q)}</blockquote>
+          <figcaption><b>{tr(q.byKo, q.byEn)}</b><span>{tr(q.orgKo, q.orgEn)}</span></figcaption>
         </figure>
       ))}
     </div>
@@ -98,7 +99,7 @@ const L = (l: string) => (s.langs as any)[l];
       {[...new Set(history.map((h) => h.d.slice(0, 4)))].reverse().map((y) => (
         <li class="r">
           <b class="ty">{y}</b>
-          <ul>{history.filter((h) => h.d.startsWith(y)).map((h) => <li><span class="mono">{h.d.slice(5)}</span>{h[lang]}</li>)}</ul>
+          <ul>{history.filter((h) => h.d.startsWith(y)).map((h) => <li><span class="mono">{h.d.slice(5)}</span>{tr(h)}</li>)}</ul>
         </li>
       ))}
     </ol>
@@ -110,16 +111,16 @@ const L = (l: string) => (s.langs as any)[l];
       <div>
         <h3 class="lbl">{s.clientsKr}</h3>
         <div class="logos">
-          {clients.logos.map((n) => <img src={`/images/ci-${n}.png`} alt={n === 'tvchosun' ? 'TV조선' : n.toUpperCase()} loading="lazy">)}
+          {clients.logos.map((n) => <img src={`/images/ci-${n}.png`} alt={n === 'tvchosun' ? (ko ? 'TV조선' : 'TV CHOSUN') : n.toUpperCase()} loading="lazy">)}
         </div>
       </div>
       <div>
         <h3 class="lbl">{s.clientsIntl}</h3>
-        <ul class="cli">{clients.overseas.map((c) => <li><b>{c.name}</b><span>{ko ? c.ko : c.en}</span></li>)}</ul>
+        <ul class="cli">{clients.overseas.map((c) => <li><b>{c.name}</b><span>{tr(c)}</span></li>)}</ul>
       </div>
       <div>
         <h3 class="lbl">{s.clientsSectors}</h3>
-        <ul class="cls">{clients.sectors.map((x) => <li><b>{x[lang]}</b>{x.names.length > 0 && <span>{x.names.map((n) => n[lang]).join(', ')}</span>}</li>)}</ul>
+        <ul class="cls">{clients.sectors.map((x) => <li><b>{tr(x)}</b>{x.names.length > 0 && <span>{x.names.map((n) => tr(n)).join(listSep(lang))}</span>}</li>)}</ul>
       </div>
     </div>
   </div></section>
@@ -134,7 +135,7 @@ const L = (l: string) => (s.langs as any)[l];
             {dealers.filter((d) => d.region === r).map((d) => (
               <li>
                 <b>{d.name}</b>
-                <span class="mono">{ko ? d.ko : d.en}</span>
+                <span class="mono">{tr(d)}</span>
                 <span class="dc">
                   <a href={`https://${d.web}`} target="_blank" rel="noopener">{d.web}</a>
                   {d.tel && <a href={`tel:${d.tel.replace(/-/g, '')}`}>{d.tel}</a>}
@@ -152,12 +153,12 @@ const L = (l: string) => (s.langs as any)[l];
     <div class="shead"><h2>{s.locTitle}</h2><p class="mut">{s.locText}</p></div>
     <div class="locg">
       <dl class="sg one">
-        <div><dt>{s.locAddr}</dt><dd>{ko ? location.ko : location.en}</dd></div>
+        <div><dt>{s.locAddr}</dt><dd>{tr(location)}</dd></div>
         <div><dt>{s.locTel}</dt><dd><a href={`tel:${contact.phoneIntl.replace(/-/g, '')}`}>{ko ? contact.phone : contact.phoneIntl}</a></dd></div>
         <div><dt>{s.locMail}</dt><dd><a href={`mailto:${contact.email}`}>{contact.email}</a></dd></div>
         <div class="maps"><a class="btn ghost sm" href={location.google} target="_blank" rel="noopener">{s.mapGoogle}</a><a class="btn ghost sm" href={location.naver} target="_blank" rel="noopener">{s.mapNaver}</a></div>
       </dl>
-      <div class="map"><iframe src={location.mapEmbed} title={s.mapTitle} loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+      <div class="map"><iframe src={location.mapEmbed.replace('hl=ko', `hl=${mapLang}`)} title={s.mapTitle} loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
     </div>
   </div></section>
 
@@ -191,7 +192,7 @@ const L = (l: string) => (s.langs as any)[l];
         <dl class="sg one">
           <div><dt>{s.svcKr}</dt><dd><a href={`tel:${contact.phoneIntl.replace(/-/g, '')}`}>{ko ? contact.phone : contact.phoneIntl}</a></dd></div>
           <div><dt>{s.svcIntl}</dt><dd><a href={`mailto:${contact.email}`}>{contact.email}</a></dd></div>
-          <div><dt>{s.svcCenter}</dt><dd>{ko ? location.ko : location.en}</dd></div>
+          <div><dt>{s.svcCenter}</dt><dd>{tr(location)}</dd></div>
         </dl>
       </div>
       <div>
