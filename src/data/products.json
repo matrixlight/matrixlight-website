@@ -1283,12 +1283,6 @@
         "Male 3-pin XLR · 15A"
       ],
       [
-        "배터리",
-        "Battery",
-        "3핀 XLR 암 · 15A, DC 48V, 배터리 사용 시 출력 100%",
-        "Female 3-pin XLR · 15A, 48V DC, 100% output on battery"
-      ],
-      [
         "색온도",
         "Colour temperature",
         "2,800–10,000K 연속 가변",
@@ -1389,8 +1383,8 @@
       [
         "옵션",
         "Options",
-        "반도어(ML-ABD1·2·4), 레인커버(ML-ARC1·2·4), ML-PB48 48V 전원, ML-BP22A BP 배터리",
-        "Barn doors (ML-ABD1·2·4), Rain covers (ML-ARC1·2·4), ML-PB48 48V DC supply, ML-BP22A BP battery"
+        "반도어(ML-ABD1·2·4), 레인커버(ML-ARC1·2·4)",
+        "Barn doors (ML-ABD1·2·4), Rain covers (ML-ARC1·2·4)"
       ]
     ],
     "docs": [
