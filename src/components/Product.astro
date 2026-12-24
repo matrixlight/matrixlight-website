@@ -64,7 +64,7 @@ const related = all.filter((a) => a.category === 'accessory' && a.image && new R
       <h2 class="r">{p.steps[lang]}</h2>
       <div class="stg">
         <div class="stm" aria-hidden="true"><div class="stb">
-          {p.steps.items.map((f: any, i: number) => <img class={i === 0 ? 'on' : ''} data-i={i} src={img(f.img)} alt="" loading="lazy">)}
+          {p.steps.items.map((f: any, i: number) => <img class={i === 0 ? 'on' : ''} data-i={i} src={img(f.img)} alt="" loading="lazy" decoding="sync">)}
         </div></div>
         <ol class="stl">
           {p.steps.items.map((f: any, i: number) => (
