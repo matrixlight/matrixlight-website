@@ -1,6 +1,16 @@
-// 사이트 전체 문구. 한국어(ko)와 영어(en)를 나란히 둡니다.
-// Site-wide copy. Korean (ko) and English (en) side by side.
-export type Lang = 'ko' | 'en';
+// 사이트 전체 문구. 한국어(ko)와 영어(en)를 나란히 둡니다. 일본어(ja)와 중국어(zh)는 i18n.ts에 있습니다.
+// Site-wide copy. Korean (ko) and English (en) side by side; Japanese and Chinese live in i18n.ts.
+import { ui, dict } from './i18n';
+
+export type Lang = 'ko' | 'en' | 'ja' | 'zh';
+
+/** 언어 전환 버튼 순서. tag는 HTML lang / hreflang 값입니다. */
+export const languages: { id: Lang; label: string; name: string; tag: string }[] = [
+  { id: 'ko', label: 'KO', name: '한국어', tag: 'ko' },
+  { id: 'en', label: 'EN', name: 'English', tag: 'en' },
+  { id: 'ja', label: 'JP', name: '日本語', tag: 'ja' },
+  { id: 'zh', label: 'CN', name: '简体中文', tag: 'zh-Hans' },
+];
 
 export const contact = {
   phone: '010-7232-2888',
@@ -92,7 +102,7 @@ export const categories = [
   { id: 'top', ko: '카메라 탑', en: 'Camera-top' },
   { id: 'spot', ko: '스팟·선건', en: 'Spot & sun gun' },
   { id: 'studio', ko: '스튜디오', en: 'Studio' },
-  { id: 'power', ko: '전원', en: 'Power' },
+  { id: 'power', ko: '전원', en: 'Power', ja: '電源', zh: '电源' }, // 사양의 'Power'(소비 전력)와 뜻이 달라 직접 적습니다.
   { id: 'accessory', ko: '액세서리', en: 'Accessories' },
 ];
 
@@ -114,7 +124,7 @@ export const accGroups = [
   { id: 'carry', ko: '케이스·스탠드', en: 'Cases & stands' },
 ];
 
-export const t = {
+const copy = {
   ko: {
     metaTitle: '매트릭스라이트 | 방송용 LED 조명',
     metaDesc: '2008년부터 방송 촬영기자를 위한 LED 조명을 설계하고 만드는 국내 제조사. ENG 카메라 조명, 스튜디오 조명, 생중계 전원.',
@@ -309,4 +319,42 @@ export const t = {
   },
 };
 
-export const base = (lang: Lang) => (lang === 'ko' ? '/' : '/en/');
+export const t = { ...copy, ...ui };
+
+export const base = (lang: Lang) => (lang === 'ko' ? '/' : `/${lang}/`);
+
+/** 목록을 이을 때 쓰는 구분 기호 */
+export const listSep = (lang: Lang) => (lang === 'ko' || lang === 'en' ? ', ' : '、');
+
+function translate(lang: 'ja' | 'zh', ko: string, en: string): string {
+  if (ko === en) return en; // 모델명, 수치처럼 두 언어가 같은 값
+  return en.split('\n').map((line, i) => {
+    if (line === ko.split('\n')[i]) return line;
+    const hit = dict[line];
+    if (!hit) throw new Error(`src/data/i18n.ts에 번역이 없습니다: "${line}"`);
+    return hit[lang === 'ja' ? 0 : 1];
+  }).join('\n');
+}
+
+type Pair = { ko: any; en: any };
+
+/** tr(객체) 또는 tr(한국어, 영어)로 현재 언어의 문구를 돌려줍니다. */
+export function translator(lang: Lang) {
+  return (a: Pair | string, b?: string): any => {
+    const o: any = typeof a === 'string' ? { ko: a, en: b } : a;
+    if (o[lang] !== undefined) return o[lang];
+    const l = lang as 'ja' | 'zh';
+    return Array.isArray(o.en) ? o.en.map((en: string, i: number) => translate(l, o.ko[i], en)) : translate(l, o.ko, o.en);
+  };
+}
+
+/** 키트 구성품 문자열을 항목별로 나눕니다. ja/zh는 모델명을 남기고 이름만 번역합니다. */
+export function kitItems(lang: Lang, ko: string, en: string): string[] {
+  if (lang === 'ko') return ko.split(', ');
+  const items = en.split(', ');
+  if (lang === 'en') return items;
+  return items.map((item) => {
+    const [, model = '', name] = item.match(/^(ML-\S+ )?(.+)$/)!;
+    return /[A-Za-z]/.test(name) && !/^ML-\S+$/.test(name) ? model + translate(lang, '', name) : item;
+  });
+}

@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import products from '../data/products.json';
-import { t, base, assetBase, contact, type Lang } from '../data/site';
+import { t, base, assetBase, contact, translator, kitItems, type Lang } from '../data/site';
 
 interface Props { lang: Lang; id: string }
 const { lang, id } = Astro.props;
@@ -10,7 +10,8 @@ const p: any = all.find((x) => x.id === id)!;
 const s = t[lang];
 const b = base(lang);
 const ko = lang === 'ko';
-const altPath = ko ? `/en/products/${p.id}/` : `/products/${p.id}/`;
+const tr = translator(lang);
+const stop = ko || lang === 'en' ? '.' : ''; // 일본어·중국어 한 줄 소개에는 마침표를 붙이지 않습니다.
 const img = (f: string) => (f.startsWith('../') ? `/images/${f.slice(3)}` : `/images/f/${f}`);
 const others = all.filter((x) => x.id !== p.id && x.category !== 'accessory');
 const shots: string[] = p.galleryNoHero ? p.gallery : [p.image, ...(p.gallery ?? [])];
@@ -19,7 +20,7 @@ const L = (l: string) => (s.langs as any)[l];
 const kitText = p.kits.map((k: string[]) => k[3]).join(' ');
 const related = all.filter((a) => a.category === 'accessory' && a.image && new RegExp(a.model.replace('/', '\\/') + '(?![0-9A-Z])').test(kitText));
 ---
-<Base lang={lang} altPath={altPath} title={`${p.name[lang]} | Matrix Light`} description={p.summary[lang]} ogImage={`/images/${p.image}`}>
+<Base lang={lang} title={`${tr(p.name)} | Matrix Light`} description={tr(p.summary)} ogImage={`/images/${p.image}`}>
   <nav class="lnav" aria-label={p.model}><div class="w">
     <b>{p.model}</b>
     <div>
@@ -31,16 +32,16 @@ const related = all.filter((a) => a.category === 'accessory' && a.image && new R
   </div></nav>
 
   <section class="phead" id="top"><div class="w">
-    <p class="lbl">{p.badge && <><span class="dot"></span>{p.badge} · </>}{p.name[lang]}</p>
+    <p class="lbl">{p.badge && <><span class="dot"></span>{p.badge} · </>}{tr(p.name)}</p>
     <h1>{p.model}</h1>
-    <p class="tag">{p.tagline[lang]}.</p>
+    <p class="tag">{tr(p.tagline)}{stop}</p>
   </div></section>
 
   <section class="gal" style={`--pbg:${p.bg}`} aria-roledescription="carousel" aria-label={`${p.model} ${s.gallery}`}>
     <div class="gtrack" tabindex="0">
       {shots.map((f, i) => (
         <figure class="gs" aria-label={`${i + 1} ${s.of} ${shots.length}`}>
-          <img src={`/images/${f}`} alt={i === 0 ? p.name[lang] : `${p.model} ${i + 1}`} loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : undefined}>
+          <img src={`/images/${f}`} alt={i === 0 ? tr(p.name) : `${p.model} ${i + 1}`} loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : undefined}>
         </figure>
       ))}
     </div>
@@ -53,15 +54,15 @@ const related = all.filter((a) => a.category === 'accessory' && a.image && new R
   </section>
 
   <section class="intro"><div class="w">
-    <p class="big r">{p.summary[lang]}</p>
+    <p class="big r">{tr(p.summary)}</p>
     <dl class="keys">
-      {p.keys.map((k: string[]) => <div class="r"><dd>{k[0]}</dd><dt>{(ko ? k[1] : k[2]) || ' '}</dt></div>)}
+      {p.keys.map((k: string[]) => <div class="r"><dd>{k[0]}</dd><dt>{tr(k[1], k[2]) || ' '}</dt></div>)}
     </dl>
   </div></section>
 
   {p.steps && (
     <section class="steps"><div class="w">
-      <h2 class="r">{p.steps[lang]}</h2>
+      <h2 class="r">{tr(p.steps)}</h2>
       <div class="stg">
         <div class="stm" aria-hidden="true"><div class="stb">
           {p.steps.items.map((f: any, i: number) => <img class={i === 0 ? 'on' : ''} data-i={i} src={img(f.img)} alt="" loading="lazy" decoding="sync">)}
@@ -69,10 +70,10 @@ const related = all.filter((a) => a.category === 'accessory' && a.image && new R
         <ol class="stl">
           {p.steps.items.map((f: any, i: number) => (
             <li data-i={i}>
-              <img class="stmob" src={img(f.img)} alt={f[lang][0]} loading="lazy">
+              <img class="stmob" src={img(f.img)} alt={tr(f)[0]} loading="lazy">
               <span class="mono">{String(i + 1).padStart(2, '0')}</span>
-              <h3>{f[lang][0]}</h3>
-              <p>{f[lang][1]}</p>
+              <h3>{tr(f)[0]}</h3>
+              <p>{tr(f)[1]}</p>
             </li>
           ))}
         </ol>
@@ -82,36 +83,36 @@ const related = all.filter((a) => a.category === 'accessory' && a.image && new R
 
   {p.levels && (
     <section class="sec lv" id="ai-levels"><div class="w">
-      <div class="shead"><h2>{p.levels.title[lang]}</h2><p class="mut">{p.levels.note[lang]}</p></div>
+      <div class="shead"><h2>{tr(p.levels.title)}</h2><p class="mut">{tr(p.levels.note)}</p></div>
       <div class="lvg">
         {p.levels.items.map((l: any) => (
           <article class="r">
             <h3>{l.n}</h3>
-            <p>{l[lang]}</p>
+            <p>{tr(l)}</p>
             <dl>
-              <div><dt>{p.levels.cols[lang][0]}</dt><dd>{l.cct}%</dd><span class="mtr" aria-hidden="true"><i style={`width:${l.cct}%`}></i></span></div>
-              <div><dt>{p.levels.cols[lang][1]}</dt><dd>{l.lux}</dd></div>
+              <div><dt>{tr(p.levels.cols)[0]}</dt><dd>{l.cct}%</dd><span class="mtr" aria-hidden="true"><i style={`width:${l.cct}%`}></i></span></div>
+              <div><dt>{tr(p.levels.cols)[1]}</dt><dd>{l.lux}</dd></div>
             </dl>
           </article>
         ))}
       </div>
-      <p class="mut lvf">{p.levels.foot[lang]}</p>
+      <p class="mut lvf">{tr(p.levels.foot)}</p>
     </div></section>
   )}
 
   {p.features.map((f: any, i: number) => (
     <section class={`feat ${f.tone === 'dark' ? 'dark' : ''} ${i % 2 ? 'alt' : ''}`}><div class="w">
-      <div class="ft r"><span class="mono">{String(i + 1).padStart(2, '0')}</span><h2>{f[lang][0]}</h2><p>{f[lang][1]}</p></div>
-      <figure class={`fi r ${f.full ? 'full' : ''}`}><img src={img(f.img)} alt={f[lang][0]} loading="lazy"></figure>
+      <div class="ft r"><span class="mono">{String(i + 1).padStart(2, '0')}</span><h2>{tr(f)[0]}</h2><p>{tr(f)[1]}</p></div>
+      <figure class={`fi r ${f.full ? 'full' : ''}`}><img src={img(f.img)} alt={tr(f)[0]} loading="lazy"></figure>
     </div></section>
   ))}
 
   {p.screens && (
     <section class="sec" id="touch-panel"><div class="w">
-      <div class="shead"><h2>{p.screens.title[lang]}</h2></div>
+      <div class="shead"><h2>{tr(p.screens.title)}</h2></div>
       <div class="scg">
         {p.screens.items.map((c: any) => (
-          <figure class="r"><img src={`/images/ui/${c.img}`} alt={c[lang][0]} width="800" height="480" loading="lazy"><figcaption><b>{c[lang][0]}</b><span>{c[lang][1]}</span></figcaption></figure>
+          <figure class="r"><img src={`/images/ui/${c.img}`} alt={tr(c)[0]} width="800" height="480" loading="lazy"><figcaption><b>{tr(c)[0]}</b><span>{tr(c)[1]}</span></figcaption></figure>
         ))}
       </div>
     </div></section>
@@ -122,17 +123,17 @@ const related = all.filter((a) => a.category === 'accessory' && a.image && new R
     <div class="spg">
       <div class="hl">
         <h3 class="lbl">{s.highlights}</h3>
-        <ul>{p.keys.map((k: string[]) => <li><b>{k[0]}</b> {(ko ? k[1] : k[2])}</li>)}</ul>
+        <ul>{p.keys.map((k: string[]) => <li><b>{k[0]}</b> {tr(k[1], k[2])}</li>)}</ul>
       </div>
       <dl class="sg">
-        {p.specs.map((r: string[]) => <div><dt>{ko ? r[0] : r[1]}</dt><dd>{ko ? r[2] : r[3]}</dd></div>)}
+        {p.specs.map((r: string[]) => <div><dt>{tr(r[0], r[1])}</dt><dd>{tr(r[2], r[3])}</dd></div>)}
       </dl>
     </div>
     {p.psu && (
       <div class="spg psu">
-        <div class="hl"><h3 class="lbl">{p.psu.title[lang]}</h3></div>
+        <div class="hl"><h3 class="lbl">{tr(p.psu.title)}</h3></div>
         <dl class="sg">
-          {p.psu.specs.map((r: string[]) => <div><dt>{ko ? r[0] : r[1]}</dt><dd>{ko ? r[2] : r[3]}</dd></div>)}
+          {p.psu.specs.map((r: string[]) => <div><dt>{tr(r[0], r[1])}</dt><dd>{tr(r[2], r[3])}</dd></div>)}
         </dl>
       </div>
     )}
@@ -151,7 +152,7 @@ const related = all.filter((a) => a.category === 'accessory' && a.image && new R
             <tbody>
               {g.rows.map((row: any) => (
                 <tr>
-                  <th scope="row">{row[lang]}</th>
+                  <th scope="row">{tr(row)}</th>
                   {row.lux.map((cell: number[], i: number) => cell.map((v: number, j: number) => (
                     <td colspan={cell.length === 1 ? 2 : undefined}><b>{v.toLocaleString('en-US')}</b><small>{row.fc[i][j]} fc</small></td>
                   )))}
@@ -181,10 +182,10 @@ const related = all.filter((a) => a.category === 'accessory' && a.image && new R
       <div class="kl">
         {p.kits.map((k: string[]) => (
           <article class={`kit r${k[4] ? '' : ' noimg'}`}>
-            {k[4] && <img src={`/images/${k[4]}`} alt={ko ? k[0] : k[1]} loading="lazy">}
+            {k[4] && <img src={`/images/${k[4]}`} alt={tr(k[0], k[1])} loading="lazy">}
             <div>
-              <h3>{ko ? k[0] : k[1]}</h3>
-              <ol>{(ko ? k[2] : k[3]).split(', ').map((c: string) => <li>{c}</li>)}</ol>
+              <h3>{tr(k[0], k[1])}</h3>
+              <ol>{kitItems(lang, k[2], k[3]).map((c: string) => <li>{c}</li>)}</ol>
             </div>
           </article>
         ))}
@@ -195,7 +196,7 @@ const related = all.filter((a) => a.category === 'accessory' && a.image && new R
             {related.map((a) => (
               <a class="ac" href={`${b}accessories/#${a.id}`}>
                 <img src={`/images/${a.image}`} alt="" loading="lazy">
-                <b>{a.model}</b><span>{a.name[lang]}</span>
+                <b>{a.model}</b><span>{tr(a.name)}</span>
               </a>
             ))}
           </div>
@@ -230,8 +231,8 @@ const related = all.filter((a) => a.category === 'accessory' && a.image && new R
     <div class="rail">
       {others.map((o) => (
         <a class="pc" href={`${b}products/${o.id}/`}>
-          <div class="pc-img" style={`--pbg:${o.bg}`}><img src={`/images/${o.image}`} alt={o.name[lang]} loading="lazy"></div>
-          <div class="pc-tx"><b>{o.model}</b><span>{o.tagline[lang]}</span></div>
+          <div class="pc-img" style={`--pbg:${o.bg}`}><img src={`/images/${o.image}`} alt={tr(o.name)} loading="lazy"></div>
+          <div class="pc-tx"><b>{o.model}</b><span>{tr(o.tagline)}</span></div>
         </a>
       ))}
     </div>
