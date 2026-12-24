@@ -58,7 +58,7 @@ nav.menu a{text-decoration:none;color:#333}
 nav.menu a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
 .tools{margin-left:auto;display:flex;align-items:center;gap:14px}
 .lang{display:flex;font-family:var(--mono);font-size:12px;border:1px solid var(--line);border-radius:999px;overflow:hidden}
-.lang a{padding:4px 9px;text-decoration:none;color:var(--mut)}
+.lang a{white-space:nowrap;padding:4px 9px;text-decoration:none;color:var(--mut)}
 .lang a[aria-current]{background:var(--ink);color:#fff}
 .cta{font-size:14px;font-weight:600;text-decoration:none}
 .menu-m{display:none;position:relative}
@@ -70,6 +70,7 @@ nav.menu a:hover{color:var(--ink);text-decoration:underline;text-underline-offse
 .menu-m nav{position:fixed;left:0;right:0;top:68px;bottom:0;background:#fff;display:flex;flex-direction:column;padding:16px var(--pad);overflow:auto}
 .menu-m nav a{font-size:26px;font-weight:600;letter-spacing:-.03em;text-decoration:none;padding:12px 0;border-bottom:1px solid var(--line)}
 @media (max-width:900px){nav.menu,.cta{display:none}.menu-m{display:block}.bar{gap:16px}}
+@media (max-width:360px){.lang a{padding-inline:6px}.tools{gap:4px}}
 
 /* home hero */
 .hhero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-areas:"tx img" "keys img";background:var(--pbg);min-height:min(88vh,900px)}
