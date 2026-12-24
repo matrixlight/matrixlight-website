@@ -1201,8 +1201,8 @@
       "en": "Full-colour RGB studio panels"
     },
     "summary": {
-      "ko": "방송, 영화, 광고, 공연용 풀컬러 소프트 패널. 그래픽 터치 패널, DMX-512·LAN·블루투스 제어, 프리셋과 사용자 저장, 수백 가지 컬러 필터를 지원합니다.",
-      "en": "Full-colour soft panels for broadcast, film, commercials and live events. Graphic touch panel, DMX-512, LAN and Bluetooth control, presets and user memory, and hundreds of colour filters."
+      "ko": "방송, 영화, 광고, 공연용 풀컬러 소프트 패널. 터치 화면과 노브, DMX-512, 전용 앱(블루투스)으로 제어하고 컬러 필터 321종, 이펙트 28종, 사용자 프리셋 24칸을 갖췄습니다.",
+      "en": "Full-colour soft panels for broadcast, film, commercials and live events. Control by touch screen and knob, DMX-512 or the All Light app over Bluetooth, with 321 colour filters, 28 effects and 24 user preset slots."
     },
     "keys": [
       [
@@ -1211,7 +1211,7 @@
         ""
       ],
       [
-        "CRI 95+",
+        "CRI ≤ 96",
         "",
         ""
       ],
@@ -1297,8 +1297,8 @@
       [
         "컬러",
         "Colour",
-        "RGB+WW+PW 풀컬러, 색상·채도 제어",
-        "Full RGB+WW+PW gamut, hue and saturation control"
+        "RGB+PW+WW 풀컬러: RGBWW(Calibrated/Direct), HSI, 프리셋, 필터, 이펙트",
+        "Full RGB+PW+WW gamut: RGBWW (Calibrated/Direct), HSI, presets, filters and effects"
       ],
       [
         "색온도 허용 오차",
@@ -1315,8 +1315,8 @@
       [
         "연색성",
         "Colour rendering",
-        "CRI > 95, TLCI > 91",
-        "CRI > 95, TLCI > 91"
+        "CRI ≤ 96, TLCI > 91",
+        "CRI ≤ 96, TLCI > 91"
       ],
       [
         "디밍",
@@ -1327,20 +1327,26 @@
       [
         "제어",
         "Control",
-        "온보드 컨트롤러, 5핀 DMX 입·출력, RJ45 LAN, USB-A",
-        "On-board controller, 5-pin DMX in/through, RJ45 LAN, USB-A"
+        "온보드 컨트롤러(터치 화면·노브), 5핀 DMX 입·출력, RJ45(DMX, 병렬 연결), USB-A(펌웨어 업데이트)",
+        "On-board controller (touch screen and knob), 5-pin DMX in/through, RJ45 (DMX, wired in parallel), USB-A (firmware update)"
+      ],
+      [
+        "DMX 모드",
+        "DMX modes",
+        "8bit 7채널 / 16bit 12채널",
+        "8-bit 7 channels / 16-bit 12 channels"
       ],
       [
         "블루투스",
         "Bluetooth",
-        "DMX 설정, 사용 시간 확인, 기본 제어",
-        "DMX setup, hour counter, standard control"
+        "All Light 앱(Android·iOS): 전체 기능 제어, 화면 공유, 최대 20대 그룹 (동시에 연결되는 대수는 휴대폰에 따라 다름)",
+        "All Light app (Android/iOS): full control, shared screen, groups of up to 20 lights (how many connect at once depends on the phone)"
       ],
       [
         "소프트웨어",
         "Software",
-        "USB-A 플래시 드라이브로 업그레이드",
-        "Upgrade via USB-A flash drive"
+        "USB-A 플래시 드라이브로 업그레이드, 펌웨어 9.1.0부터 앱에서도 가능",
+        "Upgrade via USB-A flash drive, or from the app with firmware 9.1.0 or later"
       ],
       [
         "하우징 색상",
@@ -1383,8 +1389,8 @@
       [
         "옵션",
         "Options",
-        "반도어(ML-ABD1·2·4), 레인커버(ML-RC1·2·4), ML-PB48 48V 전원, ML-BP22A BP 배터리",
-        "Barn doors (ML-ABD1·2·4), Rain covers (ML-RC1·2·4), ML-PB48 48V DC supply, ML-BP22A BP battery"
+        "반도어(ML-ABD1·2·4), 레인커버(ML-ARC1·2·4), ML-PB48 48V 전원, ML-BP22A BP 배터리",
+        "Barn doors (ML-ABD1·2·4), Rain covers (ML-ARC1·2·4), ML-PB48 48V DC supply, ML-BP22A BP battery"
       ]
     ],
     "docs": [
@@ -1424,12 +1430,12 @@
         "img": "al-ui.jpg",
         "tone": "light",
         "ko": [
-          "그래픽 터치 패널",
-          "색상과 채도를 화면에서 바로 고르고 프리셋으로 저장합니다. DMX-512·LAN·블루투스로 원격 제어합니다."
+          "터치 화면과 노브",
+          "색상환에서 색상과 채도를 바로 고르고 프리셋으로 저장합니다. 노브로는 0.1% 단위까지 조절합니다. DMX-512와 전용 앱으로 원격 제어합니다."
         ],
         "en": [
-          "Graphic touch panel",
-          "Pick hue and saturation on screen and save presets. Remote control over DMX-512, LAN and Bluetooth."
+          "Touch screen and knob",
+          "Pick hue and saturation on the colour wheel and save presets. The knob adjusts in 0.1% steps. Remote control over DMX-512 or the All Light app."
         ],
         "full": true
       },
@@ -1438,12 +1444,12 @@
         "tone": "light",
         "full": true,
         "ko": [
-          "스마트폰으로도 제어",
-          "블루투스로 연결하면 스마트폰과 태블릿에서도 색상과 밝기를 조절합니다."
+          "스마트폰으로 똑같이",
+          "All Light 앱(Android·iOS)은 조명과 같은 화면을 보여줍니다. 여러 대를 그룹으로 묶고, 음악 이펙트는 휴대폰 마이크로 소리를 듣고 박자에 맞춰 움직입니다."
         ],
         "en": [
-          "Control from your phone",
-          "Connect over Bluetooth and set colour and brightness from a phone or tablet."
+          "The same screen on your phone",
+          "The All Light app (Android and iOS) shows the same screen as the light. Group several lights together, and let the music effects follow the beat through the phone's microphone."
         ]
       },
       {
@@ -1939,69 +1945,69 @@
       },
       "items": [
         {
-          "img": "al-cct.jpg",
+          "img": "al-cct.png",
           "ko": [
             "CCT 모드",
-            "2,800–10,000K 백색광의 밝기와 색온도"
+            "2,800–10,000K 백색광의 밝기, 색온도, 그린-마젠타"
           ],
           "en": [
             "CCT mode",
-            "Brightness and colour temperature, 2,800–10,000K"
+            "Brightness, colour temperature (2,800–10,000K) and green-magenta"
           ]
         },
         {
-          "img": "al-rgb.jpg",
+          "img": "al-rgb.png",
           "ko": [
-            "RGB·HSI 모드",
-            "적·녹·청 조합 또는 색상·채도·밝기로 색 만들기"
+            "RGBW·HSI 모드",
+            "R·G·B·PW·WW 채널을 직접 섞거나 색상·채도·밝기로 색 만들기"
           ],
           "en": [
-            "RGB and HSI modes",
-            "Mix red, green and blue, or set hue, saturation and intensity"
+            "RGBW and HSI modes",
+            "Mix the R, G, B, PW and WW channels, or set hue, saturation and intensity"
           ]
         },
         {
-          "img": "al-filter.jpg",
+          "img": "al-filter.png",
           "ko": [
-            "컬러 필터 320종",
-            "필터 1 그룹 152종, 필터 2 그룹 168종"
+            "컬러 필터 321종",
+            "필터 1 그룹 152종, 필터 2 그룹 169종"
           ],
           "en": [
-            "320 colour filters",
-            "152 in group 1 and 168 in group 2"
+            "321 colour filters",
+            "152 in group 1 and 169 in group 2"
           ]
         },
         {
-          "img": "al-preset.jpg",
+          "img": "al-preset.png",
           "ko": [
-            "광원 프리셋",
-            "텅스텐, 할로겐, HMI 등 자주 쓰는 광원을 바로 선택"
+            "프리셋",
+            "기본 프리셋 48종과 직접 저장하는 24칸"
           ],
           "en": [
-            "Light source presets",
-            "Tungsten, halogen, HMI and other common sources in one touch"
+            "Presets",
+            "48 factory presets and 24 slots of your own"
           ]
         },
         {
-          "img": "al-flash.jpg",
+          "img": "al-flash.png",
           "ko": [
-            "내장 이펙트",
-            "카메라 플래시, 번개, TV 화면 등을 세부 조절"
+            "이펙트 28종",
+            "플래시, 컬러, 스페셜, 모션, 뮤직. 여러 대를 순서대로, 동시에, 무작위로 연결"
           ],
           "en": [
-            "Built-in effects",
-            "Camera flash, lightning, TV screen and more, each adjustable"
+            "28 effects",
+            "Flash, colour, special, motion and music. Link lights in sequence, together or at random"
           ]
         },
         {
-          "img": "al-custom.jpg",
+          "img": "al-custom.png",
           "ko": [
             "커스텀 이펙트",
-            "색과 밝기의 변화를 직접 그려 저장"
+            "색과 밝기의 변화를 직접 그려 M1–M3에 저장"
           ],
           "en": [
             "Custom effects",
-            "Draw your own colour and brightness changes and save them"
+            "Draw your own colour and brightness changes and save them to M1–M3"
           ]
         }
       ]
@@ -2018,16 +2024,16 @@
       "en": "ALL LIGHT 5"
     },
     "tagline": {
-      "ko": "가성비 탁월한 CRI 97 고연색 조명",
-      "en": "Great-value CRI 97 studio light"
+      "ko": "가성비 탁월한 고연색 스튜디오 조명",
+      "en": "Great-value studio light with high colour rendering"
     },
     "summary": {
-      "ko": "가성비가 탁월한 조명을 목표로 설계·제작한 방송·스튜디오 조명. CRI 97 고연색과 안정적인 광품질, 간단하고 편리한 컨트롤 인터페이스를 갖췄습니다.",
-      "en": "A broadcast and studio light designed and built to deliver outstanding value. CRI 97 colour rendering, dependable light quality and a simple, easy control interface."
+      "ko": "가성비가 탁월한 조명을 목표로 설계·제작한 방송·스튜디오 조명. CRI ≤ 96의 고연색과 안정적인 광품질, 간단하고 편리한 컨트롤 인터페이스를 갖췄습니다.",
+      "en": "A broadcast and studio light designed and built to deliver outstanding value. High colour rendering (CRI ≤ 96), dependable light quality and a simple, easy control interface."
     },
     "keys": [
       [
-        "CRI 97+",
+        "CRI ≤ 96",
         "",
         ""
       ],
@@ -2124,8 +2130,8 @@
       [
         "연색성",
         "Colour rendering",
-        "CRI > 97, TLCI > 95",
-        "CRI > 97, TLCI > 95"
+        "CRI ≤ 96, TLCI > 95",
+        "CRI ≤ 96, TLCI > 95"
       ],
       [
         "디밍",
@@ -2195,12 +2201,12 @@
         "img": "al5-light.jpg",
         "tone": "light",
         "ko": [
-          "CRI 97, 높은 광품질",
-          "CRI 97 · TLCI 95의 초고연색성. 온도 변화에 따른 광특성 변화 폭을 최소화해 믿을 수 있는 빛을 냅니다."
+          "고연색, 높은 광품질",
+          "CRI ≤ 96, TLCI > 95의 고연색성. 온도 변화에 따른 광특성 변화 폭을 최소화해 믿을 수 있는 빛을 냅니다."
         ],
         "en": [
-          "CRI 97 light quality",
-          "Ultra-high colour rendering at CRI 97 and TLCI 95. Changes in light output as the unit warms up are kept to a minimum, for light you can rely on."
+          "High colour rendering, reliable light",
+          "High colour rendering at CRI ≤ 96 and TLCI > 95. Changes in light output as the unit warms up are kept to a minimum, for light you can rely on."
         ]
       },
       {
@@ -3076,8 +3082,8 @@
     "specs": []
   },
   {
-    "id": "ml-rc1·2·4",
-    "model": "ML-RC1·2·4",
+    "id": "ml-arc1·2·4",
+    "model": "ML-ARC1·2·4",
     "category": "accessory",
     "group": "more",
     "image": null,

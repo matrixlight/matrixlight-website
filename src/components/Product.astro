@@ -111,7 +111,7 @@ const related = all.filter((a) => a.category === 'accessory' && a.image && new R
       <div class="shead"><h2>{p.screens.title[lang]}</h2></div>
       <div class="scg">
         {p.screens.items.map((c: any) => (
-          <figure class="r"><img src={`/images/ui/${c.img}`} alt={c[lang][0]} width="1280" height="800" loading="lazy"><figcaption><b>{c[lang][0]}</b><span>{c[lang][1]}</span></figcaption></figure>
+          <figure class="r"><img src={`/images/ui/${c.img}`} alt={c[lang][0]} width="800" height="480" loading="lazy"><figcaption><b>{c[lang][0]}</b><span>{c[lang][1]}</span></figcaption></figure>
         ))}
       </div>
     </div></section>
