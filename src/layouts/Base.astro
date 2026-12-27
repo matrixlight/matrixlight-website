@@ -4,20 +4,26 @@ import '@fontsource/ibm-plex-mono/latin-400.css';
 import '@fontsource/ibm-plex-mono/latin-500.css';
 import '@fontsource/ibm-plex-mono/latin-600.css';
 import '../styles/global.css';
-import { t, base, contact, type Lang } from '../data/site';
+import { t, base, contact, languages, type Lang } from '../data/site';
 
 interface Props {
   lang: Lang;
   title?: string;
   description?: string;
-  altPath: string; // 같은 페이지의 다른 언어 주소
   ogImage?: string;
 }
-const { lang, title, description, altPath, ogImage } = Astro.props;
+const { lang, title, description, ogImage } = Astro.props;
 const s = t[lang];
 const b = base(lang);
-const koPath = lang === 'ko' ? Astro.url.pathname : altPath;
-const enPath = lang === 'en' ? Astro.url.pathname : altPath;
+// 같은 페이지의 언어별 주소
+const page = Astro.url.pathname.slice(b.length);
+const alts = languages.map((l) => ({ ...l, path: base(l.id) + page }));
+const aria = {
+  ko: { skip: '본문으로', nav: '주 메뉴' },
+  en: { skip: 'Skip to content', nav: 'Main' },
+  ja: { skip: '本文へ', nav: 'メインメニュー' },
+  zh: { skip: '跳至正文', nav: '主菜单' },
+}[lang];
 const links = [
   [`${b}#products`, s.nav.products],
   [`${b}accessories/`, s.nav.acc],
@@ -27,15 +33,14 @@ const links = [
 ];
 ---
 <!DOCTYPE html>
-<html lang={lang}>
+<html lang={languages.find((l) => l.id === lang)!.tag}>
 <head>
   <meta charset="utf-8">
   <script is:inline>document.documentElement.classList.add('js')</script>
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>{title ?? s.metaTitle}</title>
   <meta name="description" content={description ?? s.metaDesc}>
-  <link rel="alternate" hreflang="ko" href={new URL(koPath, Astro.site)}>
-  <link rel="alternate" hreflang="en" href={new URL(enPath, Astro.site)}>
+  {alts.map((l) => <link rel="alternate" hreflang={l.tag} href={new URL(l.path, Astro.site)}>)}
   <link rel="icon" type="image/png" href="/favicon.png">
   <meta property="og:title" content={title ?? s.metaTitle}>
   <meta property="og:description" content={description ?? s.metaDesc}>
@@ -43,15 +48,15 @@ const links = [
   <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)}>
 </head>
 <body>
-<a class="skip" href="#main">{lang === 'ko' ? '본문으로' : 'Skip to content'}</a>
+<a class="skip" href="#main">{aria.skip}</a>
 <header class="top"><div class="bar">
   <a class="logo" href={b} aria-label="Matrix Light"><img src="/images/logo-dark.png" alt="Matrix Light" width="1101" height="323"></a>
-  <nav class="menu" aria-label={lang === 'ko' ? '주 메뉴' : 'Main'}>
+  <nav class="menu" aria-label={aria.nav}>
     {links.map(([h, l]) => <a href={h}>{l}</a>)}
   </nav>
   <div class="tools">
     <div class="lang" role="group" aria-label="Language">
-      <a href={koPath} aria-current={lang === 'ko' ? 'true' : undefined} lang="ko">KO</a><a href={enPath} aria-current={lang === 'en' ? 'true' : undefined} lang="en">EN</a>
+      {alts.map((l) => <a href={l.path} aria-current={l.id === lang ? 'true' : undefined} aria-label={l.name} title={l.name} lang={l.tag} hreflang={l.tag}>{l.label}</a>)}
     </div>
     <a class="cta" href={`${b}#contact`}>{s.nav.contact}</a>
     <details class="menu-m"><summary aria-label="Menu"><span></span><span></span></summary><nav>

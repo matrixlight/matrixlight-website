@@ -8,6 +8,7 @@ Astro로 만든 정적 사이트입니다. `main` 브랜치에 올라가면 Clou
 |---|---|
 | 제품 사양, 구성품, 소개 문구, 액세서리 | `src/data/products.json` (액세서리는 `"category": "accessory"`) |
 | 홈 화면 문구(한/영), 추천사, 연락처 | `src/data/site.ts` |
+| 일본어·중국어(간체) 번역 전체 | `src/data/i18n.ts` (영어 원문이 키. 빠진 번역이 있으면 빌드가 멈추고 알려 줍니다) |
 | 사진 | `public/images/` (제품 갤러리 `g/`, 키트 `k/`, 액세서리 `a/`, 후기 `t/`) |
 | 사용자 매뉴얼 PDF (한/영/일) | `public/manuals/` |
 | 브로슈어 PDF | `public/brochures/` |
@@ -20,7 +21,9 @@ Astro로 만든 정적 사이트입니다. `main` 브랜치에 올라가면 Clou
 
 - 한국어: `/`, 제품 `/products/ml-x/`
 - 영어: `/en/`, 제품 `/en/products/ml-x/`
-- 액세서리: `/accessories/`, `/en/accessories/`
+- 일본어: `/ja/`, 제품 `/ja/products/ml-x/`
+- 중국어(간체): `/zh/`, 제품 `/zh/products/ml-x/`
+- 액세서리: `/accessories/`, `/en/accessories/`, `/ja/accessories/`, `/zh/accessories/`
 
 ## 로컬에서 보기
 
