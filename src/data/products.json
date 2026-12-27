@@ -781,8 +781,8 @@
       "en": "IP68 waterproof high-CRI spot"
     },
     "summary": {
-      "ko": "3m에서 최대 880 lux(BOOST 모드)를 내는 휴대용 스팟. IP68 방수 램프헤드와 CRI ≤ 96의 연색성, 2,500–6,500K 색온도 조절, DMX-512 제어를 갖췄습니다.",
-      "en": "A portable spot delivering up to 880 lux at 3 m in BOOST mode, with an IP68 waterproof lamp head, CRI ≤ 96, 2,500–6,500K adjustable colour temperature and DMX-512 control."
+      "ko": "3m에서 최대 880 lux(BOOST 모드)를 내는 휴대용 스팟. IP68 방수 램프헤드와 전용 방수 가방, CRI ≤ 96의 연색성, 2,500–6,500K 색온도 조절, DMX-512 제어를 갖췄습니다.",
+      "en": "A portable spot delivering up to 880 lux at 3 m in BOOST mode, with an IP68 waterproof lamp head and bag, CRI ≤ 96, 2,500–6,500K adjustable colour temperature and DMX-512 control."
     },
     "keys": [
       [
@@ -921,9 +921,9 @@
       [
         "기본 구성",
         "In the box",
-        "ML-SL5 램프헤드, ML-HG1 핸드 그립, ML-PSU5 파워유닛",
-        "ML-SL5 lamp head, ML-HG1 hand grip, ML-PSU5 power unit",
-        "products/ml-sl5.jpg"
+        "ML-SL5 램프헤드, ML-HG1 핸드 그립, ML-PSU5 파워유닛, ML-WPB1 방수 가방",
+        "ML-SL5 lamp head, ML-HG1 hand grip, ML-PSU5 power unit, ML-WPB1 waterproof bag",
+        "k/ml-sl5-box.jpg"
       ],
       [
         "옵션",
@@ -937,7 +937,8 @@
     "features": [],
     "gallery": [
       "g/ml-sl5-2.jpg",
-      "g/ml-sl5-3.jpg"
+      "g/ml-sl5-3.jpg",
+      "g/ml-sl5-4.jpg"
     ],
     "manuals": {
       "ko": "/manuals/ml-sl5-ko.pdf",

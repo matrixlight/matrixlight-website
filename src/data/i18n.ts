@@ -408,7 +408,7 @@ export const dict: Record<string, [string, string]> = {
   // ── ML-SL5 · ALL LIGHT 5 (펌웨어 4.7.0 매뉴얼)
   'DMX channels': ['DMXチャンネル', 'DMX通道'],
   Firmware: ['ファームウェア', '固件'],
-  'A portable spot delivering up to 880 lux at 3 m in BOOST mode, with an IP68 waterproof lamp head, CRI ≤ 96, 2,500–6,500K adjustable colour temperature and DMX-512 control.': ['3mで最大880 lux（BOOSTモード）のポータブルスポット。IP68防水ランプヘッド、CRI ≤ 96の演色性、2,500–6,500Kの色温度調整、DMX-512制御を備えています。', 'BOOST模式下3m处照度最高880 lux的便携聚光灯。配备IP68防水灯头，显色性CRI ≤ 96，色温2,500–6,500K可调，支持DMX-512控制。'],
+  'A portable spot delivering up to 880 lux at 3 m in BOOST mode, with an IP68 waterproof lamp head and bag, CRI ≤ 96, 2,500–6,500K adjustable colour temperature and DMX-512 control.': ['3mで最大880 lux（BOOSTモード）のポータブルスポット。IP68防水ランプヘッドと専用防水バッグ、CRI ≤ 96の演色性、2,500–6,500Kの色温度調整、DMX-512制御を備えています。', 'BOOST模式下3m处照度最高880 lux的便携聚光灯。配备IP68防水灯头和专用防水包，显色性CRI ≤ 96，色温2,500–6,500K可调，支持DMX-512控制。'],
   'at 3 m, BOOST mode': ['3m、BOOSTモード', '3m处，BOOST模式'],
   'lamp head': ['ランプヘッド', '灯头'],
   'BOOST mode': ['BOOSTモード', 'BOOST模式'],
