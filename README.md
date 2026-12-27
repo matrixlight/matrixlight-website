@@ -11,7 +11,7 @@ Astro로 만든 정적 사이트입니다. `main` 브랜치에 올라가면 Clou
 | 일본어·중국어(간체) 번역 전체 | `src/data/i18n.ts` (영어 원문이 키. 빠진 번역이 있으면 빌드가 멈추고 알려 줍니다) |
 | 사진 | `public/images/` (제품 갤러리 `g/`, 키트 `k/`, 액세서리 `a/`, 후기 `t/`) |
 | 사용자 매뉴얼 PDF (한/영/일) | `public/manuals/` |
-| 브로슈어 PDF | `public/brochures/` |
+| 브로슈어 PDF (한/영/일/중, `제품-언어.pdf`) | `public/brochures/` |
 | 액세서리 페이지 배치 | `src/components/Accessories.astro` |
 | 홈 화면 배치 | `src/components/Home.astro` |
 | 제품 상세 페이지 배치 | `src/components/Product.astro` |
