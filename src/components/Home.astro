@@ -175,7 +175,7 @@ const mapLang = { ko: 'ko', en: 'ko', ja: 'ja', zh: 'zh-CN' }[lang];
             <tr>
               <th><a href={u(p.id)}>{p.model}</a></th>
               {['ko', 'en', 'ja'].map((l) => <td><a href={p.manuals[l]} target="_blank" rel="noopener" hreflang={l}>{L(l)}</a></td>)}
-              <td>{p.docs.map(([, f]: string[]) => <a href={assetBase + f} target="_blank" rel="noopener">{s.brochure}</a>)}</td>
+              <td>{p.docs.map(([, f]: string[]) => <a href={`${assetBase}${f}-${lang}.pdf`} target="_blank" rel="noopener">{s.brochure}</a>)}</td>
             </tr>
           ))}
         </tbody>

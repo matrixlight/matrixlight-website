@@ -212,9 +212,9 @@ const related = all.filter((a) => a.category === 'accessory' && a.image && new R
       {['ko', 'en', 'ja'].map((l) => (
         <li><a href={p.manuals[l]} target="_blank" rel="noopener" hreflang={l}><span class="mono">PDF</span><b>{s.manual}</b><em>{L(l)}</em></a></li>
       ))}
-      {p.docs.map(([, f]: string[]) => (
-        <li><a href={assetBase + f} target="_blank" rel="noopener"><span class="mono">PDF</span><b>{s.brochure}</b><em>{L('ko')}</em></a></li>
-      ))}
+      {p.docs.map(([, f]: string[]) => ['ko', 'en', 'ja', 'zh'].map((l) => (
+        <li><a href={`${assetBase}${f}-${l}.pdf`} target="_blank" rel="noopener" hreflang={l === 'zh' ? 'zh-Hans' : l}><span class="mono">PDF</span><b>{s.brochure}</b><em>{L(l)}</em></a></li>
+      )))}
     </ul>
   </div></section>
 

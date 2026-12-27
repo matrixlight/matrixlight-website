@@ -18,7 +18,7 @@ export const contact = {
   email: 'csmatrixlight@gmail.com',
 };
 
-// 브로슈어 PDF 폴더 (public/brochures/)
+// 브로슈어 PDF 폴더 (public/brochures/). 파일 이름은 `제품-언어.pdf`이고 네 언어가 모두 있어야 합니다.
 export const assetBase = '/brochures/';
 
 // 회사 연혁 (matrixlight.com 연혁 페이지 한국어판 기준)
@@ -137,7 +137,7 @@ const copy = {
     highlights: '핵심',
     photometric: '광도 데이터', photoNote: '거리별 조도 (lux / fc)', dims: '치수', dimsNote: '단위: mm',
     manualsTitle: '사용자 매뉴얼',
-    langs: { ko: '한국어', en: 'English', ja: '日本語' },
+    langs: { ko: '한국어', en: 'English', ja: '日本語', zh: '简体中文' },
     accTitle: '액세서리',
     accText: '배터리, 충전기, 케이블, 마운트, 디퓨저. 현장에 맞게 구성을 더하세요.',
     accMore: '그 밖의 부속',
@@ -233,7 +233,7 @@ const copy = {
     highlights: 'Highlights',
     photometric: 'Photometric data', photoNote: 'Illuminance by distance (lux / fc)', dims: 'Dimensions', dimsNote: 'Unit: mm',
     manualsTitle: 'User manuals',
-    langs: { ko: '한국어', en: 'English', ja: '日本語' },
+    langs: { ko: '한국어', en: 'English', ja: '日本語', zh: '简体中文' },
     accTitle: 'Accessories',
     accText: 'Batteries, chargers, cables, mounts and diffusers. Build the kit your shoot needs.',
     accMore: 'More parts',
