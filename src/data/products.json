@@ -781,14 +781,14 @@
       "en": "IP68 waterproof high-CRI spot"
     },
     "summary": {
-      "ko": "1m에서 약 3,500 lux를 내는 휴대용 스팟. IP68 방수 헤드와 전용 방수 가방, CRI ≤ 96 연색성, DMX-512 제어를 갖췄습니다.",
-      "en": "A portable spot rated at about 3,500 lux at 1 m, with an IP68 waterproof head and bag, CRI ≤ 96 and DMX-512 control."
+      "ko": "3m에서 최대 880 lux(BOOST 모드)를 내는 휴대용 스팟. IP68 방수 램프헤드와 전용 방수 가방, CRI ≤ 96의 연색성, 2,500–6,500K 색온도 조절, DMX-512 제어를 갖췄습니다.",
+      "en": "A portable spot delivering up to 880 lux at 3 m in BOOST mode, with an IP68 waterproof lamp head and bag, CRI ≤ 96, 2,500–6,500K adjustable colour temperature and DMX-512 control."
     },
     "keys": [
       [
-        "3,500 lux",
-        "1m",
-        "at 1 m"
+        "880 lux",
+        "3m, BOOST 모드",
+        "at 3 m, BOOST mode"
       ],
       [
         "CRI ≤ 96",
@@ -797,8 +797,8 @@
       ],
       [
         "IP68",
-        "",
-        ""
+        "램프헤드",
+        "lamp head"
       ]
     ],
     "specs": [
@@ -835,8 +835,20 @@
       [
         "색온도",
         "Colour temperature",
-        "2800–6500K (±400K)",
-        "2800–6500K (±400K)"
+        "2,500–6,500K 연속 가변 (100K 단위)",
+        "2,500–6,500K continuously variable (100K steps)"
+      ],
+      [
+        "색온도 허용 오차",
+        "CCT tolerance",
+        "±400K",
+        "±400K"
+      ],
+      [
+        "BOOST 모드",
+        "BOOST mode",
+        "약 4,200K 고정, 광량 0–100%",
+        "Fixed at about 4,200K, brightness 0–100%"
       ],
       [
         "연색성",
@@ -847,20 +859,44 @@
       [
         "디밍",
         "Dimming",
-        "0–100%",
-        "0–100%"
+        "0–100% (본체 1% 단위, DMX 8/16bit)",
+        "0–100% (1% steps on the unit, 8/16-bit over DMX)"
       ],
       [
         "제어",
         "Control",
-        "온보드 컨트롤러, 3핀 DMX 입출력",
-        "On-board controller, 3-pin DMX in/through"
+        "파워유닛의 버튼과 OLED 화면, 3핀 DMX512 입출력",
+        "Buttons and OLED display on the power unit, 3-pin DMX512 in/out"
       ],
       [
-        "방수",
+        "DMX 채널",
+        "DMX channels",
+        "8bit 3채널 / 16bit 5채널",
+        "8-bit 3 channels / 16-bit 5 channels"
+      ],
+      [
+        "설정 저장",
+        "Settings memory",
+        "자동 저장, 마지막 모드와 밝기로 켜짐",
+        "Saved automatically, comes back on in the last mode and brightness"
+      ],
+      [
+        "펌웨어",
+        "Firmware",
+        "4.7.0",
+        "4.7.0"
+      ],
+      [
+        "하우징 색상",
+        "Housing colour",
+        "오렌지/실버, 블랙, 화이트",
+        "Orange/silver, black, white"
+      ],
+      [
+        "보호 등급",
         "Protection",
-        "IP68",
-        "IP68"
+        "Class III / IP68 (램프헤드)",
+        "Class III / IP68 (lamp head)"
       ],
       [
         "동작 온도",
@@ -873,15 +909,27 @@
         "LED life",
         "50,000시간 (L70)",
         "50,000 h (L70)"
+      ],
+      [
+        "수명 중 색 변화",
+        "Colour shift over life",
+        "CCT ±5%",
+        "CCT ±5%"
       ]
     ],
     "kits": [
       [
         "기본 구성",
         "In the box",
-        "ML-SL5 라이트 헤드, ML-HG1 핸드 그립, ML-PS5 전원부, ML-WPB1 방수 가방",
-        "ML-SL5 light head, ML-HG1 hand grip, ML-PS5 power supply, ML-WPB1 waterproof bag",
+        "ML-SL5 램프헤드, ML-HG1 핸드 그립, ML-PSU5 파워유닛, ML-WPB1 방수 가방",
+        "ML-SL5 lamp head, ML-HG1 hand grip, ML-PSU5 power unit, ML-WPB1 waterproof bag",
         "k/ml-sl5-box.jpg"
+      ],
+      [
+        "옵션",
+        "Options",
+        "ML-DF5 디퓨저, ML-PS48 DC 전원 공급 장치, ML-BP160 BP 배터리",
+        "ML-DF5 diffuser, ML-PS48 DC power supply, ML-BP160 BP battery"
       ]
     ],
     "docs": [],
@@ -899,8 +947,8 @@
     },
     "psu": {
       "title": {
-        "ko": "전원부 ML-PS5",
-        "en": "Power supply ML-PS5"
+        "ko": "파워유닛 ML-PSU5",
+        "en": "Power unit ML-PSU5"
       },
       "specs": [
         [
@@ -944,6 +992,12 @@
           "Switch",
           "본체 전원 스위치",
           "On-board on/off switch"
+        ],
+        [
+          "AC 전원 사용",
+          "Mains operation",
+          "ML-PS48 (별도 옵션) · 입력 AC 100–220V, 출력 DC 48V 3A",
+          "ML-PS48 (optional) · 100–220V AC in, 48V DC 3A out"
         ]
       ]
     },
@@ -957,8 +1011,8 @@
           "name": "ML-SL5",
           "rows": [
             {
-              "ko": "일반 모드",
-              "en": "Normal mode",
+              "ko": "CCT 모드",
+              "en": "CCT mode",
               "lux": [
                 [
                   500,
@@ -997,8 +1051,8 @@
               ]
             },
             {
-              "ko": "터보 모드 (4,200K)",
-              "en": "Turbo mode (4,200K)",
+              "ko": "BOOST 모드 (약 4,200K)",
+              "en": "BOOST mode (about 4,200K)",
               "lux": [
                 [
                   880
@@ -1028,6 +1082,68 @@
                 ]
               ]
             }
+          ]
+        }
+      ]
+    },
+    "dims": [
+      {
+        "img": "d/ml-sl5.png",
+        "name": "ML-SL5",
+        "w": 1664,
+        "h": 733
+      }
+    ],
+    "screens": {
+      "title": {
+        "ko": "한눈에 보이는 화면과 메뉴",
+        "en": "A display you read at a glance"
+      },
+      "w": 816,
+      "h": 432,
+      "items": [
+        {
+          "img": "oled-home.png",
+          "ko": [
+            "HOME 메뉴",
+            "버튼 하나로 메뉴를 열고 CCT, BOOST, DMX 중에서 선택"
+          ],
+          "en": [
+            "HOME menu",
+            "One button opens the menu to choose CCT, BOOST or DMX"
+          ]
+        },
+        {
+          "img": "sl5-cct.png",
+          "ko": [
+            "CCT 모드",
+            "광량은 막대로, 색온도(2,500–6,500K)는 슬라이더로 표시"
+          ],
+          "en": [
+            "CCT mode",
+            "Brightness as a bar, colour temperature (2,500–6,500K) as a slider"
+          ]
+        },
+        {
+          "img": "oled-boost.png",
+          "ko": [
+            "BOOST 모드",
+            "웜·쿨 LED를 함께 켜서 약 4,200K에서 더 밝게"
+          ],
+          "en": [
+            "BOOST mode",
+            "Warm and cool LEDs together for more output at about 4,200K"
+          ]
+        },
+        {
+          "img": "oled-dmx.png",
+          "ko": [
+            "DMX 모드",
+            "시작 채널과 8/16bit 설정, DMX 신호 수신 표시"
+          ],
+          "en": [
+            "DMX mode",
+            "Start channel, 8/16-bit setting and a DMX signal indicator"
           ]
         }
       ]
@@ -2032,7 +2148,7 @@
         ""
       ],
       [
-        "TLCI 95+",
+        "TLCI 91+",
         "",
         ""
       ],
@@ -2058,8 +2174,8 @@
       [
         "외형 크기",
         "Dimensions",
-        "450 × 250 × 103 mm (전원부 포함)",
-        "450 × 250 × 103 mm (with power supply)"
+        "450 × 250 × 103 mm (전원 장치 내장)",
+        "450 × 250 × 103 mm (built-in power supply)"
       ],
       [
         "빔각",
@@ -2076,8 +2192,8 @@
       [
         "거치",
         "Handling",
-        "스틸 요크, 폴 조작 옵션 (팬·틸트)",
-        "Steel yoke, pole operation option (pan & tilt)"
+        "스틸 요크, 고강도 틸트 잠금, 폴 조작 옵션 (팬·틸트)",
+        "Steel yoke, high-strength tilt lock, pole operation option (pan & tilt)"
       ],
       [
         "마운트",
@@ -2094,26 +2210,32 @@
       [
         "입력 전압",
         "Input voltage",
-        "DC 48V",
-        "48V DC"
+        "AC 180–240V 또는 AC 100–120V (판매 지역별), 50/60Hz",
+        "180–240V AC or 100–120V AC depending on region, 50/60Hz"
       ],
       [
         "소비 전력",
         "Power",
-        "4.8A · 정격 150W / 최대 230W",
-        "4.8A · 150W nominal / 230W max"
+        "정격 150W / 최대 230W",
+        "150W nominal / 230W max"
       ],
       [
         "전원 커넥터",
         "Power connector",
-        "3핀 PowerCON 수 · 15A",
-        "Male 3-pin PowerCON · 15A"
+        "PowerCON TRUE1 (피복 벗김·Schuko·Edison 케이블)",
+        "PowerCON TRUE1 (bare-end, Schuko or Edison cable)"
+      ],
+      [
+        "전원 이어 연결 (AC OUT)",
+        "Power linking (AC OUT)",
+        "총 4대까지 (AC 180–240V) / 총 2대까지 (AC 100–120V), 합계 12A 이하",
+        "Up to 4 lights in total (180–240V AC) / 2 lights in total (100–120V AC), 12A total"
       ],
       [
         "색온도",
         "Colour temperature",
-        "2,800–5,600K 연속 가변",
-        "2,800–5,600K continuously variable"
+        "2,800–5,600K 연속 가변 (100K 단위)",
+        "2,800–5,600K continuously variable (100K steps)"
       ],
       [
         "색온도 허용 오차",
@@ -2122,28 +2244,52 @@
         "±400K"
       ],
       [
+        "BOOST 모드",
+        "BOOST mode",
+        "약 4,200K 고정, 광량 0–100%",
+        "Fixed at about 4,200K, brightness 0–100%"
+      ],
+      [
         "연색성",
         "Colour rendering",
-        "CRI ≤ 96, TLCI > 95",
-        "CRI ≤ 96, TLCI > 95"
+        "CRI ≤ 96, TLCI > 91",
+        "CRI ≤ 96, TLCI > 91"
       ],
       [
         "디밍",
         "Dimming",
-        "0–100% 연속",
-        "0–100% continuous"
+        "0–100% (본체 1% 단위, DMX 8/16bit)",
+        "0–100% (1% steps on the unit, 8/16-bit over DMX)"
       ],
       [
         "제어",
         "Control",
-        "온보드 컨트롤러, 3핀 DMX 입·출력 (8/16bit)",
-        "On-board controller, 3-pin DMX in/through (8/16-bit)"
+        "본체 버튼과 OLED 화면, 3핀 DMX512 입출력",
+        "On-board buttons and OLED display, 3-pin DMX512 in/out"
+      ],
+      [
+        "DMX 채널",
+        "DMX channels",
+        "8bit 3채널 / 16bit 5채널",
+        "8-bit 3 channels / 16-bit 5 channels"
+      ],
+      [
+        "설정 저장",
+        "Settings memory",
+        "자동 저장, 마지막 모드와 밝기로 켜짐",
+        "Saved automatically, comes back on in the last mode and brightness"
+      ],
+      [
+        "펌웨어",
+        "Firmware",
+        "4.7.0",
+        "4.7.0"
       ],
       [
         "하우징 색상",
         "Housing colour",
-        "오렌지/실버, 블랙, 화이트",
-        "Orange/silver, black, white"
+        "골드/실버, 블랙, 화이트",
+        "Gold/silver, black, white"
       ],
       [
         "사용 온도",
@@ -2154,8 +2300,8 @@
       [
         "보호 등급",
         "Protection",
-        "Class III / IP20",
-        "Class III / IP20"
+        "Class I / IP20",
+        "Class I / IP20"
       ],
       [
         "LED 수명",
@@ -2170,7 +2316,20 @@
         "CCT ±5%"
       ]
     ],
-    "kits": [],
+    "kits": [
+      [
+        "기본 구성",
+        "In the box",
+        "ML-AL5 LED 라이트, 전원 케이블",
+        "ML-AL5 LED light, power cable"
+      ],
+      [
+        "옵션",
+        "Options",
+        "ML-BD5 반도어",
+        "ML-BD5 barn door"
+      ]
+    ],
     "docs": [
       [
         "brochure",
@@ -2196,11 +2355,11 @@
         "tone": "light",
         "ko": [
           "고연색, 높은 광품질",
-          "CRI ≤ 96, TLCI > 95의 고연색성. 온도 변화에 따른 광특성 변화 폭을 최소화해 믿을 수 있는 빛을 냅니다."
+          "CRI ≤ 96, TLCI > 91의 고연색성. 온도 변화에 따른 광특성 변화 폭을 최소화해 믿을 수 있는 빛을 냅니다."
         ],
         "en": [
           "High colour rendering, reliable light",
-          "High colour rendering at CRI ≤ 96 and TLCI > 95. Changes in light output as the unit warms up are kept to a minimum, for light you can rely on."
+          "High colour rendering at CRI ≤ 96 and TLCI > 91. Changes in light output as the unit warms up are kept to a minimum, for light you can rely on."
         ]
       },
       {
@@ -2226,38 +2385,6 @@
       "en": "/manuals/ml-al5-en.pdf",
       "ja": "/manuals/ml-al5-ja.pdf"
     },
-    "psu": {
-      "title": {
-        "ko": "전원부",
-        "en": "Power supply"
-      },
-      "specs": [
-        [
-          "입력",
-          "Input",
-          "AC 180–240V, 50/60Hz",
-          "180–240V AC, 50/60Hz"
-        ],
-        [
-          "출력",
-          "Output",
-          "DC 48V · 4.8A",
-          "48V DC · 4.8A"
-        ],
-        [
-          "입력 커넥터",
-          "Input connector",
-          "PowerCON TRUE1",
-          "PowerCON TRUE1"
-        ],
-        [
-          "스위치",
-          "Switch",
-          "본체 전원 스위치",
-          "On-board on/off switch"
-        ]
-      ]
-    },
     "photometric": {
       "cct": [
         "3,200K",
@@ -2268,8 +2395,8 @@
           "name": "ALL LIGHT 5",
           "rows": [
             {
-              "ko": "표준 디퓨전",
-              "en": "Standard diffusion",
+              "ko": "CCT 모드 (표준 디퓨전)",
+              "en": "CCT mode (standard diffusion)",
               "lux": [
                 [
                   550,
@@ -2308,8 +2435,8 @@
               ]
             },
             {
-              "ko": "터보 모드 (4,200K · 표준 디퓨전)",
-              "en": "Turbo mode (4,200K · standard diffusion)",
+              "ko": "BOOST 모드 (약 4,200K)",
+              "en": "BOOST mode (about 4,200K)",
               "lux": [
                 [
                   850
@@ -2356,7 +2483,61 @@
         "w": 582,
         "h": 1008
       }
-    ]
+    ],
+    "screens": {
+      "title": {
+        "ko": "한눈에 보이는 화면과 메뉴",
+        "en": "A display you read at a glance"
+      },
+      "w": 816,
+      "h": 432,
+      "items": [
+        {
+          "img": "oled-home.png",
+          "ko": [
+            "HOME 메뉴",
+            "버튼 하나로 메뉴를 열고 CCT, BOOST, DMX 중에서 선택"
+          ],
+          "en": [
+            "HOME menu",
+            "One button opens the menu to choose CCT, BOOST or DMX"
+          ]
+        },
+        {
+          "img": "al5-cct.png",
+          "ko": [
+            "CCT 모드",
+            "광량은 막대로, 색온도(2,800–5,600K)는 슬라이더로 표시"
+          ],
+          "en": [
+            "CCT mode",
+            "Brightness as a bar, colour temperature (2,800–5,600K) as a slider"
+          ]
+        },
+        {
+          "img": "oled-boost.png",
+          "ko": [
+            "BOOST 모드",
+            "웜·쿨 LED를 함께 켜서 약 4,200K에서 더 밝게"
+          ],
+          "en": [
+            "BOOST mode",
+            "Warm and cool LEDs together for more output at about 4,200K"
+          ]
+        },
+        {
+          "img": "oled-dmx.png",
+          "ko": [
+            "DMX 모드",
+            "시작 채널과 8/16bit 설정, DMX 신호 수신 표시"
+          ],
+          "en": [
+            "DMX mode",
+            "Start channel, 8/16-bit setting and a DMX signal indicator"
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "ml-ps1",
@@ -3060,6 +3241,38 @@
     "specs": []
   },
   {
+    "id": "ml-df5",
+    "model": "ML-DF5",
+    "category": "accessory",
+    "group": "more",
+    "image": null,
+    "name": {
+      "ko": "디퓨저 (ML-SL5)",
+      "en": "Diffuser (ML-SL5)"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-bd5",
+    "model": "ML-BD5",
+    "category": "accessory",
+    "group": "more",
+    "image": null,
+    "name": {
+      "ko": "반도어 (ALL LIGHT 5)",
+      "en": "Barn door (ALL LIGHT 5)"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
     "id": "ml-adf1·2·4 slh",
     "model": "ML-ADF1·2·4 S/L/H",
     "category": "accessory",
@@ -3164,6 +3377,38 @@
     "name": {
       "ko": "ML-SG4K용 48V 전원 공급기",
       "en": "48V power supply for ML-SG4K"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-ps48",
+    "model": "ML-PS48",
+    "category": "accessory",
+    "group": "more",
+    "image": null,
+    "name": {
+      "ko": "ML-SL5용 48V DC 전원 공급 장치",
+      "en": "48V DC power supply for ML-SL5"
+    },
+    "fits": {
+      "ko": "",
+      "en": ""
+    },
+    "specs": []
+  },
+  {
+    "id": "ml-bp160",
+    "model": "ML-BP160",
+    "category": "accessory",
+    "group": "more",
+    "image": null,
+    "name": {
+      "ko": "BP 배터리 (ML-SL5)",
+      "en": "BP battery (ML-SL5)"
     },
     "fits": {
       "ko": "",

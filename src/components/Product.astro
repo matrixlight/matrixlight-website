@@ -110,9 +110,9 @@ const related = all.filter((a) => a.category === 'accessory' && a.image && new R
   {p.screens && (
     <section class="sec" id="touch-panel"><div class="w">
       <div class="shead"><h2>{tr(p.screens.title)}</h2></div>
-      <div class="scg">
+      <div class={`scg ${p.screens.items.length === 4 ? 'n4' : ''}`}>
         {p.screens.items.map((c: any) => (
-          <figure class="r"><img src={`/images/ui/${c.img}`} alt={tr(c)[0]} width="800" height="480" loading="lazy"><figcaption><b>{tr(c)[0]}</b><span>{tr(c)[1]}</span></figcaption></figure>
+          <figure class="r"><img src={`/images/ui/${c.img}`} alt={tr(c)[0]} width={p.screens.w ?? 800} height={p.screens.h ?? 480} loading="lazy"><figcaption><b>{tr(c)[0]}</b><span>{tr(c)[1]}</span></figcaption></figure>
         ))}
       </div>
     </div></section>
